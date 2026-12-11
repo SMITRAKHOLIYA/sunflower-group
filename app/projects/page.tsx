@@ -10,7 +10,7 @@ import { getProjects } from "@/services/api";
 export const metadata: Metadata = {
   title: "Projects",
   description:
-    "Explore flagship residential and commercial development concepts across Ahmedabad with Shreeji Realtors.",
+    "Explore flagship residential and commercial development concepts across Ahmedabad with SUNFLORA GROUP.",
 };
 
 async function ProjectsGridLoader() {
@@ -22,11 +22,11 @@ async function ProjectsGridLoader() {
     <>
       <PlaceholderNotice
         className="mb-10"
-        title={hasDemo ? "Advisory Notice" : "Verified Projects"}
+        title={hasDemo ? "Showcase Notice" : "Verified Projects"}
         message={
           hasDemo
             ? "Projects below are Phase 1 showcase placeholders illustrating project architecture, floor slicing, and floor-plan presentation. Verified developer projects sync automatically when connected to Laravel CRM."
-            : "Showing live verified Ahmedabad developments synced from the Shreeji Realtors CRM, complete with interactive 3D Spatial Explorers."
+            : "Showing live verified Ahmedabad developments synced from the SUNFLORA GROUP CRM, complete with interactive 3D Spatial Explorers."
         }
       />
       <div className="space-y-8">

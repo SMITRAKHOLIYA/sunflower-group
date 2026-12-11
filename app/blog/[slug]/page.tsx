@@ -117,11 +117,11 @@ export default async function BlogDetailPage({
               Discuss Your Ahmedabad Real Estate Objectives
             </h3>
             <p className="mt-1.5 text-sm text-slate-light">
-              Speak directly with our advisory desk for tailored guidance.
+              Connect with the SUNFLORA GROUP project office for floor plans and site tours.
             </p>
           </div>
           <PremiumButton href="/contact" variant="primary-dark" size="md" sheen>
-            Contact Advisory
+            Contact Project Office
           </PremiumButton>
         </div>
       </Container>

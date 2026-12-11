@@ -709,7 +709,7 @@ export function TiltCard({
   const shadowSpread = useTransform(smoothHover, [0, 1], [-18, -14]);
   const shadowAlpha = useTransform(smoothHover, [0, 1], [0.14, 0.24]);
   const dynamicBoxShadow = useMotionTemplate`${shadowX}px ${shadowY}px ${shadowBlur}px ${shadowSpread}px rgba(10, 10, 10, ${shadowAlpha})`;
-  const dynamicGlow = useMotionTemplate`radial-gradient(380px circle at ${glowPctX}% ${glowPctY}%, rgba(241, 89, 44, 0.08), transparent 65%)`;
+  const dynamicGlow = useMotionTemplate`radial-gradient(380px circle at ${glowPctX}% ${glowPctY}%, rgba(255, 255, 255, 0.08), transparent 65%)`;
 
   if (!activeTilt) {
     return (

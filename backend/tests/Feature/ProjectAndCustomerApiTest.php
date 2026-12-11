@@ -33,7 +33,7 @@ class ProjectAndCustomerApiTest extends TestCase
 
     public function test_customer_can_manage_favorites_comparisons_and_recently_viewed(): void
     {
-        $customer = User::where('email', 'client@shreejirealtors.com')->firstOrFail();
+        $customer = User::where('email', 'client@sunfloragroup.com')->firstOrFail();
         $token = $customer->createToken('client')->plainTextToken;
         $property = Property::firstOrFail();
 

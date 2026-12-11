@@ -117,12 +117,15 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
         <div className="flex h-16 items-center justify-between border-b border-white/10 px-4">
           {!collapsed && (
             <Link href="/" className="flex items-center gap-2.5">
-              <span className="inline-flex items-center rounded-xl bg-white px-2.5 py-1 shadow-sm">
+              <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-full ring-1 ring-white/30">
                 <img
-                  src="/branding/logos/shreeji-official-logo.png"
-                  alt="Shreeji Realtors"
-                  className="h-6 w-auto object-contain"
+                  src="/branding/logos/sunflora-group-icon.png"
+                  alt=""
+                  className="h-full w-full object-contain"
                 />
+              </span>
+              <span className="truncate text-xs font-semibold uppercase tracking-[0.16em] text-white">
+                SUNFLORA GROUP
               </span>
             </Link>
           )}
@@ -158,13 +161,13 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
                       title={collapsed ? item.label : undefined}
                       className={`group flex items-center gap-3 rounded-xl px-3 py-2 text-[13px] transition-all ${
                         active
-                          ? "bg-gold text-white font-semibold shadow-[0_6px_18px_-6px_rgba(241,89,44,0.65)]"
+                          ? "bg-white text-[#050505] font-semibold shadow-[0_6px_18px_-6px_rgba(255,255,255,0.28)]"
                           : "text-white/70 hover:bg-white/8 hover:text-white"
                       }`}
                     >
                       <Icon
                         className={`h-4 w-4 shrink-0 transition-colors ${
-                          active ? "text-white" : "text-white/55 group-hover:text-gold"
+                          active ? "text-[#050505]" : "text-white/55 group-hover:text-white"
                         }`}
                         aria-hidden="true"
                       />
@@ -181,7 +184,7 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
           <button
             type="button"
             onClick={logout}
-            className="flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-[13px] font-medium text-white/70 transition-colors hover:bg-white/8 hover:text-gold"
+            className="flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-[13px] font-medium text-white/70 transition-colors hover:bg-white/8 hover:text-white"
           >
             <LogOut className="h-4 w-4 shrink-0" aria-hidden="true" />
             {!collapsed && <span>Sign Out</span>}
@@ -198,13 +201,18 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
           />
           <aside className="fixed inset-y-0 left-0 flex w-72 flex-col bg-sidebar text-white shadow-2xl">
             <div className="flex h-16 items-center justify-between border-b border-white/10 px-4">
-              <span className="inline-flex items-center rounded-xl bg-white px-2.5 py-1">
-                <img
-                  src="/branding/logos/shreeji-official-logo.png"
-                  alt="Shreeji Realtors"
-                  className="h-6 w-auto object-contain"
-                />
-              </span>
+              <div className="flex items-center gap-2.5">
+                <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded-full ring-1 ring-white/30">
+                  <img
+                    src="/branding/logos/sunflora-group-icon.png"
+                    alt=""
+                    className="h-full w-full object-contain"
+                  />
+                </span>
+                <span className="text-xs font-semibold uppercase tracking-[0.16em] text-white">
+                  SUNFLORA GROUP
+                </span>
+              </div>
               <button
                 type="button"
                 onClick={() => setMobileOpen(false)}
@@ -226,7 +234,7 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
                     onClick={() => setMobileOpen(false)}
                     className={`flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm ${
                       active
-                        ? "bg-gold text-white font-semibold"
+                        ? "bg-white text-[#050505] font-semibold"
                         : "text-white/75 hover:bg-white/8"
                     }`}
                   >

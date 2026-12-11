@@ -13,7 +13,7 @@ export interface MarqueeItem {
 
 export function ArchitecturalMarquee({
   items,
-  label = "Ahmedabad Corridors & Advisory Highlights",
+  label = "SUNFLORA GROUP Ahmedabad Corridors",
   tone = "dark",
   className,
 }: {

@@ -43,7 +43,7 @@ export function ProjectCard({
         </SharedElementTransition>
         <div className="hover-zoom-overlay pointer-events-none absolute inset-0 bg-gradient-to-t from-obsidian/88 via-obsidian/20 to-transparent opacity-90 group-hover:opacity-100" />
         <div className="absolute left-4 top-4 z-10 flex flex-wrap gap-2">
-          <span className="rounded-full bg-brand-orange-btn px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-white">
+          <span className="rounded-full border border-white/25 bg-brand-orange-btn px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-white">
             {project.type}
           </span>
         </div>

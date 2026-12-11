@@ -4,13 +4,13 @@ import React, { useEffect, useState } from "react";
 import { adminFetch } from "@/lib/adminApi";
 
 export default function AdminSettingsPage() {
-  const [company, setCompany] = useState("Shreeji Realtors");
+  const [company, setCompany] = useState("SUNFLORA GROUP");
   const [address, setAddress] = useState(
     "Corporate Advisory Suite, Sindhu Bhavan Road, Bodakdev, Ahmedabad, Gujarat 380054"
   );
   const [phone, setPhone] = useState("+91 79 4000 1000");
   const [whatsapp, setWhatsapp] = useState("+91 98250 00000");
-  const [email, setEmail] = useState("advisory@shreejirealtors.com");
+  const [email, setEmail] = useState("advisory@sunfloragroup.com");
   const [storageDriver, setStorageDriver] = useState("public");
   const [saved, setSaved] = useState(false);
 
@@ -127,7 +127,7 @@ export default function AdminSettingsPage() {
         </p>
         <button
           type="submit"
-          className="bg-gold px-5 py-2.5 text-xs font-semibold uppercase text-[#17191B]"
+          className="bg-gold px-5 py-2.5 text-xs font-semibold uppercase text-white hover:bg-gold-hover"
         >
           Save Settings
         </button>

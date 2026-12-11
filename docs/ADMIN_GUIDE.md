@@ -1,7 +1,7 @@
-# Shreeji Realtors — Admin & Enterprise CRM Documentation
+# SUNFLORA GROUP — Admin & Enterprise CRM Documentation
 
 ## Overview
-The standalone Admin & CRM application lives in `admin/` (`admin.shreejirealtors.com`) and connects directly to the Laravel `/api/v1/admin/*` endpoints using Sanctum Bearer tokens and granular role-based permissions.
+The standalone Admin & CRM application lives in `admin/` (`admin.sunfloragroup.com`) and connects directly to the Laravel `/api/v1/admin/*` endpoints using Sanctum Bearer tokens and granular role-based permissions.
 
 ## Modules Implemented
 1. **Executive Dashboard (`/`)** — Live MySQL KPIs, Lead Source / Monthly Inquiry / Property Category charts, Recent Inquiries, Upcoming Site Visits, and Audit Log feed.

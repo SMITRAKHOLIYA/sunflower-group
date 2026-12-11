@@ -67,18 +67,18 @@ function WalkthroughApartmentStage({
 
   return (
     <>
-      <color attach="background" args={[isNight ? "#06070c" : "#d9d2c7"]} />
-      <fogExp2 attach="fog" args={[isNight ? "#06070c" : "#d9d2c7", isNight ? 0.035 : 0.022]} />
+      <color attach="background" args={[isNight ? "#060608" : "#d4d4d8"]} />
+      <fogExp2 attach="fog" args={[isNight ? "#060608" : "#d4d4d8", isNight ? 0.035 : 0.022]} />
 
       {/* Atmospheric Daylight vs Twilight Night Illumination */}
       <ambientLight
         intensity={isNight ? 0.42 : 0.92}
-        color={isNight ? "#8da3bf" : "#fff7ec"}
+        color={isNight ? "#b4b4bc" : "#ffffff"}
       />
       <directionalLight
         position={isNight ? [-6, 8, -5] : [8, 11, 6]}
         intensity={isNight ? 0.55 : 1.75}
-        color={isNight ? "#7b9dc2" : "#ffeed8"}
+        color={isNight ? "#a1a1aa" : "#ffffff"}
         castShadow
         shadow-mapSize-width={1024}
         shadow-mapSize-height={1024}
@@ -90,28 +90,28 @@ function WalkthroughApartmentStage({
         intensity={isNight ? 5.2 : 1.4}
         distance={9}
         decay={1.8}
-        color="#ffbd78"
+        color="#ffffff"
       />
       <pointLight
         position={[-2.8, 2.3, 1.8]}
         intensity={isNight ? 3.2 : 0.6}
         distance={6}
         decay={1.8}
-        color="#F1592C"
+        color="#d4d4d8"
       />
       <pointLight
         position={[2.5, 2.2, -1.6]}
         intensity={isNight ? 2.6 : 0.7}
         distance={6.5}
         decay={1.8}
-        color="#D4A276"
+        color="#a1a1aa"
       />
 
-      {/* Honed Travertine / Limestone Residence Floor Plate */}
+      {/* Honed Monolith / Limestone Residence Floor Plate */}
       <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0, 0]} receiveShadow>
         <boxGeometry args={[10.8, 8.2, 0.24]} />
         <meshStandardMaterial
-          color={isNight ? "#22201d" : "#dfd8cc"}
+          color={isNight ? "#1c1c20" : "#e4e4e7"}
           roughness={0.55}
           metalness={0.08}
         />
@@ -120,7 +120,7 @@ function WalkthroughApartmentStage({
       {/* Cantilevered Sky Deck Rim */}
       <mesh position={[3.35, -0.02, -0.4]} receiveShadow>
         <boxGeometry args={[4.2, 0.22, 6.2]} />
-        <meshStandardMaterial color="#3c3228" roughness={0.68} />
+        <meshStandardMaterial color="#27272a" roughness={0.68} />
       </mesh>
 
       {/* Reflective Plunge Water Court on Deck */}
@@ -133,17 +133,17 @@ function WalkthroughApartmentStage({
         />
       </mesh>
 
-      {/* Double-Height Living Ceiling Overhang & Timber Baffles */}
+      {/* Double-Height Living Ceiling Overhang & Steel Baffles */}
       <mesh position={[-0.6, 3.65, 0]} castShadow receiveShadow>
         <boxGeometry args={[9.4, 0.22, 7.6]} />
-        <meshStandardMaterial color={isNight ? "#151417" : "#ebe6dc"} roughness={0.65} />
+        <meshStandardMaterial color={isNight ? "#141418" : "#f4f4f5"} roughness={0.65} />
       </mesh>
       {[-3.2, -2.0, -0.8, 0.4, 1.6, 2.8].map((xPos) => (
         <mesh key={`baffle-${xPos}`} position={[xPos, 3.48, 0]}>
           <boxGeometry args={[0.14, 0.14, 7.2]} />
           <meshStandardMaterial
-            color="#5c3f2b"
-            emissive={isNight ? "#3d220e" : "#000000"}
+            color="#3f3f46"
+            emissive={isNight ? "#27272a" : "#000000"}
             emissiveIntensity={isNight ? 0.35 : 0}
             roughness={0.6}
           />
@@ -153,18 +153,18 @@ function WalkthroughApartmentStage({
       {/* Core Feature Stone Spine Wall */}
       <mesh position={[-1.4, 1.82, -1.2]} castShadow receiveShadow>
         <boxGeometry args={[4.6, 3.5, 0.26]} />
-        <meshStandardMaterial color={isNight ? "#1f1d1b" : "#b9b0a3"} roughness={0.82} />
+        <meshStandardMaterial color={isNight ? "#18181b" : "#b4b4bc"} roughness={0.82} />
       </mesh>
 
-      {/* Western Entrance / Foyer Screening Wall with Carved Bronze Jaali Fins */}
+      {/* Western Entrance / Foyer Screening Wall with Carved Steel Jaali Fins */}
       <mesh position={[-4.4, 1.82, 0.8]} castShadow receiveShadow>
         <boxGeometry args={[0.24, 3.5, 5.2]} />
-        <meshStandardMaterial color="#252321" roughness={0.78} />
+        <meshStandardMaterial color="#1f1f24" roughness={0.78} />
       </mesh>
       {[-1.2, -0.4, 0.4, 1.2, 2.0, 2.8].map((zOff) => (
         <mesh key={`fin-${zOff}`} position={[1.95, 1.8, zOff]} castShadow>
           <boxGeometry args={[0.08, 3.4, 0.24]} />
-          <meshStandardMaterial color="#b38252" roughness={0.35} metalness={0.65} />
+          <meshStandardMaterial color="#a1a1aa" roughness={0.35} metalness={0.65} />
         </mesh>
       ))}
 
@@ -172,7 +172,7 @@ function WalkthroughApartmentStage({
       <mesh position={[5.35, 0.56, -0.4]}>
         <boxGeometry args={[0.06, 0.95, 6.1]} />
         <meshStandardMaterial
-          color="#a8c0c9"
+          color="#b4b4bc"
           transparent
           opacity={0.28}
           roughness={0.1}
@@ -184,11 +184,11 @@ function WalkthroughApartmentStage({
       <group position={[0.1, 0.12, 0.35]}>
         <mesh position={[0, 0.26, 0]} castShadow>
           <boxGeometry args={[2.5, 0.42, 1.05]} />
-          <meshStandardMaterial color={isNight ? "#2b2824" : "#f2eee6"} roughness={0.85} />
+          <meshStandardMaterial color={isNight ? "#27272a" : "#f4f4f5"} roughness={0.85} />
         </mesh>
         <mesh position={[0, 0.22, 1.25]} castShadow>
           <boxGeometry args={[1.45, 0.26, 0.85]} />
-          <meshStandardMaterial color="#181615" roughness={0.45} metalness={0.25} />
+          <meshStandardMaterial color="#18181b" roughness={0.45} metalness={0.25} />
         </mesh>
       </group>
 
@@ -196,11 +196,11 @@ function WalkthroughApartmentStage({
       <group position={[-2.6, 0.12, -2.35]}>
         <mesh position={[0, 0.24, 0]} castShadow>
           <boxGeometry args={[2.2, 0.38, 2.4]} />
-          <meshStandardMaterial color="#42342a" roughness={0.72} />
+          <meshStandardMaterial color="#27272a" roughness={0.72} />
         </mesh>
         <mesh position={[0, 0.46, 0.1]} castShadow>
           <boxGeometry args={[1.95, 0.16, 2.1]} />
-          <meshStandardMaterial color={isNight ? "#c8c2b7" : "#f7f4ef"} roughness={0.9} />
+          <meshStandardMaterial color={isNight ? "#d4d4d8" : "#ffffff"} roughness={0.9} />
         </mesh>
       </group>
 
@@ -212,7 +212,7 @@ function WalkthroughApartmentStage({
             <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -spot.position[1] + 0.14, 0]}>
               <ringGeometry args={[0.24, 0.34, 28]} />
               <meshBasicMaterial
-                color={isActive ? "#F1592C" : "#D4A276"}
+                color={isActive ? "#FFFFFF" : "#A1A1AA"}
                 transparent
                 opacity={isActive ? 0.95 : 0.45}
                 side={THREE.DoubleSide}
@@ -226,8 +226,8 @@ function WalkthroughApartmentStage({
             >
               <sphereGeometry args={[isActive ? 0.16 : 0.11, 20, 20]} />
               <meshStandardMaterial
-                color={isActive ? "#F1592C" : "#D4A276"}
-                emissive={isActive ? "#F1592C" : "#D4A276"}
+                color={isActive ? "#FFFFFF" : "#D4D4D8"}
+                emissive={isActive ? "#FFFFFF" : "#A1A1AA"}
                 emissiveIntensity={isActive ? 0.9 : 0.45}
               />
             </mesh>
@@ -237,11 +237,11 @@ function WalkthroughApartmentStage({
                 onClick={() => onSelectHotspot(spot)}
                 className={`pointer-events-auto whitespace-nowrap rounded-[2px] border px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.16em] transition-all ${
                   isActive
-                    ? "border-brand-orange bg-brand-orange-btn text-white shadow-[0_8px_22px_-6px_rgba(241,89,44,0.7)]"
+                    ? "border-white bg-white text-brand-black shadow-[0_8px_22px_-6px_rgba(255,255,255,0.45)]"
                     : "border-white/25 bg-obsidian/85 text-white/90 hover:border-ember"
                 }`}
               >
-                <span className="tabular-nums mr-1.5 text-ember">
+                <span className={`tabular-nums mr-1.5 ${isActive ? "text-brand-black/70" : "text-ember"}`}>
                   {String(idx + 1).padStart(2, "0")}
                 </span>
                 {spot.label}

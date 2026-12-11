@@ -223,7 +223,7 @@ export function ProjectSpatialSection({ project }: { project: Project }) {
                 className={cn(
                   "chip-interactive min-h-9 rounded-[2px] px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.16em]",
                   selectedBuildingIdx === idx
-                    ? "bg-brand-orange-btn text-white"
+                    ? "bg-white text-brand-black"
                     : "text-slate-light hover:text-white"
                 )}
               >
@@ -273,7 +273,7 @@ export function ProjectSpatialSection({ project }: { project: Project }) {
             className={cn(
               "chip-interactive min-h-8 rounded-[2px] border px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.16em]",
               slicedFloor === null
-                ? "border-brand-orange bg-brand-orange-btn text-white"
+                ? "border-white bg-white text-brand-black"
                 : "border-white/18 bg-obsidian text-slate-light hover:text-white"
             )}
           >
@@ -288,7 +288,7 @@ export function ProjectSpatialSection({ project }: { project: Project }) {
               className={cn(
                 "chip-interactive tabular-nums min-h-8 rounded-[2px] border px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.14em]",
                 slicedFloor === fl.floorNumber
-                  ? "border-brand-orange bg-brand-orange-btn text-white"
+                  ? "border-white bg-white text-brand-black"
                   : "border-white/18 bg-obsidian text-slate-light hover:text-white"
               )}
             >
@@ -358,7 +358,7 @@ export function ProjectSpatialSection({ project }: { project: Project }) {
                       className={cn(
                         "min-h-8 rounded-[2px] px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.14em] transition-colors",
                         cameraPreset === preset.id
-                          ? "bg-brand-orange-btn text-white"
+                          ? "bg-white text-brand-black"
                           : "text-slate-light hover:text-white"
                       )}
                     >
@@ -605,21 +605,21 @@ export function ProjectSpatialSection({ project }: { project: Project }) {
                 role="img"
                 aria-label={`Architectural floor plan layout for ${selectedUnit.unitNumber}`}
               >
-                <rect x="16" y="16" width="528" height="188" fill="none" stroke="#d4a276" strokeWidth="1.4" />
-                <rect x="28" y="28" width="210" height="112" fill="rgba(241,89,44,0.08)" stroke="#f1592c" strokeWidth="1.2" />
+                <rect x="16" y="16" width="528" height="188" fill="none" stroke="#d4d4d8" strokeWidth="1.4" />
+                <rect x="28" y="28" width="210" height="112" fill="rgba(255,255,255,0.08)" stroke="#ffffff" strokeWidth="1.2" />
                 <text x="133" y="88" fill="#ffffff" fontSize="11" textAnchor="middle" letterSpacing="2">
                   LIVING &amp; DINING
                 </text>
-                <rect x="28" y="148" width="210" height="44" fill="rgba(212,162,118,0.08)" stroke="#d4a276" strokeWidth="1" strokeDasharray="4 3" />
-                <text x="133" y="174" fill="#d4a276" fontSize="10" textAnchor="middle" letterSpacing="2">
+                <rect x="28" y="148" width="210" height="44" fill="rgba(212,212,216,0.06)" stroke="#a1a1aa" strokeWidth="1" strokeDasharray="4 3" />
+                <text x="133" y="174" fill="#d4d4d8" fontSize="10" textAnchor="middle" letterSpacing="2">
                   SKY VERANDA ({selectedUnit.facing.toUpperCase()})
                 </text>
                 <rect x="248" y="28" width="140" height="82" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.35)" strokeWidth="1" />
-                <text x="318" y="72" fill="#b4afa8" fontSize="10" textAnchor="middle" letterSpacing="1.5">
+                <text x="318" y="72" fill="#b4b4bc" fontSize="10" textAnchor="middle" letterSpacing="1.5">
                   MASTER SUITE
                 </text>
                 <rect x="398" y="28" width="134" height="82" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.35)" strokeWidth="1" />
-                <text x="465" y="72" fill="#b4afa8" fontSize="10" textAnchor="middle" letterSpacing="1.5">
+                <text x="465" y="72" fill="#b4b4bc" fontSize="10" textAnchor="middle" letterSpacing="1.5">
                   SUITE 02
                 </text>
                 <rect x="248" y="118" width="134" height="74" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.35)" strokeWidth="1" />

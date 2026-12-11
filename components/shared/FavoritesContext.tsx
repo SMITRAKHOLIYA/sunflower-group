@@ -19,7 +19,7 @@ const FavoritesContext = createContext<FavoritesContextValue>({
   isFavorite: () => false,
 });
 
-const STORAGE_KEY = "shreeji_realtors_favorites";
+const STORAGE_KEY = "sunflora_group_favorites";
 const EMPTY_ARRAY: string[] = [];
 let cachedRaw: string | null = null;
 let cachedParsed: string[] = EMPTY_ARRAY;

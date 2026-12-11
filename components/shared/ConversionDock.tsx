@@ -2,7 +2,8 @@
 
 import React, { useMemo, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
-import { CalendarClock, MessageSquare, PhoneCall, X } from "lucide-react";
+import { CalendarClock, Mail, MessageSquare, X } from "lucide-react";
+import { BrandLogo } from "@/components/branding/BrandLogo";
 import { InquiryForm } from "@/components/forms/InquiryForm";
 import { SiteVisitForm } from "@/components/forms/SiteVisitForm";
 import { useImmersive } from "@/components/shared/ImmersiveContext";
@@ -27,7 +28,7 @@ export function ConversionDock() {
     if (pathname.startsWith("/3d-experience")) {
       return "3D Walkthrough Studio Inquiry";
     }
-    return "Ahmedabad Private Advisory";
+    return "SUNFLORA GROUP Project Desk";
   }, [pathname]);
 
   const openModal = (tab: DockTab) => {
@@ -68,22 +69,20 @@ export function ConversionDock() {
         <span aria-hidden="true" className="h-4 w-px bg-white/15" />
 
         <a
-          href="https://wa.me/918980800903?text=Hello%20Shreeji%20Realtors%2C%20I%20would%20like%20assistance%20regarding%20curated%20properties%20in%20Ahmedabad."
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Message Shreeji Realtors on WhatsApp (+91 89808 00903)"
+          href="mailto:info@sunfloragroup.com?subject=SUNFLORA%20GROUP%20Property%20Inquiry"
+          aria-label="Email SUNFLORA GROUP Advisory Desk (info@sunfloragroup.com)"
           data-cursor="open"
-          className="inline-flex h-10 items-center gap-1.5 rounded-full px-3 text-[10px] font-semibold uppercase tracking-[0.16em] text-white transition-colors hover:bg-emerald-500/20 hover:text-emerald-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange sm:h-11 sm:px-3.5"
+          className="inline-flex h-10 items-center gap-1.5 rounded-full px-3 text-[10px] font-semibold uppercase tracking-[0.16em] text-white transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange sm:h-11 sm:px-3.5"
         >
-          <PhoneCall className="h-3.5 w-3.5 text-emerald-400" aria-hidden="true" />
-          <span className="hidden sm:inline">WhatsApp</span>
+          <Mail className="h-3.5 w-3.5 text-ember" aria-hidden="true" />
+          <span className="hidden sm:inline">Email</span>
         </a>
 
         <button
           type="button"
           onClick={() => openModal("visit")}
           data-cursor="open"
-          className="inline-flex h-10 items-center gap-1.5 rounded-full bg-brand-orange-btn px-3.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-white shadow-[0_8px_20px_-6px_rgba(241,89,44,0.65)] transition-colors hover:bg-brand-orange-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white sm:h-11 sm:px-4"
+          className="inline-flex h-10 items-center gap-1.5 rounded-full bg-white px-3.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-brand-black shadow-[0_8px_20px_-6px_rgba(255,255,255,0.28)] transition-colors hover:bg-brand-orange hover:text-brand-black focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white sm:h-11 sm:px-4"
         >
           <CalendarClock className="h-3.5 w-3.5" aria-hidden="true" />
           <span>
@@ -97,7 +96,7 @@ export function ConversionDock() {
       <dialog
         ref={dialogRef}
         data-lenis-prevent
-        aria-label="Shreeji Realtors Concierge Desk"
+        aria-label="SUNFLORA GROUP Concierge Desk"
         onCancel={() => setOpen(false)}
         onClick={(e) => {
           if (e.target === dialogRef.current) closeModal();
@@ -105,12 +104,14 @@ export function ConversionDock() {
         className="m-auto max-h-[90vh] w-[94vw] max-w-2xl overflow-y-auto rounded-[4px] border border-white/15 bg-obsidian p-0 text-white shadow-[0_28px_80px_-12px_rgba(0,0,0,0.88)] backdrop:bg-obsidian/80 backdrop:backdrop-blur-md"
       >
         <div className="border-b border-white/10 bg-brand-black-soft px-5 py-4 sm:px-7">
-          <div className="flex items-center justify-between gap-4">
-            <div
-              role="tablist"
-              aria-label="Concierge Request Type"
-              className="inline-flex gap-1.5 rounded-[2px] border border-white/15 bg-obsidian p-1"
-            >
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div className="flex items-center gap-3">
+              <BrandLogo variant="icon" size="sm" tone="light" decorative />
+              <div
+                role="tablist"
+                aria-label="Concierge Request Type"
+                className="inline-flex gap-1.5 rounded-[2px] border border-white/15 bg-obsidian p-1"
+              >
               <button
                 type="button"
                 role="tab"
@@ -119,7 +120,7 @@ export function ConversionDock() {
                 className={cn(
                   "rounded-[2px] px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.16em] transition-colors",
                   activeTab === "inquiry"
-                    ? "bg-brand-orange-btn text-white"
+                    ? "bg-white text-brand-black"
                     : "text-slate-light hover:text-white"
                 )}
               >
@@ -133,12 +134,13 @@ export function ConversionDock() {
                 className={cn(
                   "rounded-[2px] px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.16em] transition-colors",
                   activeTab === "visit"
-                    ? "bg-brand-orange-btn text-white"
+                    ? "bg-white text-brand-black"
                     : "text-slate-light hover:text-white"
                 )}
               >
                 Book Site Visit
               </button>
+              </div>
             </div>
 
             <button
@@ -159,12 +161,12 @@ export function ConversionDock() {
                 tone="dark"
                 showVisitDate={false}
                 defaultInterest={
-                  pathname.includes("/sell")
-                    ? "Asset Disposition / Selling"
-                    : "Residential Acquisition"
+                  pathname.includes("/commercial")
+                    ? "Commercial & Retail Space"
+                    : "Residential Project Inquiry"
                 }
                 defaultMessage={`Regarding ${contextLabel}`}
-                title="Direct Advisory Desk"
+                title="Direct Project Desk"
               />
             ) : (
               <SiteVisitForm

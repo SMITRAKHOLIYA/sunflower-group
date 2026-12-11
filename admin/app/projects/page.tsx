@@ -249,7 +249,7 @@ export default function AdminProjectsPage() {
               </button>
               <button
                 type="submit"
-                className="bg-gold px-4 py-2 text-xs font-semibold uppercase text-[#17191B]"
+                className="bg-gold px-4 py-2 text-xs font-semibold uppercase text-white hover:bg-gold-hover"
               >
                 Create {bulkCount} Units
               </button>

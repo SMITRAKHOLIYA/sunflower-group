@@ -138,8 +138,8 @@ export function ArchitecturalPreloader() {
     <div
       aria-hidden="true"
       className={cn(
-        "shreeji-preloader pointer-events-none fixed inset-0 z-[90] flex flex-col justify-between overflow-hidden bg-obsidian px-6 py-8 text-white sm:px-10 sm:py-10 lg:px-14",
-        phase === "revealing" && "shreeji-preloader--exiting"
+        "sunflora-preloader pointer-events-none fixed inset-0 z-[90] flex flex-col justify-between overflow-hidden bg-obsidian px-6 py-8 text-white sm:px-10 sm:py-10 lg:px-14",
+        phase === "revealing" && "sunflora-preloader--exiting"
       )}
     >
       {/* Subtle 80px Architectural Grid & Radial Glow */}
@@ -150,33 +150,32 @@ export function ArchitecturalPreloader() {
       <div className="relative z-10 flex items-center justify-between border-b border-white/12 pb-4 text-[10px] font-semibold uppercase tracking-[0.26em] text-slate-light">
         <span className="inline-flex items-center gap-2.5">
           <span className="h-1.5 w-1.5 rotate-45 bg-brand-orange" />
-          <span>Shreeji Realtors &bull; Ahmedabad</span>
+          <span>SUNFLORA GROUP &bull; Ahmedabad</span>
         </span>
         <span className="tabular-nums text-ember">23.0225&deg; N / 72.5714&deg; E</span>
       </div>
 
-      {/* Center Monogram Reveal Plate */}
+      {/* Center Seal Reveal Plate */}
       <div className="relative z-10 flex flex-col items-center justify-center text-center">
-        <div className="relative flex h-24 w-24 items-center justify-center rounded-[2px] border border-white/15 bg-canvas p-3 shadow-[0_24px_60px_-20px_rgba(241,89,44,0.35)] sm:h-28 sm:w-28">
+        <div className="relative flex h-28 w-28 items-center justify-center overflow-hidden rounded-full bg-obsidian p-0.5 ring-1 ring-white/35 shadow-[0_24px_60px_-20px_rgba(255,255,255,0.22)] sm:h-32 sm:w-32">
           <Image
-            src="/branding/logos/shreeji-official-icon.png"
-            alt=""
-            width={88}
-            height={88}
-            priority
+            src="/branding/logos/sunflora-group-logo.png"
+            alt="SUNFLORA GROUP"
+            width={128}
+            height={128}
+            loading="eager"
             className="h-full w-full object-contain"
-          />
-          <span
-            className="absolute inset-x-0 bottom-0 h-[2px] origin-left bg-brand-orange transition-transform duration-150"
-            style={{ transform: `scaleX(${progress / 100})` }}
           />
         </div>
 
-        <p className="mt-7 font-editorial text-2xl italic tracking-tight text-ember sm:text-3xl">
+        <p className="mt-6 text-sm font-semibold uppercase tracking-[0.26em] text-white sm:text-base">
+          SUNFLORA GROUP
+        </p>
+        <p className="mt-3 font-editorial text-2xl italic tracking-tight text-ember sm:text-3xl">
           &ldquo;Where Life Finds Its Address.&rdquo;
         </p>
         <p className="mt-2 text-[10px] font-semibold uppercase tracking-[0.28em] text-white/60">
-          Architectural Real Estate Consultancy
+          Architectural Builders &amp; Developers
         </p>
       </div>
 

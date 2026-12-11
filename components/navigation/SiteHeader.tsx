@@ -14,32 +14,32 @@ import { MOTION } from "@/lib/tokens";
 import { cn } from "@/lib/utils";
 
 const PROPERTY_LINKS = [
-  { href: "/properties", label: "All Properties", desc: "Explore the full curated portfolio" },
-  { href: "/properties/residential", label: "Residential", desc: "Penthouses, villas & sky residences" },
-  { href: "/properties/commercial", label: "Commercial", desc: "Grade-A offices & retail spaces" },
-  { href: "/3d-experience", label: "3D & 360° Studio", desc: "Apartment walkthroughs & spatial explorer" },
+  { href: "/properties", label: "All Developments", desc: "Explore the full SUNFLORA GROUP portfolio" },
+  { href: "/properties/residential", label: "Residential", desc: "Penthouses, villas & sky residences we build" },
+  { href: "/properties/commercial", label: "Commercial", desc: "Grade-A corporate towers & retail plazas" },
+  { href: "/3d-experience", label: "3D & 360° Studio", desc: "Building walkthroughs & spatial explorer" },
 ];
 
 const NAV_LINKS = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
   { href: "/projects", label: "Projects" },
-  { href: "/services", label: "Services" },
-  { href: "/partners", label: "Partners" },
+  { href: "/services", label: "Capabilities" },
+  { href: "/partners", label: "Alliances" },
   { href: "/contact", label: "Contact" },
 ];
 
 const MOBILE_ALL_LINKS = [
   { href: "/", label: "Home", index: "01" },
-  { href: "/about", label: "About Us", index: "02" },
-  { href: "/properties", label: "Properties", index: "03", hasSub: true },
-  { href: "/projects", label: "Projects", index: "04" },
+  { href: "/about", label: "About SUNFLORA GROUP", index: "02" },
+  { href: "/properties", label: "Developments", index: "03", hasSub: true },
+  { href: "/projects", label: "Signature Projects", index: "04" },
   { href: "/3d-experience", label: "3D & 360° Studio", index: "05" },
-  { href: "/services", label: "Advisory Services", index: "06" },
-  { href: "/partners", label: "Builder Partners", index: "07" },
-  { href: "/team", label: "Leadership & Team", index: "08" },
-  { href: "/blog", label: "Market Journal", index: "09" },
-  { href: "/contact", label: "Contact Desk", index: "10" },
+  { href: "/services", label: "Building Capabilities", index: "06" },
+  { href: "/partners", label: "Design & Engineering Partners", index: "07" },
+  { href: "/team", label: "Leadership & Engineers", index: "08" },
+  { href: "/blog", label: "Construction Journal", index: "09" },
+  { href: "/contact", label: "Project Office", index: "10" },
 ];
 
 export function SiteHeader() {
@@ -165,7 +165,7 @@ export function SiteHeader() {
           className={cn(
             "pointer-events-auto relative mx-auto flex h-[62px] w-full max-w-[1360px] items-center justify-between rounded-[6px] border px-4 transition-[background-color,border-color,box-shadow,backdrop-filter] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] sm:h-[68px] sm:px-6 lg:px-8",
             scrolled
-              ? "border-white/20 bg-obsidian/90 backdrop-blur-2xl shadow-[0_24px_60px_-14px_rgba(0,0,0,0.92),0_0_0_1px_rgba(241,89,44,0.16)]"
+              ? "border-white/20 bg-obsidian/90 backdrop-blur-2xl shadow-[0_24px_60px_-14px_rgba(0,0,0,0.92),0_0_0_1px_rgba(255,255,255,0.14)]"
               : "border-white/14 bg-obsidian/64 backdrop-blur-xl shadow-[0_18px_46px_-18px_rgba(0,0,0,0.75)]"
           )}
         >
@@ -178,9 +178,9 @@ export function SiteHeader() {
           <Link
             href="/"
             className="flex shrink-0 items-center py-1"
-            aria-label="Shreeji Realtors Home"
+            aria-label="SUNFLORA GROUP Home"
           >
-            <BrandLogo variant="horizontal" tone="light" />
+            <BrandLogo variant="horizontal" tone="light" eager />
           </Link>
 
           {/* Desktop Navigation */}
@@ -387,12 +387,12 @@ export function SiteHeader() {
               <span className="tabular-nums">{favorites.length}</span>
             </Link>
             <PremiumButton
-              href="/contact?interest=Asset+Disposition+%2F+Selling"
+              href="/contact?interest=Site+Visit+%2F+Project+Tour"
               variant="primary-dark"
               size="sm"
               sheen
             >
-              <span>Sell With Us</span>
+              <span>Book Site Visit</span>
               <ArrowUpRight className="arrow-tr h-3.5 w-3.5" aria-hidden="true" />
             </PremiumButton>
           </div>
@@ -425,7 +425,7 @@ export function SiteHeader() {
             <Link
               href="/"
               onClick={closeMobileMenu}
-              aria-label="Shreeji Realtors Home"
+              aria-label="SUNFLORA GROUP Home"
             >
               <BrandLogo variant="horizontal" tone="light" />
             </Link>
@@ -552,23 +552,23 @@ export function SiteHeader() {
             </div>
             <div className="grid gap-3 sm:grid-cols-2">
               <PremiumButton
-                href="/contact?interest=Asset+Disposition+%2F+Selling"
+                href="/contact?interest=Site+Visit+%2F+Project+Tour"
                 variant="primary-dark"
                 size="md"
                 onClick={closeMobileMenu}
                 className="w-full"
               >
-                <span>Request Valuation</span>
+                <span>Book Site Visit</span>
                 <ArrowUpRight className="arrow-tr h-3.5 w-3.5" aria-hidden="true" />
               </PremiumButton>
               <PremiumButton
-                href="/contact"
+                href="/contact?interest=Land+%2F+Joint+Development"
                 variant="outline-dark"
                 size="md"
                 onClick={closeMobileMenu}
                 className="w-full"
               >
-                <span>Book Consultation</span>
+                <span>Land &amp; JV Inquiry</span>
               </PremiumButton>
             </div>
           </div>

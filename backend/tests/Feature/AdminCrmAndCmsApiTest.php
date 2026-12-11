@@ -23,7 +23,7 @@ class AdminCrmAndCmsApiTest extends TestCase
 
     public function test_dashboard_returns_real_database_kpis_and_charts(): void
     {
-        $admin = User::where('email', 'admin@shreejirealtors.com')->firstOrFail();
+        $admin = User::where('email', 'admin@sunfloragroup.com')->firstOrFail();
         $token = $admin->createToken('admin')->plainTextToken;
 
         $this->withToken($token)
@@ -51,7 +51,7 @@ class AdminCrmAndCmsApiTest extends TestCase
 
     public function test_role_permissions_are_enforced_on_backend(): void
     {
-        $executive = User::where('email', 'executive@shreejirealtors.com')->firstOrFail();
+        $executive = User::where('email', 'executive@sunfloragroup.com')->firstOrFail();
         $execToken = $executive->createToken('exec')->plainTextToken;
 
         // Executive can view CRM leads
@@ -71,8 +71,8 @@ class AdminCrmAndCmsApiTest extends TestCase
 
     public function test_lead_crm_pipeline_assignment_and_export(): void
     {
-        $admin = User::where('email', 'admin@shreejirealtors.com')->firstOrFail();
-        $executive = User::where('email', 'executive@shreejirealtors.com')->firstOrFail();
+        $admin = User::where('email', 'admin@sunfloragroup.com')->firstOrFail();
+        $executive = User::where('email', 'executive@sunfloragroup.com')->firstOrFail();
         $token = $admin->createToken('admin')->plainTextToken;
 
         $inquiry = Inquiry::create([
@@ -102,7 +102,7 @@ class AdminCrmAndCmsApiTest extends TestCase
 
     public function test_bulk_unit_creation_cms_seo_and_settings_masking(): void
     {
-        $admin = User::where('email', 'admin@shreejirealtors.com')->firstOrFail();
+        $admin = User::where('email', 'admin@sunfloragroup.com')->firstOrFail();
         $token = $admin->createToken('admin')->plainTextToken;
         $floor = Floor::firstOrFail();
 
@@ -139,7 +139,7 @@ class AdminCrmAndCmsApiTest extends TestCase
             ->postJson('/api/v1/admin/seo', [
                 'page_key' => 'home',
                 'slug' => '/',
-                'meta_title' => 'Shreeji Realtors | Ahmedabad Luxury Real Estate',
+                'meta_title' => 'SUNFLORA GROUP | Ahmedabad Luxury Real Estate',
                 'is_indexed' => true,
             ])
             ->assertOk();

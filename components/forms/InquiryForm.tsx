@@ -36,11 +36,11 @@ interface InquiryFormProps {
 
 export function InquiryForm({
   propertyId,
-  defaultInterest = "Residential Acquisition",
+  defaultInterest = "Residential Project Inquiry",
   defaultMessage = "",
   showVisitDate = true,
   tone = "light",
-  title = "Request Private Consultation",
+  title = "Request Project Information",
 }: InquiryFormProps) {
   const headingId = useId();
   const isDark = tone === "dark";
@@ -163,7 +163,7 @@ export function InquiryForm({
           isDark ? "text-brand-orange" : "text-brand-orange-ink"
         )}
       >
-        Private Desk Inquiry
+        SUNFLORA GROUP Project Desk
       </span>
       <h3
         id={headingId}
@@ -323,7 +323,7 @@ export function InquiryForm({
         <div className={cn("grid gap-6", showVisitDate ? "sm:grid-cols-2" : "")}>
           <div className={isDark ? "field-group-dark" : "field-group"}>
             <label htmlFor={`${headingId}-interest`} className={staticLabelClass}>
-              Advisory Focus <span aria-hidden="true">*</span>
+              Inquiry Type <span aria-hidden="true">*</span>
             </label>
             <select
               id={`${headingId}-interest`}
@@ -334,11 +334,11 @@ export function InquiryForm({
                 isDark && "bg-surface-charcoal [&>option]:bg-surface-charcoal"
               )}
             >
-              <option value="Asset Disposition / Selling">Asset Disposition / Selling</option>
-              <option value="Residential Acquisition">Residential Acquisition</option>
-              <option value="Executive Leasing">Executive Leasing</option>
-              <option value="Commercial & Retail">Commercial &amp; Retail</option>
-              <option value="Investment Consultation">Investment Consultation</option>
+              <option value="Residential Project Inquiry">Residential Project Inquiry</option>
+              <option value="Commercial & Retail Space">Commercial &amp; Retail Space</option>
+              <option value="Site Visit / Sample Flat Tour">Site Visit / Sample Flat Tour</option>
+              <option value="Land / Joint Development">Land / Joint Development</option>
+              <option value="Corporate & Bulk Allocation">Corporate &amp; Bulk Allocation</option>
             </select>
           </div>
 
@@ -395,7 +395,7 @@ export function InquiryForm({
           className="w-full disabled:pointer-events-none disabled:opacity-60"
         >
           <Send className="arrow-tr h-3.5 w-3.5" aria-hidden="true" />
-          <span>{isSubmitting ? "Submitting..." : "Submit Advisory Request"}</span>
+          <span>{isSubmitting ? "Submitting..." : "Submit Project Inquiry"}</span>
         </PremiumButton>
       </div>
     </form>

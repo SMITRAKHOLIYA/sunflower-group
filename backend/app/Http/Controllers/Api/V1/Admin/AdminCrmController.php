@@ -121,7 +121,7 @@ class AdminCrmController extends Controller
                 ]);
             }
             fclose($out);
-        }, 'shreeji-leads-export.csv', ['Content-Type' => 'text/csv']);
+        }, 'sunflora-leads-export.csv', ['Content-Type' => 'text/csv']);
     }
 
     public function executives(): JsonResponse

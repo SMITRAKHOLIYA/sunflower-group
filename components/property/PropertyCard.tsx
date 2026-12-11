@@ -87,7 +87,7 @@ export function PropertyCard({
 
         <div className="absolute left-4 top-4 z-20 flex flex-wrap items-center gap-2">
           {property.featured && (
-            <span className="rounded-full bg-brand-orange-btn px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-white">
+            <span className="rounded-full border border-white/25 bg-brand-orange-btn px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-white">
               Featured
             </span>
           )}
@@ -108,7 +108,7 @@ export function PropertyCard({
           className={cn(
             "icon-hover absolute right-4 top-4 z-20 flex h-11 w-11 items-center justify-center rounded-full border backdrop-blur-md",
             favored
-              ? "border-brand-orange bg-brand-orange-btn text-white"
+              ? "border-white bg-white text-obsidian"
               : "icon-hover-tint-dark border-white/35 bg-obsidian/65 text-white"
           )}
         >
@@ -181,9 +181,9 @@ export function PropertyCard({
           <div className="mt-5 flex items-center justify-between">
             <span className="text-[11px] font-medium uppercase tracking-[0.18em] text-slate">
               {property.purpose === "sale"
-                ? "Acquisition"
+                ? "Residential"
                 : property.purpose === "rent"
-                ? "Executive Lease"
+                ? "Leasehold"
                 : "Commercial"}
             </span>
             <Link

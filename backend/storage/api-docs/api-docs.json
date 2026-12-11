@@ -1,10 +1,10 @@
 {
     "openapi": "3.0.0",
     "info": {
-        "title": "Shreeji Realtors API v1",
-        "description": "Production REST API for Shreeji Realtors (Ahmedabad, Gujarat) — Properties, Projects, Customer Portal, Inquiries, Site Visits, and Media Storage.",
+        "title": "SUNFLORA GROUP API v1",
+        "description": "Production REST API for SUNFLORA GROUP (Ahmedabad, Gujarat) — Properties, Projects, Customer Portal, Inquiries, Site Visits, and Media Storage.",
         "contact": {
-            "email": "advisory@shreejirealtors.com"
+            "email": "advisory@sunfloragroup.com"
         },
         "version": "1.0.0"
     },

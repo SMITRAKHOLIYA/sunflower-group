@@ -1,5 +1,6 @@
 import React from "react";
-import { ArrowLeft, Compass } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
+import { BrandLogo } from "@/components/branding/BrandLogo";
 import { PremiumButton } from "@/components/shared/PremiumButton";
 
 export default function NotFound() {
@@ -18,16 +19,16 @@ export default function NotFound() {
           aria-hidden="true"
           className="absolute inset-x-0 top-0 h-[2px] bg-brand-orange"
         />
-        <Compass className="mx-auto h-10 w-10 text-brand-orange" aria-hidden="true" />
+        <BrandLogo variant="icon" size="lg" tone="light" className="mx-auto" />
         <p className="mt-5 tabular-nums text-[11px] font-semibold uppercase tracking-[0.26em] text-ember">
-          404 &bull; Address Not Found
+          404 &bull; SUNFLORA GROUP
         </p>
         <h1 className="mt-3 font-editorial text-4xl font-medium text-white sm:text-5xl">
           This Page Could Not Be Located.
         </h1>
         <p className="mt-4 text-sm leading-relaxed text-slate-light">
           The address you requested may have moved or is not part of the
-          Shreeji Realtors showcase. Return to our homepage or explore curated
+          SUNFLORA GROUP showcase. Return to our homepage or explore curated
           properties in Ahmedabad.
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-4">

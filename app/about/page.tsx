@@ -7,6 +7,7 @@ import { RouteTransitionSurface } from "@/components/shared/RouteTransition";
 import { SectionHeader } from "@/components/shared/SectionHeader";
 import { PlaceholderNotice } from "@/components/shared/PlaceholderNotice";
 import { PremiumButton } from "@/components/shared/PremiumButton";
+import { BrandLogo } from "@/components/branding/BrandLogo";
 import { Container, Eyebrow, Section } from "@/components/shared/Primitives";
 import {
   EditorialReveal,
@@ -17,26 +18,26 @@ import {
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Discover the story, architectural philosophy, and Ahmedabad market focus of Shreeji Realtors.",
+    "Discover the story, architectural philosophy, construction rigor, and Ahmedabad developments of SUNFLORA GROUP.",
 };
 
 const PILLARS = [
   {
     index: "01",
-    title: "Architectural Lens",
-    desc: "We evaluate properties beyond square footage—examining daylighting, ventilation, proportion, and urban context.",
+    title: "Architectural & Spatial Craft",
+    desc: "We design and build beyond square footage—engineering natural daylighting, cross-ventilation, structural proportion, and urban context.",
     icon: Compass,
   },
   {
     index: "02",
-    title: "Fiduciary Transparency",
-    desc: "Clear communication on RERA records, title clarity, and realistic market benchmarks without inflated claims.",
+    title: "Structural & RERA Integrity",
+    desc: "Seismic-compliant engineering, clear land titles, GUJRERA registration transparency, and honest delivery milestones.",
     icon: Scale,
   },
   {
     index: "03",
-    title: "Long-Term Stewardship",
-    desc: "Relationships built over decades across Ahmedabad's evolving residential and commercial corridors.",
+    title: "Generational Stewardship",
+    desc: "Buildings constructed to age gracefully across Ahmedabad's residential and commercial growth corridors.",
     icon: ShieldCheck,
   },
 ];
@@ -53,7 +54,7 @@ export default function AboutPage() {
             <span className="italic text-brand-orange">Its Address.</span>
           </>
         }
-        description="Shreeji Realtors is a luxury real estate consultancy dedicated to thoughtful residential, commercial, and seller disposition advisory in Ahmedabad, Gujarat."
+        description="SUNFLORA GROUP is a residential and commercial builder and property developer crafting enduring homes, courtyard villas, and corporate landmarks in Ahmedabad, Gujarat."
         breadcrumbs={[{ label: "About Us" }]}
         backgroundImage="/images/residential-sanctuary.jpg"
       />
@@ -67,35 +68,37 @@ export default function AboutPage() {
 
           <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
             <EditorialReveal className="lg:col-span-6">
+              <BrandLogo variant="horizontal" tone="dark" className="mb-6" />
               <SectionHeader
                 index="01.A"
-                eyebrow="Ahmedabad Roots"
-                title="Curated Real Estate Consultancy for Modern Gujarat"
+                eyebrow="Ahmedabad Builders"
+                title="Building Signature Architecture for Modern Gujarat"
               />
               <p className="mt-6 text-base leading-relaxed text-brand-black">
                 Ahmedabad&rsquo;s built environment bridges centuries of craft
-                and contemporary architectural ambition. From tree-lined
-                bungalow lanes in Ambli–Bopal and Sindhu Bhavan Road to the
+                and contemporary architectural ambition. From low-density
+                bungalow enclaves in Ambli–Bopal and Sindhu Bhavan Road to the
                 commercial skyline along SG Highway and the GIFT City corridor,
-                choosing or positioning the right address requires both local
-                nuance and disciplined analysis.
+                every structure we build balances enduring engineering with calm
+                everyday livability.
               </p>
               <p className="mt-4 text-sm leading-relaxed text-slate sm:text-base">
-                Shreeji Realtors partners with property owners, homeowners,
-                family offices, NRIs, and corporate occupiers to navigate
-                dispositions, acquisitions, and leasing mandates with discretion.
+                SUNFLORA GROUP designs, engineers, and delivers residential
+                towers, courtyard villas, and Grade-A commercial spaces directly
+                from foundation to handover—alongside transparent joint
+                developments with Ahmedabad landowners.
               </p>
               <div className="mt-8 flex flex-wrap gap-4">
-                <PremiumButton href="/team" variant="dark" size="lg">
-                  <span>Meet Our Team</span>
+                <PremiumButton href="/projects" variant="dark" size="lg">
+                  <span>Explore Our Projects</span>
                   <ArrowRight className="arrow-r h-4 w-4" aria-hidden="true" />
                 </PremiumButton>
                 <PremiumButton
-                  href="/contact?interest=Asset+Disposition+%2F+Selling"
+                  href="/contact?interest=Land+%2F+Joint+Development"
                   variant="outline-orange"
                   size="lg"
                 >
-                  <span>Sell With Us</span>
+                  <span>Land &amp; JV Partnerships</span>
                 </PremiumButton>
               </div>
             </EditorialReveal>
@@ -105,7 +108,7 @@ export default function AboutPage() {
                 <ParallaxFrame className="aspect-[4/3]">
                   <Image
                     src="/images/residential-sanctuary.jpg"
-                    alt="Shreeji Realtors luxury residential interior"
+                    alt="SUNFLORA GROUP luxury residential interior"
                     fill
                     sizes="(max-width: 1024px) 100vw, 50vw"
                     className="scale-105 object-cover"

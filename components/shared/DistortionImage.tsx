@@ -86,7 +86,7 @@ export function DistortionImage({
         wrapEl.style.transform = `translate3d(${s.shiftX.toFixed(2)}px, ${s.shiftY.toFixed(2)}px, 0) scale(1.06)`;
       }
       if (sheenRef.current) {
-        sheenRef.current.style.background = `radial-gradient(320px circle at ${(s.px * 100).toFixed(1)}% ${(s.py * 100).toFixed(1)}%, rgba(241, 89, 44, 0.18), transparent 65%)`;
+        sheenRef.current.style.background = `radial-gradient(320px circle at ${(s.px * 100).toFixed(1)}% ${(s.py * 100).toFixed(1)}%, rgba(255, 255, 255, 0.14), transparent 65%)`;
       }
 
       rafId = window.requestAnimationFrame(tick);

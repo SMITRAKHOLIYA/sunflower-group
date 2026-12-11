@@ -247,7 +247,7 @@ export function WalkthroughExperience({
                 className={cn(
                   "rounded-[2px] border px-3 py-1.5 text-xs font-medium transition-colors",
                   isSelected
-                    ? "border-brand-orange bg-brand-orange-btn text-white"
+                    ? "border-white bg-white text-brand-black"
                     : "border-white/15 bg-obsidian text-white/80 hover:border-white/40 hover:text-white"
                 )}
               >
@@ -271,7 +271,7 @@ export function WalkthroughExperience({
             className={cn(
               "inline-flex items-center gap-1.5 rounded-[2px] px-3 py-1.5 text-[11px] font-semibold uppercase tracking-[0.16em] transition-colors",
               activeTab === "walkthrough"
-                ? "bg-brand-orange-btn text-white"
+                ? "bg-white text-brand-black"
                 : "text-slate-light hover:text-white"
             )}
           >
@@ -286,7 +286,7 @@ export function WalkthroughExperience({
             className={cn(
               "inline-flex items-center gap-1.5 rounded-[2px] px-3 py-1.5 text-[11px] font-semibold uppercase tracking-[0.16em] transition-colors",
               activeTab === "panorama"
-                ? "bg-brand-orange-btn text-white"
+                ? "bg-white text-brand-black"
                 : "text-slate-light hover:text-white"
             )}
           >
@@ -301,7 +301,7 @@ export function WalkthroughExperience({
             className={cn(
               "inline-flex items-center gap-1.5 rounded-[2px] px-3 py-1.5 text-[11px] font-semibold uppercase tracking-[0.16em] transition-colors",
               activeTab === "spatial"
-                ? "bg-brand-orange-btn text-white"
+                ? "bg-white text-brand-black"
                 : "text-slate-light hover:text-white"
             )}
           >
@@ -425,7 +425,7 @@ export function WalkthroughExperience({
                       className={cn(
                         "inline-flex items-center gap-1.5 rounded-[2px] border px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.18em] backdrop-blur-md transition-colors",
                         gyroEnabled
-                          ? "border-brand-orange bg-brand-orange-btn text-white"
+                          ? "border-white bg-white text-brand-black"
                           : "border-white/25 bg-obsidian/85 text-white hover:border-white/50"
                       )}
                     >
@@ -462,7 +462,7 @@ export function WalkthroughExperience({
                   variant="primary-dark"
                   size="sm"
                   sheen
-                  className="pointer-events-auto shadow-[0_14px_34px_-10px_rgba(241,89,44,0.65)]"
+                  className="pointer-events-auto shadow-[0_14px_34px_-10px_rgba(255,255,255,0.28)]"
                 >
                   <CalendarClock className="h-4 w-4" aria-hidden="true" />
                   <span>Book a Site Visit</span>

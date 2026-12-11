@@ -5,19 +5,19 @@ import { Container, Section } from "@/components/shared/Primitives";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "Privacy policy and data handling principles for Shreeji Realtors.",
+  description: "Privacy policy and data handling principles for SUNFLORA GROUP.",
 };
 
 const PRIVACY_SECTIONS = [
   {
     index: "01",
     title: "Information We Collect",
-    body: "When you submit an inquiry or schedule a private consultation on Shreeji Realtors, we collect only the contact details and property preferences you voluntarily provide (such as name, email, phone number, and advisory notes). In Phase 1, form submissions are simulated locally in your browser.",
+    body: "When you submit a project inquiry or schedule a site visit on SUNFLORA GROUP, we collect only the contact details and property preferences you voluntarily provide (such as name, email, phone number, and project notes). In Phase 1, form submissions are simulated locally in your browser.",
   },
   {
     index: "02",
     title: "How We Use Information",
-    body: "Information shared with Shreeji Realtors is used strictly to respond to property inquiries, coordinate site visits in Ahmedabad, and provide requested real estate advisory services. We do not sell client contact data to third parties.",
+    body: "Information shared with SUNFLORA GROUP is used strictly to respond to project inquiries, coordinate site visits in Ahmedabad, and provide requested floor plans or joint-development information. We do not sell client contact data to third parties.",
   },
   {
     index: "03",
@@ -27,7 +27,7 @@ const PRIVACY_SECTIONS = [
   {
     index: "04",
     title: "Contact Regarding Privacy",
-    body: "For privacy inquiries, contact advisory@shreejirealtors.com.",
+    body: "For privacy inquiries, contact advisory@sunfloragroup.com.",
   },
 ];
 

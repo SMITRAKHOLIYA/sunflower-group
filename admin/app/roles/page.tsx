@@ -152,7 +152,7 @@ export default function AdminRolesPage() {
             setFormError(null);
             setAddModalOpen(true);
           }}
-          className="inline-flex h-10 items-center gap-2 rounded-full bg-gold px-5 text-xs font-semibold uppercase tracking-wider text-white shadow-[0_8px_20px_-6px_rgba(241,89,44,0.55)] transition-colors hover:bg-gold-hover"
+          className="inline-flex h-10 items-center gap-2 rounded-full bg-gold px-5 text-xs font-semibold uppercase tracking-wider text-white shadow-[0_8px_20px_-6px_rgba(24,24,27,0.35)] transition-colors hover:bg-gold-hover"
         >
           <UserPlus className="h-4 w-4" aria-hidden="true" />
           <span>Add Person</span>
@@ -330,7 +330,7 @@ export default function AdminRolesPage() {
                   required
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  placeholder="name@shreejirealtors.com"
+                  placeholder="name@sunfloragroup.com"
                   className="mt-1 h-10 w-full rounded-xl border border-line bg-canvas px-3.5 text-sm focus:border-gold focus:outline-none"
                 />
               </div>

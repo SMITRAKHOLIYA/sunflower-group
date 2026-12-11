@@ -43,7 +43,7 @@ export interface PaginatedResponse<T> {
 function getAuthToken(): string | null {
   if (typeof window === "undefined") return null;
   try {
-    return window.localStorage.getItem("shreeji_auth_token");
+    return window.localStorage.getItem("sunflora_auth_token");
   } catch {
     return null;
   }
@@ -166,7 +166,7 @@ function mapApiProperty(raw: Record<string, unknown>): Property {
         String(raw.rera_number ?? "") ||
         (raw.builder as Record<string, unknown> | undefined)?.rera_registration_no?.toString() ||
         "GUJRERA Verified",
-      note: "Synced from Shreeji Realtors Laravel API.",
+      note: "Synced from SUNFLORA GROUP Laravel API.",
     },
     coordinatesPlaceholder: `${String(raw.locality ?? "Ahmedabad")}, Gujarat`,
   };
@@ -264,7 +264,7 @@ function mapApiProject(raw: Record<string, unknown>): Project {
         }))
       : [],
     builderName: builderObj?.name ? String(builderObj.name) : "Partner Developer",
-    availabilityNote: "Live project hierarchy synced from Shreeji Realtors Laravel CRM.",
+    availabilityNote: "Live project hierarchy synced from SUNFLORA GROUP Laravel CRM.",
     reraNumber: raw.rera_number ? String(raw.rera_number) : undefined,
     has3dExperience: Boolean(raw.has_3d_experience ?? true),
   };

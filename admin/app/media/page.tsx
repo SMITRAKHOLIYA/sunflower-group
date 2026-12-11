@@ -116,7 +116,7 @@ export default function AdminMediaPage() {
         <button
           type="submit"
           disabled={uploading}
-          className="inline-flex h-10 items-center justify-center gap-2 bg-gold px-4 text-xs font-semibold uppercase text-[#17191B]"
+          className="inline-flex h-10 items-center justify-center gap-2 bg-gold px-4 text-xs font-semibold uppercase text-white hover:bg-gold-hover"
         >
           <Upload className="h-4 w-4" />
           <span>{uploading ? "Uploading..." : "Upload Asset"}</span>

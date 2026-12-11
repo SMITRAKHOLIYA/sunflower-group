@@ -33,9 +33,9 @@ function ArchitecturalSculpture({
   const sliceMatRef = useRef<THREE.MeshStandardMaterial | null>(null);
 
   const dummy = useMemo(() => new THREE.Object3D(), []);
-  const emberColor = useMemo(() => new THREE.Color("#f1592c"), []);
-  const goldColor = useMemo(() => new THREE.Color("#d4a276"), []);
-  const limestoneColor = useMemo(() => new THREE.Color("#8c5530"), []);
+  const emberColor = useMemo(() => new THREE.Color("#ffffff"), []);
+  const goldColor = useMemo(() => new THREE.Color("#d4d4d8"), []);
+  const limestoneColor = useMemo(() => new THREE.Color("#71717a"), []);
   const tempColor = useMemo(() => new THREE.Color(), []);
 
   const smoothedP = useRef(0);
@@ -113,15 +113,15 @@ function ArchitecturalSculpture({
   return (
     <group>
       <ambientLight intensity={0.35} />
-      <directionalLight ref={keyLightRef} position={[5, 4, 5]} intensity={1.4} color="#d4a276" />
-      <pointLight ref={fillLightRef} position={[-3, -2, 3]} intensity={1.3} color="#f1592c" />
+      <directionalLight ref={keyLightRef} position={[5, 4, 5]} intensity={1.4} color="#ffffff" />
+      <pointLight ref={fillLightRef} position={[-3, -2, 3]} intensity={1.3} color="#d4d4d8" />
 
       <group ref={clusterRef} position={[1.8, 0, 0]}>
         <instancedMesh ref={slicesRef} args={[undefined, undefined, SLICE_COUNT]}>
           <boxGeometry args={[1, 1, 1]} />
           <meshStandardMaterial
             ref={sliceMatRef}
-            color="#201d1a"
+            color="#18181b"
             roughness={0.45}
             metalness={0.62}
             transparent
@@ -133,7 +133,7 @@ function ArchitecturalSculpture({
           <torusGeometry args={[2.35, 0.014, 12, 96]} />
           <meshBasicMaterial
             ref={wireMatRef}
-            color="#d4a276"
+            color="#d4d4d8"
             transparent
             opacity={0.28}
           />
@@ -141,7 +141,7 @@ function ArchitecturalSculpture({
 
         <mesh ref={ringInnerRef}>
           <torusGeometry args={[1.65, 0.01, 10, 72]} />
-          <meshBasicMaterial color="#f1592c" transparent opacity={0.22} />
+          <meshBasicMaterial color="#ffffff" transparent opacity={0.22} />
         </mesh>
       </group>
     </group>

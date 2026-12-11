@@ -7,20 +7,20 @@ import { Hairline } from "@/components/shared/Primitives";
 import { ReduceEffectsToggle } from "@/components/shared/ReduceEffectsToggle";
 
 const EXPLORE_LINKS = [
-  { href: "/properties", label: "All Properties" },
-  { href: "/properties/residential", label: "Residential Portfolio" },
-  { href: "/properties/commercial", label: "Commercial Spaces" },
-  { href: "/projects", label: "Featured Projects" },
+  { href: "/properties", label: "All Developments" },
+  { href: "/properties/residential", label: "Residential Buildings" },
+  { href: "/properties/commercial", label: "Commercial Towers" },
+  { href: "/projects", label: "Signature Projects" },
   { href: "/3d-experience", label: "3D & 360° Walkthrough Studio" },
 ];
 
 const ADVISORY_LINKS = [
-  { href: "/services#exclusive-mandates-selling", label: "Sell With Shreeji" },
-  { href: "/about", label: "About Shreeji Realtors" },
-  { href: "/services", label: "Advisory Services" },
-  { href: "/partners", label: "Builder Partners" },
-  { href: "/team", label: "Leadership & Team" },
-  { href: "/blog", label: "Market Journal" },
+  { href: "/about", label: "About SUNFLORA GROUP" },
+  { href: "/services", label: "Construction & Capabilities" },
+  { href: "/services#land-joint-ventures", label: "Land & Joint Ventures" },
+  { href: "/partners", label: "Design & Engineering Partners" },
+  { href: "/team", label: "Leadership & Engineers" },
+  { href: "/blog", label: "Construction Journal" },
 ];
 
 const LEGAL_LINKS = [
@@ -45,43 +45,41 @@ export function SiteFooter() {
         <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-12">
           {/* Identity & Address */}
           <div className="sm:col-span-2 lg:col-span-4">
-            <Link href="/" aria-label="Shreeji Realtors Home" className="inline-block">
-              <BrandLogo variant="horizontal" tone="light" />
+            <Link href="/" aria-label="SUNFLORA GROUP Home" className="inline-block">
+              <BrandLogo variant="horizontal" tone="light" size="lg" />
             </Link>
             <p className="mt-6 font-editorial text-2xl italic tracking-tight text-ember">
               &ldquo;Where Life Finds Its Address.&rdquo;
             </p>
             <p className="mt-3 max-w-sm text-sm leading-relaxed text-slate-light">
-              Architectural real estate consultancy serving property owners,
-              discerning homeowners, investors, and commercial occupiers across
-              Ahmedabad, Gujarat.
+              SUNFLORA GROUP is a residential and commercial builder and
+              property developer crafting landmark towers, courtyard villas,
+              and corporate spaces across Ahmedabad, Gujarat.
             </p>
 
             <div className="mt-7 space-y-3 border-t border-white/10 pt-6 text-sm text-white/85">
               <div className="flex items-start gap-3">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-brand-orange" aria-hidden="true" />
                 <span className="leading-relaxed">
-                  FF-123, Sun South Rays, Opp. Shell Petrol Pump, Behind
-                  Shaligram Prime, South Bopal, Ahmedabad, Gujarat, 380057,
-                  India.
+                  South Bopal Advisory Desk, Ahmedabad, Gujarat 380057, India.
                 </span>
               </div>
               <div className="flex items-center gap-3">
                 <Phone className="h-4 w-4 shrink-0 text-brand-orange" aria-hidden="true" />
                 <a
-                  href="tel:+918980800903"
+                  href="tel:+917940001000"
                   className="link-underline inline-flex min-h-11 items-center tabular-nums hover:text-brand-orange sm:min-h-0"
                 >
-                  +91 89808 00903
+                  +91 79 4000 1000
                 </a>
               </div>
               <div className="flex items-center gap-3">
                 <Mail className="h-4 w-4 shrink-0 text-brand-orange" aria-hidden="true" />
                 <a
-                  href="mailto:info@shreejirealtors.com"
+                  href="mailto:info@sunfloragroup.com"
                   className="link-underline inline-flex min-h-11 items-center hover:text-brand-orange sm:min-h-0"
                 >
-                  info@shreejirealtors.com
+                  info@sunfloragroup.com
                 </a>
               </div>
             </div>
@@ -90,7 +88,7 @@ export function SiteFooter() {
           {/* Portfolio Links */}
           <div className="lg:col-span-2 lg:col-start-6">
             <h2 className="text-[11px] font-semibold uppercase tracking-[0.22em] text-brand-orange">
-              Portfolio
+              Developments
             </h2>
             <ul className="mt-4 space-y-0.5 text-sm text-slate-light sm:mt-5 sm:space-y-3">
               {EXPLORE_LINKS.map((item) => (
@@ -109,7 +107,7 @@ export function SiteFooter() {
           {/* Sellers & Advisory Links */}
           <div className="lg:col-span-3">
             <h2 className="text-[11px] font-semibold uppercase tracking-[0.22em] text-brand-orange">
-              Sellers &amp; Advisory
+              Company &amp; Craft
             </h2>
             <ul className="mt-4 space-y-0.5 text-sm text-slate-light sm:mt-5 sm:space-y-3">
               {ADVISORY_LINKS.map((item) => (
@@ -133,20 +131,20 @@ export function SiteFooter() {
                 className="absolute inset-x-0 top-0 h-[2px] bg-brand-orange"
               />
               <h2 className="text-[11px] font-semibold uppercase tracking-[0.22em] text-brand-orange">
-                Seller Desk
+                Experience Center
               </h2>
               <p className="mt-3 text-xs leading-relaxed text-slate-light">
-                Considering selling or leasing a prime Ahmedabad asset? Request a
-                confidential valuation.
+                Explore upcoming residential launches, ready spaces, or land
+                joint-development opportunities directly with SUNFLORA GROUP.
               </p>
               <PremiumButton
-                href="/contact?interest=Asset+Disposition+%2F+Selling"
+                href="/contact?interest=Site+Visit+%2F+Project+Tour"
                 variant="primary-dark"
                 size="sm"
                 sheen
                 className="mt-5 w-full"
               >
-                <span>List Property</span>
+                <span>Schedule Site Visit</span>
                 <ArrowUpRight className="arrow-tr h-3.5 w-3.5" aria-hidden="true" />
               </PremiumButton>
             </div>
@@ -157,7 +155,7 @@ export function SiteFooter() {
 
         <div className="mt-8 flex flex-col gap-4 text-xs text-slate-light sm:flex-row sm:items-center sm:justify-between">
           <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
-            <p>&copy; 2026 Shreeji Realtors. Ahmedabad, Gujarat.</p>
+            <p>&copy; 2026 SUNFLORA GROUP. Ahmedabad, Gujarat.</p>
             <span className="hidden text-white/25 sm:inline" aria-hidden="true">
               /
             </span>

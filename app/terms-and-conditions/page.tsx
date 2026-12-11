@@ -5,24 +5,24 @@ import { Container, Section } from "@/components/shared/Primitives";
 
 export const metadata: Metadata = {
   title: "Terms & Conditions",
-  description: "Terms of use and Phase 1 demonstration disclaimers for Shreeji Realtors.",
+  description: "Terms of use and Phase 1 demonstration disclaimers for SUNFLORA GROUP.",
 };
 
 const TERMS_SECTIONS = [
   {
     index: "01",
     title: "Phase 1 Frontend Demonstration Notice",
-    body: "This website is Phase 1 of the Shreeji Realtors digital platform. All sample listings, floor-plan dimensions, developer slots, and testimonial placeholders are provided solely for architectural UI and workflow demonstration and do not constitute an offer, solicitation, or representation of live available inventory.",
+    body: "This website is Phase 1 of the SUNFLORA GROUP digital platform. All sample listings, floor-plan dimensions, developer slots, and testimonial placeholders are provided solely for architectural UI and workflow demonstration and do not constitute an offer, solicitation, or representation of live available inventory.",
   },
   {
     index: "02",
     title: "RERA & Official Documentation",
-    body: "Formal property specifications, pricing schedules, and GUJRERA registration details are verified directly during live advisory engagements and will synchronize from backend records in Phase 2.",
+    body: "Formal structural specifications, pricing schedules, and GUJRERA registration details are verified directly at the SUNFLORA GROUP project office and will synchronize from backend records in Phase 2.",
   },
   {
     index: "03",
     title: "Intellectual Property",
-    body: "The Shreeji Realtors brand mark, monogram, typography system, and original editorial content are proprietary to Shreeji Realtors.",
+    body: "The SUNFLORA GROUP brand mark, monogram, typography system, and original editorial content are proprietary to SUNFLORA GROUP.",
   },
 ];
 

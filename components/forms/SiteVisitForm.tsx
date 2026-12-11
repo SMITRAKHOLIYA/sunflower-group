@@ -4,7 +4,7 @@ import React, { useEffect, useId, useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
-import { AlertCircle, CalendarClock, CheckCircle2, Phone } from "lucide-react";
+import { AlertCircle, CalendarClock, CheckCircle2, Mail } from "lucide-react";
 import { bookSiteVisit } from "@/services/api";
 import { PremiumButton } from "@/components/shared/PremiumButton";
 import { cn } from "@/lib/utils";
@@ -129,7 +129,7 @@ export function SiteVisitForm({
       });
     } catch {
       setServerError(
-        "Live scheduling backend is currently offline in this preview. Please call or WhatsApp +91 89808 00903 to confirm your visit slot."
+        "Live scheduling backend is currently offline in this preview. Please call +91 79 4000 1000 or email info@sunfloragroup.com to confirm your visit slot."
       );
     }
   };
@@ -175,7 +175,7 @@ export function SiteVisitForm({
           isDark ? "text-brand-orange" : "text-brand-orange-ink"
         )}
       >
-        Chauffeur &amp; Advisor Guided Viewing
+        Project Guided Viewing &amp; Sample Suite Tour
       </span>
       <h3
         id={headingId}
@@ -208,7 +208,7 @@ export function SiteVisitForm({
               <span className="font-mono font-semibold text-brand-orange">
                 {serverResult.referenceCode}
               </span>
-              . Our South Bopal advisory desk will confirm entry access prior to arrival.
+              . Our Ahmedabad project office will confirm entry access prior to arrival.
             </p>
           </div>
         </div>
@@ -228,13 +228,11 @@ export function SiteVisitForm({
           <div className="space-y-1.5">
             <p>{serverError}</p>
             <a
-              href="https://wa.me/918980800903"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="mailto:info@sunfloragroup.com?subject=SUNFLORA%20GROUP%20Site%20Visit%20Request"
               className="inline-flex items-center gap-1.5 font-semibold text-brand-orange underline underline-offset-4"
             >
-              <Phone className="h-3 w-3" aria-hidden="true" />
-              <span>Confirm via WhatsApp Desk</span>
+              <Mail className="h-3 w-3" aria-hidden="true" />
+              <span>Confirm via Project Email</span>
             </a>
           </div>
         </div>

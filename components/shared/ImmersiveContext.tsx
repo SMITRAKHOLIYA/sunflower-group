@@ -20,7 +20,7 @@ if (typeof window !== "undefined") {
   gsap.registerPlugin(ScrollTrigger);
 }
 
-const REDUCE_EFFECTS_STORAGE_KEY = "shreeji_reduce_effects";
+const REDUCE_EFFECTS_STORAGE_KEY = "sunflora_reduce_effects";
 const preferenceListeners = new Set<() => void>();
 
 function subscribeReducePreference(callback: () => void) {

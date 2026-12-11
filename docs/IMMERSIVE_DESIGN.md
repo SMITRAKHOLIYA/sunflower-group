@@ -1,6 +1,6 @@
-# Shreeji Realtors — Immersive WebGL & Motion Architecture (`docs/IMMERSIVE_DESIGN.md`)
+# SUNFLORA GROUP — Immersive WebGL & Motion Architecture (`docs/IMMERSIVE_DESIGN.md`)
 
-> Design ethos: **Architectural Noir, Now Alive** — obsidian (`#050505`), warm limestone (`#F5F2ED`), signal orange (`#F1592C` / `#C93B12`), and champagne ember (`#D4A276`), pairing editorial typography (`Cormorant Garamond` + `Inter`) with route-isolated WebGL, scroll choreography, and tactile real estate tools.
+> Design ethos: **Architectural Monochrome Noir** — obsidian (`#050505`), architectural alabaster (`#F5F5F4`), brushed platinum (`#D4D4D8`), and slate graphite (`#27272A` / `#3F3F46`), pairing editorial typography (`Cormorant Garamond` + `Inter`) with route-isolated WebGL, scroll choreography, and tactile construction & project discovery tools.
 
 ---
 
@@ -58,5 +58,5 @@ Zero Three.js, `@react-three/fiber`, or `@react-three/drei` modules are statical
 - **Error Boundaries & Context-Loss Recovery (`components/3d/WebGLErrorBoundary.tsx`)**:
   - Every WebGL `<Canvas>` wraps children in `WebGLErrorBoundary` AND binds a `webglcontextlost` event listener (`event.preventDefault()`) to swap immediately to photography/SVG schematic/frame-sequence fallbacks.
 - **Accessibility & User Toggle (`components/shared/ReduceEffectsToggle.tsx`)**:
-  - Respects OS `@media (prefers-reduced-motion: reduce)` everywhere and exposes an interactive `Reduce Motion / Effects` toggle in header & footer (`localStorage` key `shreeji_reduce_effects` + `<html data-reduce-effects="true">` attribute).
+  - Respects OS `@media (prefers-reduced-motion: reduce)` everywhere and exposes an interactive `Reduce Motion / Effects` toggle in header & footer (`localStorage` key `sunflora_reduce_effects` + `<html data-reduce-effects="true">` attribute).
   - Hover transforms, curtain wipes, cursor tracking, distortion filters, and `3D` scene mounts are all bypassed cleanly in reduced-effects mode without hiding any semantic HTML, copy, listings, or booking controls.

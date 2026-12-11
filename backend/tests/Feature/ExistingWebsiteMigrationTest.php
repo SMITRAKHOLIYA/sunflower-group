@@ -38,8 +38,8 @@ class ExistingWebsiteMigrationTest extends TestCase
 
         // Verify company details
         $brand = WebsiteSetting::where('key', 'brand_contact')->firstOrFail();
-        $this->assertEquals('+91 89808 00903', $brand->value['phone']);
-        $this->assertEquals('info@shreejirealtors.com', $brand->value['email']);
+        $this->assertEquals('+91 79 4000 1000', $brand->value['phone']);
+        $this->assertEquals('info@sunfloragroup.com', $brand->value['email']);
     }
 
     public function test_admin_can_verify_and_publish_extracted_property(): void

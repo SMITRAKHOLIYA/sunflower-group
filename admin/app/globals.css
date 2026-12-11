@@ -1,14 +1,14 @@
 @import "tailwindcss";
 
 :root {
-  --bg-canvas: #f4f5f7;
+  --bg-canvas: #f5f5f4;
   --bg-surface: #ffffff;
-  --bg-sidebar: #0d0e11;
-  --text-primary: #0f172a;
-  --text-muted: #64748b;
-  --border-subtle: rgba(15, 23, 42, 0.08);
-  --gold: #f1592c;
-  --gold-hover: #d9461c;
+  --bg-sidebar: #050505;
+  --text-primary: #0a0a0a;
+  --text-muted: #52525b;
+  --border-subtle: rgba(10, 10, 10, 0.1);
+  --gold: #18181b;
+  --gold-hover: #3f3f46;
 }
 
 .dark {
@@ -46,6 +46,28 @@ body {
 }
 
 :focus-visible {
-  outline: 2px solid #f1592c;
+  outline: 2px solid #767676;
   outline-offset: 2px;
+}
+
+html.dark {
+  --bg-canvas: #09090b;
+  --bg-surface: #111114;
+  --text-primary: #f4f4f5;
+  --text-muted: #a1a1aa;
+  --border-subtle: rgba(255, 255, 255, 0.12);
+  --gold: #27272a;
+  --gold-hover: #3f3f46;
+}
+
+html.dark .text-gold {
+  color: #e4e4e7;
+}
+
+html.dark .border-gold {
+  border-color: #d4d4d8;
+}
+
+html.dark .hover\:text-gold:hover {
+  color: #ffffff;
 }

@@ -1,4 +1,4 @@
-# Shreeji Realtors — Phase 4 Immersive 3D Experience & Performance Report
+# SUNFLORA GROUP — Phase 4 Immersive 3D Experience & Performance Report
 
 ## 1. Architecture Overview
 - **Engine**: Three.js + React Three Fiber (`@react-three/fiber`) + Drei (`@react-three/drei`).

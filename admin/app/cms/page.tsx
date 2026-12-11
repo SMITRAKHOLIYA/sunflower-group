@@ -27,7 +27,7 @@ export default function AdminCmsPage() {
   // Section editor
   const [heroHeadline, setHeroHeadline] = useState("Discover Spaces That Inspire Living.");
   const [heroSubtext, setHeroSubtext] = useState(
-    "Explore exceptional residential and commercial properties with Shreeji Realtors."
+    "Explore exceptional residential and commercial properties with SUNFLORA GROUP."
   );
   const [savedMsg, setSavedMsg] = useState<string | null>(null);
 
@@ -115,7 +115,7 @@ export default function AdminCmsPage() {
             type="button"
             onClick={() => setTab(t)}
             className={`px-4 py-2 text-xs font-semibold uppercase tracking-wider ${
-              tab === t ? "bg-gold text-[#17191B]" : "border border-line bg-surface"
+              tab === t ? "bg-gold text-white" : "border border-line bg-surface"
             }`}
           >
             {t === "sections" ? "Hero & Sections" : t === "blogs" ? "Blog Posts" : "Testimonials"}
@@ -149,7 +149,7 @@ export default function AdminCmsPage() {
           </div>
           <button
             type="submit"
-            className="bg-gold px-5 py-2.5 text-xs font-semibold uppercase text-[#17191B]"
+            className="bg-gold px-5 py-2.5 text-xs font-semibold uppercase text-white hover:bg-gold-hover"
           >
             Publish Section
           </button>
@@ -188,7 +188,7 @@ export default function AdminCmsPage() {
             </div>
             <button
               type="submit"
-              className="inline-flex h-10 items-center justify-center gap-1.5 bg-gold px-4 text-xs font-semibold uppercase text-[#17191B]"
+              className="inline-flex h-10 items-center justify-center gap-1.5 bg-gold px-4 text-xs font-semibold uppercase text-white hover:bg-gold-hover"
             >
               <Plus className="h-4 w-4" /> Publish Post
             </button>
@@ -249,7 +249,7 @@ export default function AdminCmsPage() {
             </div>
             <button
               type="submit"
-              className="inline-flex h-10 items-center justify-center gap-1.5 bg-gold px-4 text-xs font-semibold uppercase text-[#17191B]"
+              className="inline-flex h-10 items-center justify-center gap-1.5 bg-gold px-4 text-xs font-semibold uppercase text-white hover:bg-gold-hover"
             >
               <Plus className="h-4 w-4" /> Add Review
             </button>

@@ -179,10 +179,10 @@ export function PropertyExplorer({
   return (
     <div className="space-y-8">
       <PlaceholderNotice
-        title={isLiveSynced ? "Verified Portfolio" : "Advisory Notice"}
+        title={isLiveSynced ? "Verified Portfolio" : "Showcase Notice"}
         message={
           isLiveSynced
-            ? "Showing live published Ahmedabad properties synced from the Shreeji Realtors Admin inventory."
+            ? "Showing live published Ahmedabad properties synced from the SUNFLORA GROUP Admin inventory."
             : "Showing showcase portfolio. Verified Ahmedabad inventory syncs automatically when the backend API is connected."
         }
       />

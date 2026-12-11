@@ -97,7 +97,7 @@ export default function AdminPropertiesPage() {
         <button
           type="button"
           onClick={openCreate}
-          className="inline-flex items-center gap-2 bg-gold px-4 py-2.5 text-xs font-semibold uppercase tracking-wider text-[#17191B] hover:bg-gold-hover"
+          className="inline-flex items-center gap-2 bg-gold px-4 py-2.5 text-xs font-semibold uppercase tracking-wider text-white hover:bg-gold-hover"
         >
           <Plus className="h-4 w-4" />
           <span>Add Property</span>
@@ -202,7 +202,7 @@ export default function AdminPropertiesPage() {
                         <button
                           type="button"
                           onClick={() => handleVerifyApprove(p.id, true)}
-                          className="border border-gold/50 px-2 py-0.5 text-[10px] uppercase text-gold hover:bg-gold hover:text-[#17191B]"
+                          className="border border-gold/50 px-2 py-0.5 text-[10px] uppercase text-gold hover:bg-gold hover:text-white"
                         >
                           Approve &amp; Publish
                         </button>

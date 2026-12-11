@@ -26,25 +26,25 @@ function createProceduralEquirectangularTexture(
     // Sky -> Horizon -> Terrace Floor Equirectangular Gradient
     const skyGrad = ctx.createLinearGradient(0, 0, 0, height);
     if (isNight) {
-      skyGrad.addColorStop(0.0, "#04050a");
-      skyGrad.addColorStop(0.32, "#0d1322");
-      skyGrad.addColorStop(0.49, "#2d1a16");
-      skyGrad.addColorStop(0.54, "#151316");
-      skyGrad.addColorStop(1.0, "#0a090b");
+      skyGrad.addColorStop(0.0, "#050507");
+      skyGrad.addColorStop(0.32, "#111116");
+      skyGrad.addColorStop(0.49, "#1d1d24");
+      skyGrad.addColorStop(0.54, "#121216");
+      skyGrad.addColorStop(1.0, "#09090b");
     } else {
-      skyGrad.addColorStop(0.0, "#51708a");
-      skyGrad.addColorStop(0.34, "#a69c92");
-      skyGrad.addColorStop(0.49, "#e6c7a8");
-      skyGrad.addColorStop(0.54, "#c7bfb2");
-      skyGrad.addColorStop(1.0, "#6f675d");
+      skyGrad.addColorStop(0.0, "#52525b");
+      skyGrad.addColorStop(0.34, "#a1a1aa");
+      skyGrad.addColorStop(0.49, "#e4e4e7");
+      skyGrad.addColorStop(0.54, "#c4c4cc");
+      skyGrad.addColorStop(1.0, "#52525b");
     }
     ctx.fillStyle = skyGrad;
     ctx.fillRect(0, 0, width, height);
 
-    // Sun / Ember Sunset Glow on West Horizon
+    // Architectural Moonlight / Daylight Halo on Horizon
     const sunX = ((sceneIndex * 240 + 310) % width);
     const sunGrad = ctx.createRadialGradient(sunX, height * 0.45, 8, sunX, height * 0.45, 190);
-    sunGrad.addColorStop(0, isNight ? "rgba(241, 89, 44, 0.38)" : "rgba(255, 240, 210, 0.65)");
+    sunGrad.addColorStop(0, isNight ? "rgba(255, 255, 255, 0.28)" : "rgba(255, 255, 255, 0.65)");
     sunGrad.addColorStop(1, "rgba(0, 0, 0, 0)");
     ctx.fillStyle = sunGrad;
     ctx.fillRect(0, 0, width, height);
@@ -55,12 +55,12 @@ function createProceduralEquirectangularTexture(
       const bx = (i / 64) * width;
       const bw = width / 64 + 1;
       const bh = 12 + ((i * 17 + sceneIndex * 11) % 34);
-      ctx.fillStyle = isNight ? "#0d0d12" : "#3a3836";
+      ctx.fillStyle = isNight ? "#0d0d12" : "#27272a";
       ctx.fillRect(bx, horizonY - bh, bw, bh);
 
       // Subtle lit residential tower windows in night or dusk
       if (isNight && i % 3 === 0) {
-        ctx.fillStyle = i % 2 === 0 ? "rgba(212, 162, 118, 0.72)" : "rgba(241, 89, 44, 0.55)";
+        ctx.fillStyle = i % 2 === 0 ? "rgba(228, 228, 231, 0.78)" : "rgba(255, 255, 255, 0.55)";
         for (let wy = 4; wy < bh - 4; wy += 7) {
           ctx.fillRect(bx + 4, horizonY - wy, 3, 2);
         }
@@ -68,20 +68,20 @@ function createProceduralEquirectangularTexture(
     }
 
     // Architectural Balcony Mullions & Stone Terrace Parapet (seamless around 360)
-    ctx.fillStyle = isNight ? "rgba(18, 17, 20, 0.9)" : "rgba(44, 41, 37, 0.82)";
+    ctx.fillStyle = isNight ? "rgba(18, 17, 20, 0.9)" : "rgba(39, 39, 42, 0.84)";
     ctx.fillRect(0, horizonY + 18, width, 16);
 
-    // Repeating Bronze Pavilion Columns wrapped seamlessly
+    // Repeating Steel Pavilion Columns wrapped seamlessly
     for (let c = 0; c < 8; c++) {
       const cx = (c / 8) * width;
-      ctx.fillStyle = isNight ? "#221a14" : "#3f3329";
+      ctx.fillStyle = isNight ? "#18181b" : "#3f3f46";
       ctx.fillRect(cx, horizonY - 125, 10, 220);
-      ctx.fillStyle = "rgba(212, 162, 118, 0.35)";
+      ctx.fillStyle = "rgba(212, 212, 216, 0.35)";
       ctx.fillRect(cx + 10, horizonY - 125, 2, 220);
     }
 
-    // Timber Pergola Overhead Bands at top edge
-    ctx.fillStyle = isNight ? "rgba(15, 12, 11, 0.85)" : "rgba(70, 52, 38, 0.78)";
+    // Steel Pergola Overhead Bands at top edge
+    ctx.fillStyle = isNight ? "rgba(15, 15, 18, 0.85)" : "rgba(39, 39, 42, 0.78)";
     for (let p = 0; p < 16; p++) {
       ctx.fillRect((p / 16) * width, 18, 8, 95);
     }

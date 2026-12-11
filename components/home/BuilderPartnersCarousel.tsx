@@ -120,7 +120,7 @@ export function BuilderPartnersCarousel({
     <div
       role="region"
       aria-roledescription="carousel"
-      aria-label="Builder Partners"
+      aria-label="Design and Engineering Partners"
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
       onFocusCapture={() => setIsFocused(true)}
@@ -162,7 +162,7 @@ export function BuilderPartnersCarousel({
           <button
             type="button"
             onClick={() => handlePrev(true)}
-            aria-label="Previous builder partner"
+            aria-label="Previous partner"
             className="icon-hover icon-hover-fill inline-flex h-11 w-11 touch-manipulation items-center justify-center rounded-[2px] border border-black/15 bg-surface text-brand-black"
           >
             <ChevronLeft className="h-4 w-4" aria-hidden="true" />
@@ -170,7 +170,7 @@ export function BuilderPartnersCarousel({
           <button
             type="button"
             onClick={() => handleNext(true)}
-            aria-label="Next builder partner"
+            aria-label="Next partner"
             className="icon-hover icon-hover-fill inline-flex h-11 w-11 touch-manipulation items-center justify-center rounded-[2px] border border-black/15 bg-surface text-brand-black"
           >
             <ChevronRight className="h-4 w-4" aria-hidden="true" />
@@ -183,7 +183,7 @@ export function BuilderPartnersCarousel({
         ref={trackRef}
         tabIndex={0}
         role="group"
-        aria-label="Builder partner cards"
+        aria-label="Partner cards"
         className="flex snap-x snap-mandatory gap-5 overflow-x-auto overscroll-x-contain pt-2 pb-5 -mt-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
       >
         {partners.map((partner, idx) => (
@@ -201,7 +201,7 @@ export function BuilderPartnersCarousel({
               <div>
                 <div className="flex items-center justify-between gap-2 border-b border-black/10 pb-4">
                   <span className="tabular-nums text-[10px] font-semibold uppercase tracking-[0.22em] text-brand-orange-ink">
-                    Partner Slot {String(idx + 1).padStart(2, "0")}
+                    Alliance Slot {String(idx + 1).padStart(2, "0")}
                   </span>
                   <div className="hover-icon-box flex h-9 w-9 items-center justify-center rounded-[2px] border border-black/15 bg-canvas text-slate grayscale transition-[filter,border-color,background-color,color] duration-300 group-hover:text-brand-orange-ink group-hover:grayscale-0">
                     <Building2 className="h-4 w-4" aria-hidden="true" />
@@ -227,7 +227,7 @@ export function BuilderPartnersCarousel({
       </p>
 
       {/* Slide Markers */}
-      <nav aria-label="Choose builder partner slide" className="mt-3 flex justify-center gap-2">
+      <nav aria-label="Choose partner slide" className="mt-3 flex justify-center gap-2">
         {partners.map((partner, idx) => {
           const isCurrent = activeIndex === idx;
           return (

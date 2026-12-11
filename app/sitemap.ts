@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { MOCK_PROPERTIES, MOCK_PROJECTS, MOCK_BLOG_POSTS } from "@/data/mockData";
 
-const BASE_URL = "https://www.shreejirealtors.com";
+const BASE_URL = "https://www.sunfloragroup.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [

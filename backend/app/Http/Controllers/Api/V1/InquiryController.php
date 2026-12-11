@@ -40,7 +40,7 @@ class InquiryController extends Controller
         return response()->json([
             'success' => true,
             'reference_id' => $inquiry->reference_code,
-            'message' => "Thank you, {$inquiry->name}. Your inquiry ({$inquiry->reference_code}) has been received by Shreeji Realtors.",
+            'message' => "Thank you, {$inquiry->name}. Your inquiry ({$inquiry->reference_code}) has been received by SUNFLORA GROUP.",
             'data' => $inquiry,
         ], 201);
     }

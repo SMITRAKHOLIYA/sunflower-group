@@ -15,31 +15,32 @@ import {
   Wallet,
 } from "lucide-react";
 import { AHMEDABAD_LOCALITIES, MOCK_PROPERTIES } from "@/data/mockData";
+import { BrandLogo } from "@/components/branding/BrandLogo";
 import { useImmersive } from "@/components/shared/ImmersiveContext";
 import { useFinePointerMotion } from "@/components/shared/MotionPrimitives";
 import { MOTION } from "@/lib/tokens";
 import { cn } from "@/lib/utils";
 
 const MODE_TABS = [
-  { id: "sale", label: "Buy" },
-  { id: "rent", label: "Rent" },
+  { id: "sale", label: "Buy Homes" },
   { id: "commercial", label: "Commercial" },
-  { id: "sell", label: "Sell / List Property" },
+  { id: "rent", label: "Ready / Lease" },
+  { id: "sell", label: "Land / JV" },
 ] as const;
 
 const BUDGET_OPTIONS = [
   { id: "all", label: "All Price Bands" },
   { id: "2cr-5cr", label: "₹2 Cr – ₹5 Cr" },
   { id: "5cr-plus", label: "₹5 Cr & Above" },
-  { id: "lease", label: "Executive Lease" },
+  { id: "lease", label: "Leasehold Spaces" },
 ] as const;
 
-const SELLER_PROPERTY_TYPES = [
-  "Independent Villa / Bungalow",
-  "Penthouse / Sky Residence",
-  "Luxury Apartment (3–5 BHK)",
-  "Grade-A Commercial Floor / Retail",
-  "Land / Redevelopment Plot",
+const LAND_JV_TYPES = [
+  "Residential Redevelopment Plot",
+  "Bungalow / Villa Land Parcel",
+  "Commercial Highway Frontage Plot",
+  "Township / Mixed-Use Land",
+  "Joint Development Partnership",
 ];
 
 export function FloatingPropertySearch() {
@@ -53,7 +54,7 @@ export function FloatingPropertySearch() {
   const [locality, setLocality] = useState("all");
   const [budget, setBudget] = useState("all");
   const [query, setQuery] = useState("");
-  const [sellerType, setSellerType] = useState(SELLER_PROPERTY_TYPES[0]);
+  const [sellerType, setSellerType] = useState(LAND_JV_TYPES[0]);
 
   const openModal = () => {
     const dialog = dialogRef.current;
@@ -110,7 +111,7 @@ export function FloatingPropertySearch() {
 
     if (mode === "sell") {
       const params = new URLSearchParams();
-      params.set("interest", "Asset Disposition / Selling");
+      params.set("interest", "Land / Joint Development");
       if (locality !== "all") params.set("locality", locality);
       params.set("propertyType", sellerType);
       router.push(`/contact?${params.toString()}`);
@@ -126,7 +127,7 @@ export function FloatingPropertySearch() {
   };
 
   const inputClass =
-    "input-premium-dark h-12 w-full rounded-[2px] border border-white/18 bg-surface-charcoal pl-10 pr-4 text-base text-white placeholder:text-slate-light/70 focus:border-brand-orange focus:bg-surface-elevated focus:outline-none sm:text-sm";
+    "h-11 w-full rounded-xl border border-white/14 bg-white/[0.04] pl-10 pr-4 text-sm text-white placeholder:text-white/40 transition-colors focus:border-white/55 focus:bg-white/[0.07] focus:outline-none";
 
   return (
     <>
@@ -157,16 +158,16 @@ export function FloatingPropertySearch() {
           aria-haspopup="dialog"
           whileHover={fineMotion ? { scale: 1.04 } : undefined}
           whileTap={!effectsDisabled ? { scale: 0.96 } : undefined}
-          className="relative inline-flex h-13 items-center gap-2.5 rounded-full border border-brand-orange/70 bg-obsidian/95 px-4 text-white shadow-[0_18px_42px_-10px_rgba(0,0,0,0.8)] backdrop-blur-md transition-[background-color,border-color,box-shadow] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:border-brand-orange hover:bg-brand-orange-btn hover:shadow-[0_18px_44px_-8px_rgba(241,89,44,0.72)] focus-visible:border-brand-orange focus-visible:bg-brand-orange-btn sm:h-14"
+          className="group relative inline-flex h-13 items-center gap-2.5 rounded-full border border-white/35 bg-obsidian/95 px-4 text-white shadow-[0_18px_42px_-10px_rgba(0,0,0,0.85)] backdrop-blur-md transition-[background-color,border-color,color,box-shadow] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:border-white hover:bg-white hover:text-obsidian hover:shadow-[0_18px_44px_-8px_rgba(255,255,255,0.28)] focus-visible:border-white focus-visible:bg-white focus-visible:text-obsidian sm:h-14"
         >
           <Search
-            className="h-4.5 w-4.5 text-brand-orange transition-colors group-hover:text-white"
+            className="h-4.5 w-4.5 text-brand-orange transition-colors group-hover:text-obsidian group-focus-visible:text-obsidian"
             aria-hidden="true"
           />
           <span className="hidden text-[10px] font-semibold uppercase tracking-[0.2em] sm:inline">
             Finder
           </span>
-          <kbd className="hidden rounded-[2px] border border-white/20 bg-white/8 px-1.5 py-0.5 text-[9px] font-medium text-white/75 lg:inline-block">
+          <kbd className="hidden rounded-[2px] border border-white/20 bg-white/8 px-1.5 py-0.5 text-[9px] font-medium text-white/75 transition-colors group-hover:border-obsidian/20 group-hover:bg-obsidian/10 group-hover:text-obsidian group-focus-visible:border-obsidian/20 group-focus-visible:bg-obsidian/10 group-focus-visible:text-obsidian lg:inline-block">
             ⌘K
           </kbd>
         </motion.button>
@@ -180,45 +181,42 @@ export function FloatingPropertySearch() {
         onClick={(e) => {
           if (e.target === dialogRef.current) closeModal();
         }}
-        className="m-auto w-[calc(100%-2rem)] max-w-2xl overflow-hidden rounded-[4px] border border-white/15 bg-obsidian p-0 text-white shadow-[0_36px_100px_-20px_rgba(0,0,0,0.9)] backdrop:bg-black/80 backdrop:backdrop-blur-xs"
+        className="m-auto w-[calc(100%-2rem)] max-w-xl overflow-hidden rounded-2xl border border-white/14 bg-[#0A0A0C] p-0 text-white shadow-[0_32px_90px_-16px_rgba(0,0,0,0.92)] backdrop:bg-black/75 backdrop:backdrop-blur-md"
       >
-        <div className="arch-grid-dark relative max-h-[88dvh] overflow-y-auto p-5 sm:p-8">
-          <div
-            aria-hidden="true"
-            className="absolute inset-x-0 top-0 h-[2px] bg-brand-orange"
-          />
-
+        <div className="relative max-h-[88dvh] overflow-y-auto p-6 sm:p-7">
           {/* Header */}
-          <div className="flex items-start justify-between gap-4 border-b border-white/12 pb-5">
-            <div>
-              <div className="inline-flex items-center gap-2.5 text-[10px] font-semibold uppercase tracking-[0.24em] text-brand-orange">
-                <span className="h-px w-6 bg-brand-orange" aria-hidden="true" />
-                <span>Shreeji Property Finder</span>
+          <div className="flex items-center justify-between gap-4">
+            <div className="flex items-center gap-3">
+              <BrandLogo variant="icon" size="xs" tone="light" decorative />
+              <div>
+                <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-white/55">
+                  SUNFLORA GROUP
+                </p>
+                <h1
+                  id="floating-search-title"
+                  className="font-editorial text-2xl font-medium tracking-tight text-white"
+                >
+                  Find a Development
+                </h1>
               </div>
-              <h1
-                id="floating-search-title"
-                className="mt-2 font-editorial text-2xl font-medium tracking-tight text-white sm:text-3xl"
-              >
-                Search Portfolio or Request Valuation
-              </h1>
             </div>
 
             <button
               type="button"
               onClick={closeModal}
               aria-label="Close property search"
-              className="icon-hover icon-hover-tint-dark touch-target-44 inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-[2px] border border-white/20 bg-surface-charcoal text-white"
+              className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/15 bg-white/[0.04] text-white/75 transition-colors hover:border-white/40 hover:bg-white hover:text-obsidian focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
             >
               <X className="h-4 w-4" aria-hidden="true" />
             </button>
           </div>
 
           {/* Segmented Mode Tabs */}
-          <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
+          <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
             <div
               role="tablist"
               aria-label="Property objective"
-              className="inline-flex flex-wrap gap-1.5 rounded-[2px] border border-white/12 bg-surface-charcoal p-1"
+              className="inline-flex flex-wrap gap-1 rounded-full border border-white/10 bg-white/[0.04] p-1"
             >
               {MODE_TABS.map((tab) => {
                 const isActive = mode === tab.id;
@@ -231,28 +229,20 @@ export function FloatingPropertySearch() {
                     aria-selected={isActive}
                     onClick={() => setMode(tab.id)}
                     className={cn(
-                      "chip-interactive relative inline-flex min-h-9 items-center gap-2 rounded-[2px] border border-transparent px-3.5 py-1.5 text-[11px] font-semibold uppercase tracking-[0.14em]",
+                      "relative inline-flex h-8 items-center gap-1.5 rounded-full px-3.5 text-[11px] font-medium tracking-wide transition-colors",
                       isActive
-                        ? isSellTab
-                          ? "text-white"
-                          : "text-obsidian"
-                        : "text-slate-light hover:bg-white/6 hover:text-white"
+                        ? "text-obsidian font-semibold"
+                        : "text-white/65 hover:text-white"
                     )}
                   >
                     {isActive && (
                       <motion.span
                         layoutId={effectsDisabled ? undefined : "finder-active-tab"}
-                        transition={{ duration: 0.25, ease: MOTION.ease }}
+                        transition={{ duration: 0.22, ease: MOTION.ease }}
                         className={cn(
-                          "absolute inset-0 rounded-[2px]",
-                          isSellTab ? "bg-brand-orange-btn" : "bg-white"
+                          "absolute inset-0 rounded-full",
+                          isSellTab ? "bg-brand-orange" : "bg-white"
                         )}
-                      />
-                    )}
-                    {isSellTab && !isActive && (
-                      <span
-                        className="relative z-10 h-1.5 w-1.5 rounded-full bg-brand-orange"
-                        aria-hidden="true"
                       />
                     )}
                     <span className="relative z-10">{tab.label}</span>
@@ -262,28 +252,27 @@ export function FloatingPropertySearch() {
             </div>
 
             {mode !== "sell" && (
-              <span className="tabular-nums text-[10px] font-semibold uppercase tracking-[0.2em] text-ember">
-                {String(previewMatchCount).padStart(2, "0")} Showcase{" "}
-                {previewMatchCount === 1 ? "Match" : "Matches"}
+              <span className="tabular-nums rounded-full border border-white/10 bg-white/[0.03] px-2.5 py-1 text-[11px] font-medium text-white/65">
+                {previewMatchCount} {previewMatchCount === 1 ? "match" : "matches"}
               </span>
             )}
           </div>
 
           {/* Search / Valuation Form */}
-          <search className="mt-6">
-            <form onSubmit={handleSubmit} className="space-y-5">
+          <search className="mt-5">
+            <form onSubmit={handleSubmit} className="space-y-3.5">
               {mode === "sell" ? (
-                <div className="grid gap-4 sm:grid-cols-2">
-                  <div className="field-group-dark">
+                <div className="grid gap-3 sm:grid-cols-2">
+                  <div>
                     <label
                       htmlFor="modal-seller-type"
-                      className="mb-2 block text-[10px] font-semibold uppercase tracking-[0.2em] text-slate-light"
+                      className="mb-1.5 block text-[11px] font-medium text-white/60"
                     >
-                      Property Asset Type
+                      Partnership Format
                     </label>
                     <div className="relative">
                       <Building2
-                        className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-brand-orange"
+                        className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-white/50"
                         aria-hidden="true"
                       />
                       <select
@@ -292,32 +281,32 @@ export function FloatingPropertySearch() {
                         onChange={(e) => setSellerType(e.target.value)}
                         className={cn(
                           inputClass,
-                          "appearance-none pr-10 [&>option]:bg-surface-charcoal"
+                          "appearance-none pr-9 [&>option]:bg-[#111114]"
                         )}
                       >
-                        {SELLER_PROPERTY_TYPES.map((type) => (
+                        {LAND_JV_TYPES.map((type) => (
                           <option key={type} value={type}>
                             {type}
                           </option>
                         ))}
                       </select>
                       <ChevronDown
-                        className="pointer-events-none absolute right-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-light"
+                        className="pointer-events-none absolute right-3 top-1/2 h-4 w-4 -translate-y-1/2 text-white/45"
                         aria-hidden="true"
                       />
                     </div>
                   </div>
 
-                  <div className="field-group-dark">
+                  <div>
                     <label
                       htmlFor="modal-seller-locality"
-                      className="mb-2 block text-[10px] font-semibold uppercase tracking-[0.2em] text-slate-light"
+                      className="mb-1.5 block text-[11px] font-medium text-white/60"
                     >
-                      Ahmedabad Micro-Market
+                      Corridor / Locality
                     </label>
                     <div className="relative">
                       <MapPin
-                        className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-brand-orange"
+                        className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-white/50"
                         aria-hidden="true"
                       />
                       <select
@@ -326,7 +315,7 @@ export function FloatingPropertySearch() {
                         onChange={(e) => setLocality(e.target.value)}
                         className={cn(
                           inputClass,
-                          "appearance-none pr-10 [&>option]:bg-surface-charcoal"
+                          "appearance-none pr-9 [&>option]:bg-[#111114]"
                         )}
                       >
                         <option value="all">Select Corridor / Locality</option>
@@ -337,51 +326,43 @@ export function FloatingPropertySearch() {
                         ))}
                       </select>
                       <ChevronDown
-                        className="pointer-events-none absolute right-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-light"
+                        className="pointer-events-none absolute right-3 top-1/2 h-4 w-4 -translate-y-1/2 text-white/45"
                         aria-hidden="true"
                       />
                     </div>
                   </div>
                 </div>
               ) : (
-                <div className="grid gap-4 sm:grid-cols-3">
-                  <div className="field-group-dark sm:col-span-3">
-                    <label
-                      htmlFor="modal-search-query"
-                      className="mb-2 block text-[10px] font-semibold uppercase tracking-[0.2em] text-slate-light"
-                    >
-                      Search Residence, Landmark, or Configuration
+                <div className="space-y-3">
+                  <div className="relative">
+                    <label htmlFor="modal-search-query" className="sr-only">
+                      Search residence, landmark, or configuration
                     </label>
-                    <div className="relative">
-                      <Search
-                        className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-light"
-                        aria-hidden="true"
-                      />
-                      <input
-                        ref={inputRef}
-                        id="modal-search-query"
-                        type="search"
-                        autoCorrect="off"
-                        autoCapitalize="none"
-                        spellCheck={false}
-                        value={query}
-                        onChange={(e) => setQuery(e.target.value)}
-                        placeholder="Penthouse, Courtyard Villa, Grade-A Office..."
-                        className={inputClass}
-                      />
-                    </div>
+                    <Search
+                      className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-white/50"
+                      aria-hidden="true"
+                    />
+                    <input
+                      ref={inputRef}
+                      id="modal-search-query"
+                      type="search"
+                      autoCorrect="off"
+                      autoCapitalize="none"
+                      spellCheck={false}
+                      value={query}
+                      onChange={(e) => setQuery(e.target.value)}
+                      placeholder="Search penthouse, courtyard villa, Grade-A office..."
+                      className={inputClass}
+                    />
                   </div>
 
-                  <div className="field-group-dark sm:col-span-2">
-                    <label
-                      htmlFor="modal-search-locality"
-                      className="mb-2 block text-[10px] font-semibold uppercase tracking-[0.2em] text-slate-light"
-                    >
-                      Ahmedabad Locality
-                    </label>
+                  <div className="grid gap-3 sm:grid-cols-2">
                     <div className="relative">
+                      <label htmlFor="modal-search-locality" className="sr-only">
+                        Ahmedabad Locality
+                      </label>
                       <MapPin
-                        className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-brand-orange"
+                        className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-white/50"
                         aria-hidden="true"
                       />
                       <select
@@ -390,7 +371,7 @@ export function FloatingPropertySearch() {
                         onChange={(e) => setLocality(e.target.value)}
                         className={cn(
                           inputClass,
-                          "appearance-none pr-10 [&>option]:bg-surface-charcoal"
+                          "appearance-none pr-9 [&>option]:bg-[#111114]"
                         )}
                       >
                         <option value="all">All Prime Corridors</option>
@@ -401,22 +382,17 @@ export function FloatingPropertySearch() {
                         ))}
                       </select>
                       <ChevronDown
-                        className="pointer-events-none absolute right-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-light"
+                        className="pointer-events-none absolute right-3 top-1/2 h-4 w-4 -translate-y-1/2 text-white/45"
                         aria-hidden="true"
                       />
                     </div>
-                  </div>
 
-                  <div className="field-group-dark sm:col-span-1">
-                    <label
-                      htmlFor="modal-search-budget"
-                      className="mb-2 block text-[10px] font-semibold uppercase tracking-[0.2em] text-slate-light"
-                    >
-                      Budget Tier
-                    </label>
                     <div className="relative">
+                      <label htmlFor="modal-search-budget" className="sr-only">
+                        Budget Tier
+                      </label>
                       <Wallet
-                        className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-brand-orange"
+                        className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-white/50"
                         aria-hidden="true"
                       />
                       <select
@@ -425,7 +401,7 @@ export function FloatingPropertySearch() {
                         onChange={(e) => setBudget(e.target.value)}
                         className={cn(
                           inputClass,
-                          "appearance-none pr-9 [&>option]:bg-surface-charcoal"
+                          "appearance-none pr-9 [&>option]:bg-[#111114]"
                         )}
                       >
                         {BUDGET_OPTIONS.map((b) => (
@@ -435,7 +411,7 @@ export function FloatingPropertySearch() {
                         ))}
                       </select>
                       <ChevronDown
-                        className="pointer-events-none absolute right-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-light"
+                        className="pointer-events-none absolute right-3 top-1/2 h-4 w-4 -translate-y-1/2 text-white/45"
                         aria-hidden="true"
                       />
                     </div>
@@ -445,42 +421,35 @@ export function FloatingPropertySearch() {
 
               <button
                 type="submit"
-                className={cn(
-                  "btn-premium inline-flex h-12 w-full items-center justify-center gap-2 rounded-[2px] px-6 text-[11px] font-semibold uppercase tracking-[0.2em] text-white",
-                  mode === "sell"
-                    ? "btn-premium-primary-dark"
-                    : "btn-premium-dark border-white/25"
-                )}
+                className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-xl bg-white px-6 text-xs font-semibold uppercase tracking-[0.16em] text-obsidian transition-colors hover:bg-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
               >
                 {mode === "sell" ? (
                   <>
-                    <span>Request Confidential Valuation</span>
-                    <ArrowUpRight className="arrow-tr h-4 w-4" aria-hidden="true" />
+                    <span>Submit Land / JV Proposal</span>
+                    <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                   </>
                 ) : (
                   <>
-                    <Search className="h-4 w-4" aria-hidden="true" />
-                    <span>Explore Portfolio</span>
+                    <Search className="h-3.5 w-3.5" aria-hidden="true" />
+                    <span>Explore Developments</span>
                   </>
                 )}
               </button>
             </form>
           </search>
 
-          {/* Popular Corridors */}
-          <div className="mt-6 flex flex-wrap items-center gap-2 border-t border-white/12 pt-5 text-xs">
-            <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-slate-light">
-              Corridors:
-            </span>
+          {/* Subtle Corridor Quick Links */}
+          <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-white/10 pt-4 text-xs text-white/55">
+            <span className="text-[11px] font-medium text-white/45">Quick links:</span>
             {AHMEDABAD_LOCALITIES.slice(0, 4).map((loc) => (
               <Link
                 key={loc.id}
                 href={`/properties?locality=${encodeURIComponent(loc.name)}`}
                 onClick={closeModal}
-                className="chip-interactive inline-flex min-h-11 items-center gap-1.5 rounded-full border border-white/16 bg-surface-charcoal px-3.5 py-1 text-[11px] font-medium text-white/90 hover:border-brand-orange hover:text-brand-orange sm:min-h-9"
+                className="inline-flex items-center gap-1 text-white/75 transition-colors hover:text-white"
               >
-                <span>{loc.name}</span>
-                <ArrowRight className="arrow-r h-3 w-3 text-brand-orange" aria-hidden="true" />
+                <span>{loc.name.replace(" Road", "").replace(" (SBR)", "")}</span>
+                <ArrowRight className="h-3 w-3 opacity-60" aria-hidden="true" />
               </Link>
             ))}
           </div>

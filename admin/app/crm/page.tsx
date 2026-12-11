@@ -140,7 +140,7 @@ export default function AdminCrmPage() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = "shreeji-leads-export.csv";
+    a.download = "sunflora-leads-export.csv";
     a.click();
     URL.revokeObjectURL(url);
   };

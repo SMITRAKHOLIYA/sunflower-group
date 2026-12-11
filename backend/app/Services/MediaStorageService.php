@@ -26,7 +26,7 @@ class MediaStorageService
         $model = $modelClass::findOrFail($mediableId);
 
         $disk = config('filesystems.media_disk', env('MEDIA_DISK', 'public'));
-        $folder = "shreeji/{$mediableType}s/{$mediableId}/{$mediaType}";
+        $folder = "sunflora/{$mediableType}s/{$mediableId}/{$mediaType}";
         $filename = Str::uuid()->toString() . '.' . $file->getClientOriginalExtension();
         $path = $file->storeAs($folder, $filename, $disk);
         $url = Storage::disk($disk)->url($path);

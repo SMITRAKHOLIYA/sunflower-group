@@ -137,12 +137,12 @@ export function ArchitecturalCursor() {
             borderRadius: isLabel ? 999 : 999,
             borderColor:
               mode === "default"
-                ? "rgba(241, 89, 44, 0.48)"
-                : "rgba(241, 89, 44, 0.92)",
+                ? "rgba(228, 228, 231, 0.55)"
+                : "rgba(255, 255, 255, 0.94)",
             backgroundColor: isLabel
-              ? "rgba(5, 5, 5, 0.88)"
+              ? "rgba(5, 5, 5, 0.9)"
               : isInteractive
-              ? "rgba(241, 89, 44, 0.08)"
+              ? "rgba(255, 255, 255, 0.1)"
               : "transparent",
           }}
           transition={{ duration: 0.22, ease: MOTION.ease }}

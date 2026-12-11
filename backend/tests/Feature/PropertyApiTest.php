@@ -42,7 +42,7 @@ class PropertyApiTest extends TestCase
 
     public function test_admin_can_create_update_and_delete_property(): void
     {
-        $admin = User::where('email', 'admin@shreejirealtors.com')->firstOrFail();
+        $admin = User::where('email', 'admin@sunfloragroup.com')->firstOrFail();
         $token = $admin->createToken('admin')->plainTextToken;
 
         $type = PropertyType::firstOrFail();

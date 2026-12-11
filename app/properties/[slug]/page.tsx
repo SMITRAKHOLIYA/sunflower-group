@@ -23,7 +23,7 @@ export async function generateMetadata({
   const fallback = MOCK_PROPERTIES.find((p) => p.slug === slug);
   return {
     title: fallback?.title ?? "Property Details",
-    description: fallback?.summary ?? "Shreeji Realtors curated property details.",
+    description: fallback?.summary ?? "SUNFLORA GROUP curated property details.",
   };
 }
 

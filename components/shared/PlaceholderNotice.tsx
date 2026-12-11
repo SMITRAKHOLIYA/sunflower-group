@@ -10,7 +10,7 @@ interface PlaceholderNoticeProps {
 }
 
 export function PlaceholderNotice({
-  title = "Advisory Notice",
+  title = "Showcase Notice",
   message,
   tone = "light",
   className,

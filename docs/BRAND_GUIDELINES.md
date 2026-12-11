@@ -1,25 +1,24 @@
-# Shreeji Realtors — Brand & Architectural Noir Design Guidelines
+# SUNFLORA GROUP — Brand & Architectural Noir Design Guidelines
 
 **Tagline:** *"Where Life Finds Its Address."*  
 **Market:** Ahmedabad, Gujarat, India  
-**Positioning:** Architectural Luxury Real Estate Consultancy
+**Positioning:** Architectural Residential & Commercial Builder / Property Developer
 
 ---
 
 ## 1. Brand Symbol & Logo System
 
-The Shreeji Realtors identity pairs the geometric S+R monogram with a clean uppercase wordmark in signature Black and Architectural Orange (`public/branding/logos/shreeji-official-logo.png` and `shreeji-official-icon.png`).
+The SUNFLORA GROUP identity centers on the circular black-and-white **SG** monogram seal (`public/branding/logos/sunflora-group-logo.png` and `sunflora-group-icon.png`), paired with the uppercase **SUNFLORA GROUP** wordmark.
 
 ### Asset Directory (`public/branding/`)
-- `logos/shreeji-official-logo.png` — Primary horizontal lockup used in `BrandLogo`. On dark obsidian surfaces, render within a sharp warm-limestone plate (`bg-canvas rounded-[2px] ring-1 ring-white/15`) to preserve brand color fidelity and contrast.
-- `logos/shreeji-official-icon.png` — Standalone geometric monogram icon.
-- `logos/shreeji-horizontal-{dark,light,mono-dark}.{svg,png}`, `logos/shreeji-vertical-{dark,light}.{svg,png}`, `logos/shreeji-icon-{gold,dark,light}.{svg,png}` — Legacy/archival lockups retained in repository.
-- `favicon/` — `favicon.svg`, `favicon-32x32.png`, `favicon-16x16.png`, `apple-touch-icon.png`.
-- `social/` — `shreeji-avatar.svg`, `shreeji-avatar-1024.png`.
+- `logos/sunflora-group-logo.png` — Primary high-resolution circular emblem used in `BrandLogo`, the preloader, and editorial brand lockups. On dark obsidian surfaces, render within a subtle circular hairline rim (`rounded-full ring-1 ring-white/35`) to keep the black outer band crisp.
+- `logos/sunflora-group-icon.png` — Compact circular emblem asset (256x256).
+- `favicon/` — `favicon-32x32.png`, `favicon-16x16.png`, `apple-touch-icon.png` (plus `app/icon.png` and `app/favicon.ico`).
+- `social/` — `sunflora-group-avatar-1024.png`.
 
 ### Clear Space & Minimum Size
-- Maintain minimum clear space equal to `0.5x` the monogram height around all sides of any lockup.
-- Never redraw, re-skew, or invert the official PNG wordmark; place it on clean contrast plates when used over dark photography or obsidian headers.
+- Maintain clean circular framing around the seal (`0.25x` diameter minimum clear space).
+- Never redraw, re-skew, or alter the official circular **SUNFLORA GROUP** monogram seal; pair it consistently with the uppercase **SUNFLORA GROUP** display wordmark.
 
 ---
 
@@ -33,16 +32,16 @@ Defined in `app/globals.css` (`@theme inline`) and `lib/tokens.ts`. Every foregr
 | `--color-brand-black` | Architectural Black | `#0A0A0A` | Primary dark ink on light canvases |
 | `--color-surface-charcoal` | Layered Charcoal | `#111113` | Elevated dark cards, advisory panels, search modal |
 | `--color-surface-elevated` | Graphite Surface | `#18181C` | Interactive dark hover surfaces |
-| `--color-canvas` | Warm Limestone | `#F5F2ED` | Primary warm off-white editorial sections |
-| `--color-canvas-alt` | Travertine Stone | `#EBE6DE` | Secondary light bands & skeleton/marquee surfaces |
+| `--color-canvas` | Architectural Alabaster | `#F5F5F4` | Primary clean off-white editorial sections |
+| `--color-canvas-alt` | Cool Concrete Stone | `#E7E7E5` | Secondary light bands & skeleton/marquee surfaces |
 | `--color-surface` | Pure White | `#FFFFFF` | High-clarity dossier cards |
-| `--color-brand-orange` | Signal Ember Orange | `#F1592C` | Dark-surface accents, hairlines, active highlights (`5.85:1` on `#0A0A0A`) |
-| `--color-brand-orange-btn` | Architectural CTA Orange | `#C93B12` | Primary button fill with `#FFFFFF` text (`5.10:1` WCAG AA) |
-| `--color-brand-orange-hover` | Deep Ember Hover | `#A82E0A` | Hover sweep fill on dark buttons (`6.15:1` with `#FFFFFF`) |
-| `--color-brand-orange-ink` | Ink Orange | `#B8330D` | Orange eyebrows, links & numerals on `#F5F2ED` / `#FFFFFF` (`5.35:1` WCAG AA) |
-| `--color-ember` | Muted Champagne Ember | `#D4A276` | Secondary dark-surface numerals & architectural labels (`8.70:1` on `#0A0A0A`) |
-| `--color-ember-ink` | Bronze Ink | `#8C5530` | Secondary muted warm ink on light `#F5F2ED` (`5.44:1`) |
-| `--color-slate` | Warm Slate | `#5C5852` | Body/metadata on light surfaces (`6.33:1` on `#F5F2ED`) |
+| `--color-brand-orange` | Brushed Platinum | `#D4D4D8` | Dark-surface accents, hairlines, active highlights (`13.86:1` on `#0A0A0A`) |
+| `--color-brand-orange-btn` | Carbon Steel | `#27272A` | Dark pill/badge fill with `#FFFFFF` text (`14.89:1` WCAG AAA) |
+| `--color-brand-orange-hover` | Graphite Sweep | `#3F3F46` | Hover sweep fill on dark buttons (`10.44:1` with `#FFFFFF`) |
+| `--color-brand-orange-ink` | Slate Graphite Ink | `#3F3F46` | Eyebrows, links & numerals on `#F5F5F4` / `#FFFFFF` (`9.57:1`–`10.44:1` WCAG AAA) |
+| `--color-ember` | Matte Silver | `#B8B8C2` | Secondary dark-surface numerals & architectural labels (`10.35:1` on `#0A0A0A`) |
+| `--color-ember-ink` | Zinc Graphite | `#52525B` | Secondary muted neutral ink on light `#F5F5F4` (`7.09:1` WCAG AAA) |
+| `--color-slate` | Cool Slate | `#52525B` | Body/metadata on light surfaces (`7.09:1` on `#F5F5F4`) |
 | `--color-slate-light` | Pale Stone | `#B4AFA8` | Body/metadata on dark surfaces (`8.66:1` on `#111113`) |
 
 ---
@@ -70,5 +69,5 @@ Defined in `app/globals.css` (`@theme inline`) and `lib/tokens.ts`. Every foregr
 
 ## 5. Tone of Voice & Content Integrity
 
-- Measured, architectural, advisory, and rooted in Ahmedabad's micro-markets (Sindhu Bhavan Road, Ambli–Bopal, Prahlad Nagar, Science City, Thaltej & Shilaj, SG Highway & GIFT corridor).
-- Never fabricate inventory, pricing, builder partnerships, awards, years in business, or client testimonials; preserve explicit Phase 1 development placeholders wherever live CRM data is pending.
+- Measured, architectural, engineering-led, and rooted in Ahmedabad's micro-markets (Sindhu Bhavan Road, Ambli–Bopal, Prahlad Nagar, Science City, Thaltej & Shilaj, SG Highway & GIFT corridor).
+- Never fabricate inventory, pricing, builder alliances, awards, years in business, or client testimonials; preserve explicit Phase 1 development placeholders wherever live CMS/backend data is pending.

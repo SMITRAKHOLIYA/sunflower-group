@@ -93,7 +93,7 @@ async function ProjectDetailLoader({
           </Link>
 
           <div className="mt-6 flex flex-wrap items-center gap-3">
-            <span className="rounded-full bg-brand-orange-btn px-3.5 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-white">
+            <span className="rounded-full border border-white/25 bg-brand-orange-btn px-3.5 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-white">
               {project.type}
             </span>
             <span className="rounded-full border border-white/25 bg-obsidian/65 px-3.5 py-1 text-[10px] uppercase tracking-[0.18em] text-white backdrop-blur-md">
@@ -270,8 +270,8 @@ async function ProjectDetailLoader({
                 <InquiryForm
                   defaultInterest={
                     project.type === "Commercial"
-                      ? "Commercial & Retail"
-                      : "Residential Acquisition"
+                      ? "Commercial & Retail Space"
+                      : "Residential Project Inquiry"
                   }
                   showVisitDate
                   title={`Inquire About ${project.name}`}

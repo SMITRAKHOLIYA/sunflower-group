@@ -32,13 +32,13 @@ export function haversineDistanceKm(a: LatLon, b: LatLon): number {
 /** Sabarmati Riverfront / Nehru Bridge City Center reference anchor */
 export const AHMEDABAD_CBD_ANCHOR: LatLon = { lat: 23.0269, lon: 72.5747 };
 
-/** Shreeji Realtors South Bopal Advisory Desk coordinate */
-export const SHREEJI_DESK_ANCHOR: LatLon = { lat: 23.0139, lon: 72.4687 };
+/** SUNFLORA GROUP South Bopal Advisory Desk coordinate */
+export const SUNFLORA_DESK_ANCHOR: LatLon = { lat: 23.0139, lon: 72.4687 };
 
 /** Geographic center showing all 6 served Ahmedabad & GIFT corridors */
 export const AHMEDABAD_OVERVIEW_CENTER: LatLon = { lat: 23.076, lon: 72.548 };
 
-/** Verified WGS84 centroids and highlighted zone boundaries for Shreeji Realtors' 6 active corridors */
+/** Verified WGS84 centroids and highlighted zone boundaries for SUNFLORA GROUP's 6 active corridors */
 export const AHMEDABAD_CORRIDOR_GEO: Record<string, CorridorGeoSpec> = {
   "loc-sbr": {
     id: "loc-sbr",

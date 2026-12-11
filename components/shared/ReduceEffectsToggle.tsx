@@ -47,7 +47,13 @@ export function ReduceEffectsToggle({
       {isReduced ? (
         <EyeOff className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
       ) : (
-        <Sparkles className="h-3.5 w-3.5 shrink-0 text-brand-orange" aria-hidden="true" />
+        <Sparkles
+          className={cn(
+            "h-3.5 w-3.5 shrink-0",
+            isDark ? "text-brand-orange" : "text-brand-orange-ink"
+          )}
+          aria-hidden="true"
+        />
       )}
       {variant === "labeled" ? (
         <span>

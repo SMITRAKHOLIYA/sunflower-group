@@ -9,9 +9,9 @@ import { Container, Section } from "@/components/shared/Primitives";
 import { PARTNER_PLACEHOLDERS } from "@/data/mockData";
 
 export const metadata: Metadata = {
-  title: "Our Partners",
+  title: "Design & Engineering Alliances",
   description:
-    "Developer alliances and institutional real estate partnerships of Shreeji Realtors in Ahmedabad.",
+    "Architectural studios, structural consultants, and housing finance alliances collaborating with SUNFLORA GROUP in Ahmedabad.",
 };
 
 export default function PartnersPage() {
@@ -19,17 +19,17 @@ export default function PartnersPage() {
     <RouteTransitionSurface>
       <PageHero
         index="04"
-        eyebrow="Developer Alliances"
+        eyebrow="Collaborators & Consultants"
         title={
           <>
-            Our Builder &amp;{" "}
+            Design &amp;{" "}
             <span className="italic text-brand-orange">
-              Institutional Partners
+              Engineering Alliances
             </span>
           </>
         }
-        description="A curated framework reserved for verified Ahmedabad developers, architectural studios, and institutional collaborators."
-        breadcrumbs={[{ label: "Our Partners" }]}
+        description="A curated framework reserved for verified architectural practices, structural engineering firms, and approved banking partners working on SUNFLORA GROUP developments."
+        breadcrumbs={[{ label: "Alliances" }]}
         backgroundImage="/images/commercial-tower.jpg"
       />
 
@@ -37,7 +37,7 @@ export default function PartnersPage() {
         <Container>
           <PlaceholderNotice
             className="mb-10"
-            message="Builder partnerships are never fabricated in Phase 1. Verified developer logos, RERA portfolios, and alliance details will populate from the Laravel backend in Phase 2."
+            message="Consultant and banking alliances are never fabricated in Phase 1. Verified architectural partners, structural engineers, and project-approved banks will populate from the backend in Phase 2."
           />
 
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -79,21 +79,21 @@ export default function PartnersPage() {
             />
             <div>
               <h2 className="font-editorial text-3xl font-medium text-white sm:text-4xl">
-                Interested in a Strategic Development Alliance?
+                Interested in Land Joint Development or Vendor Empanelment?
               </h2>
               <p className="mt-2 text-sm text-slate-light">
-                Connect with our advisory desk to discuss project mandates and
-                representation.
+                Connect with the SUNFLORA GROUP team to discuss land
+                partnerships, architectural collaborations, or structural supply.
               </p>
             </div>
             <PremiumButton
-              href="/contact"
+              href="/contact?interest=Land+%2F+Joint+Development"
               variant="primary-dark"
               size="lg"
               sheen
               className="self-start md:self-auto"
             >
-              <span>Partner With Us</span>
+              <span>Collaborate With Us</span>
               <ArrowUpRight className="arrow-tr h-4 w-4" aria-hidden="true" />
             </PremiumButton>
           </div>

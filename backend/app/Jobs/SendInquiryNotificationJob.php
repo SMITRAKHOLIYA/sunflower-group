@@ -15,7 +15,7 @@ class SendInquiryNotificationJob implements ShouldQueue
 
     public function handle(): void
     {
-        Log::info('Shreeji Realtors inquiry queued for advisory notification', [
+        Log::info('SUNFLORA GROUP inquiry queued for advisory notification', [
             'reference_code' => $this->inquiry->reference_code,
             'email' => $this->inquiry->email,
             'property_id' => $this->inquiry->property_id,

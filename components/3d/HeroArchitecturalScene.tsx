@@ -76,19 +76,19 @@ function ArchitecturalMassing({
 
   // Pre-allocated math objects (zero GC churn inside useFrame)
   const dummy = useMemo(() => new THREE.Object3D(), []);
-  const colorDayBg = useMemo(() => new THREE.Color("#111318"), []);
-  const colorDuskBg = useMemo(() => new THREE.Color("#18100d"), []);
+  const colorDayBg = useMemo(() => new THREE.Color("#111114"), []);
+  const colorDuskBg = useMemo(() => new THREE.Color("#141418"), []);
   const colorNightBg = useMemo(() => new THREE.Color("#050505"), []);
-  const currentBg = useMemo(() => new THREE.Color("#111318"), []);
+  const currentBg = useMemo(() => new THREE.Color("#111114"), []);
 
-  const colorSunDay = useMemo(() => new THREE.Color("#f5e8d7"), []);
-  const colorSunDusk = useMemo(() => new THREE.Color("#f1592c"), []);
-  const colorSunNight = useMemo(() => new THREE.Color("#6e85a8"), []);
+  const colorSunDay = useMemo(() => new THREE.Color("#ffffff"), []);
+  const colorSunDusk = useMemo(() => new THREE.Color("#d4d4d8"), []);
+  const colorSunNight = useMemo(() => new THREE.Color("#8b9ab0"), []);
   const currentSun = useMemo(() => new THREE.Color(), []);
 
   const colorWinOff = useMemo(() => new THREE.Color("#1a1e26"), []);
-  const colorWinWarm = useMemo(() => new THREE.Color("#f4a460"), []);
-  const colorWinEmber = useMemo(() => new THREE.Color("#f1592c"), []);
+  const colorWinWarm = useMemo(() => new THREE.Color("#e4e4e7"), []);
+  const colorWinEmber = useMemo(() => new THREE.Color("#ffffff"), []);
   const tempColor = useMemo(() => new THREE.Color(), []);
 
   const floorSpecs = useMemo<FloorSpec[]>(() => {
@@ -343,33 +343,33 @@ function ArchitecturalMassing({
 
   return (
     <group ref={rootGroupRef}>
-      <color ref={bgColorRef} attach="background" args={["#111318"]} />
-      <fogExp2 ref={fogRef} attach="fog" args={["#111318", 0.034]} />
+      <color ref={bgColorRef} attach="background" args={["#111114"]} />
+      <fogExp2 ref={fogRef} attach="fog" args={["#111114", 0.034]} />
 
       <hemisphereLight
         ref={hemiLightRef}
-        color="#d9d2c5"
-        groundColor="#141110"
+        color="#e4e4e7"
+        groundColor="#111114"
         intensity={0.75}
       />
       <directionalLight
         ref={keyLightRef}
         position={[9, 7, 7]}
         intensity={2.2}
-        color="#f5e8d7"
+        color="#ffffff"
       />
       <directionalLight
         ref={rimLightRef}
         position={[-8, 5, -7]}
         intensity={0.9}
-        color="#d4a276"
+        color="#d4d4d8"
       />
       <pointLight
         ref={courtyardLightRef}
         position={[-1.4, 1.3, 0.7]}
-        intensity={1.5}
+        intensity={1.4}
         distance={8}
-        color="#f1592c"
+        color="#e4e4e7"
       />
 
       {/* Architectural Ground Plane & Blueprint Datum */}
@@ -378,7 +378,7 @@ function ArchitecturalMassing({
         <meshStandardMaterial color="#0b0b0e" roughness={0.92} metalness={0.08} />
       </mesh>
 
-      <gridHelper args={[26, 26, "#3a251c", "#1b1b20"]} position={[0, 0.0, 0]} />
+      <gridHelper args={[26, 26, "#2e2e36", "#18181d"]} position={[0, 0.0, 0]} />
 
       <mesh
         ref={datumRingRef}
@@ -386,17 +386,17 @@ function ArchitecturalMassing({
         position={[0.1, 0.01, 0]}
       >
         <ringGeometry args={[5.15, 5.2, 96]} />
-        <meshBasicMaterial color="#d4a276" transparent opacity={0.38} />
+        <meshBasicMaterial color="#d4d4d8" transparent opacity={0.38} />
       </mesh>
 
       {/* Stepped Travertine & Obsidian Plinth */}
       <mesh position={[0, 0.11, 0]}>
         <boxGeometry args={[8.4, 0.22, 6.2]} />
-        <meshStandardMaterial color="#1a191c" roughness={0.72} metalness={0.18} />
+        <meshStandardMaterial color="#18181b" roughness={0.72} metalness={0.18} />
       </mesh>
       <mesh position={[0.15, 0.24, -0.1]}>
         <boxGeometry args={[7.4, 0.12, 5.2]} />
-        <meshStandardMaterial color="#2b2723" roughness={0.62} metalness={0.15} />
+        <meshStandardMaterial color="#27272a" roughness={0.62} metalness={0.15} />
       </mesh>
 
       {/* Courtyard Reflecting Water Basin */}
@@ -404,53 +404,53 @@ function ArchitecturalMassing({
         <boxGeometry args={[2.9, 0.03, 2.3]} />
         <meshStandardMaterial
           ref={poolMatRef}
-          color="#0a1016"
+          color="#0a0c10"
           roughness={0.08}
           metalness={0.85}
-          emissive="#f1592c"
-          emissiveIntensity={0.12}
+          emissive="#d4d4d8"
+          emissiveIntensity={0.08}
         />
       </mesh>
 
       {/* Courtyard Villa Pavilion */}
       <group ref={courtyardGroupRef}>
-        {/* Travertine Ground Volume */}
+        {/* Architectural Cast Concrete Ground Volume */}
         <mesh position={[-2.35, 0.72, 0.85]}>
           <boxGeometry args={[2.8, 0.9, 1.55]} />
-          <meshStandardMaterial color="#d9d1c5" roughness={0.68} metalness={0.06} />
+          <meshStandardMaterial color="#d4d4d8" roughness={0.68} metalness={0.06} />
         </mesh>
         {/* Cantilevered Deep Veranda Slab */}
         <mesh position={[-2.15, 1.24, 0.95]}>
           <boxGeometry args={[3.45, 0.14, 2.05]} />
-          <meshStandardMaterial color="#ebe4d8" roughness={0.55} metalness={0.1} />
+          <meshStandardMaterial color="#f4f4f5" roughness={0.55} metalness={0.1} />
         </mesh>
         {/* Upper Villa Suite Volume */}
         <mesh position={[-2.75, 1.65, 0.55]}>
           <boxGeometry args={[1.95, 0.7, 1.35]} />
-          <meshStandardMaterial color="#c8beb0" roughness={0.64} metalness={0.08} />
+          <meshStandardMaterial color="#b4b4bc" roughness={0.64} metalness={0.08} />
         </mesh>
-        {/* Upper Timber/Bronze Canopy */}
+        {/* Upper Steel Canopy */}
         <mesh position={[-2.65, 2.06, 0.58]}>
           <boxGeometry args={[2.35, 0.1, 1.65]} />
-          <meshStandardMaterial color="#8f5a38" roughness={0.48} metalness={0.42} />
+          <meshStandardMaterial color="#3f3f46" roughness={0.48} metalness={0.42} />
         </mesh>
         {/* Glowing Courtyard Living Glass */}
         <mesh position={[-2.1, 0.75, 1.45]}>
           <boxGeometry args={[2.2, 0.72, 0.08]} />
           <meshStandardMaterial
             ref={villaGlowMatRef}
-            color="#f5b882"
-            emissive="#f1592c"
-            emissiveIntensity={0.5}
+            color="#f4f4f5"
+            emissive="#ffffff"
+            emissiveIntensity={0.42}
             roughness={0.2}
           />
         </mesh>
       </group>
 
-      {/* Carved Stone Jaali Screen */}
+      {/* Carved Steel Jaali Screen */}
       <instancedMesh ref={jaaliRef} args={[undefined, undefined, JAALI_COUNT]}>
         <boxGeometry args={[1, 1, 1]} />
-        <meshStandardMaterial color="#d4a276" roughness={0.5} metalness={0.35} />
+        <meshStandardMaterial color="#d4d4d8" roughness={0.5} metalness={0.35} />
       </instancedMesh>
 
       {/* Sky Residence Tower Floor Slabs */}
@@ -458,7 +458,7 @@ function ArchitecturalMassing({
         <boxGeometry args={[1, 1, 1]} />
         <meshStandardMaterial
           ref={slabMatRef}
-          color="#dfd7ca"
+          color="#e4e4e7"
           roughness={0.58}
           metalness={0.12}
         />
@@ -470,10 +470,10 @@ function ArchitecturalMassing({
         <meshStandardMaterial color="#141418" roughness={0.7} metalness={0.25} />
       </mesh>
 
-      {/* Vertical Bronze Architectural Fins */}
+      {/* Vertical Platinum Architectural Fins */}
       <instancedMesh ref={finsRef} args={[undefined, undefined, FIN_COUNT]}>
         <boxGeometry args={[1, 1, 1]} />
-        <meshStandardMaterial color="#d4a276" roughness={0.35} metalness={0.75} />
+        <meshStandardMaterial color="#d4d4d8" roughness={0.35} metalness={0.75} />
       </instancedMesh>
 
       {/* Emissive Residence Windows */}
@@ -482,7 +482,7 @@ function ArchitecturalMassing({
         <meshStandardMaterial
           ref={windowMatRef}
           color="#ffffff"
-          emissive="#f4a460"
+          emissive="#ffffff"
           emissiveIntensity={0.8}
           roughness={0.18}
           metalness={0.2}

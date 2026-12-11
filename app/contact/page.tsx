@@ -4,12 +4,13 @@ import { MapPin, Phone, Mail, Clock } from "lucide-react";
 import { PageHero } from "@/components/layout/PageHero";
 import { RouteTransitionSurface } from "@/components/shared/RouteTransition";
 import { ContactInquiryWrapper } from "@/components/forms/ContactInquiryWrapper";
+import { BrandLogo } from "@/components/branding/BrandLogo";
 import { Container, Eyebrow, Section } from "@/components/shared/Primitives";
 
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Connect with Shreeji Realtors in Ahmedabad for seller property valuations, private residential viewings, commercial leasing, and real estate advisory.",
+    "Connect with SUNFLORA GROUP in Ahmedabad for residential and commercial project inquiries, site visits, or land joint-development proposals.",
 };
 
 export default function ContactPage() {
@@ -17,14 +18,14 @@ export default function ContactPage() {
     <RouteTransitionSurface>
       <PageHero
         index="07"
-        eyebrow="Private Advisory & Seller Desk"
+        eyebrow="Experience Center & Project Office"
         title={
           <>
             Contact{" "}
-            <span className="italic text-brand-orange">Shreeji Realtors</span>
+            <span className="italic text-brand-orange">SUNFLORA GROUP</span>
           </>
         }
-        description="Reach our Ahmedabad advisory team for confidential property valuations, exclusive seller mandates, or private acquisition consultations."
+        description="Reach the SUNFLORA GROUP team in Ahmedabad for residential and commercial project inquiries, sample residence tours, or land joint-development discussions."
         breadcrumbs={[{ label: "Contact Us" }]}
         backgroundImage="/images/hero-architecture.jpg"
       />
@@ -34,14 +35,15 @@ export default function ContactPage() {
           <div className="grid gap-12 lg:grid-cols-12">
             <div className="space-y-8 lg:col-span-5">
               <div>
+                <BrandLogo variant="horizontal" tone="dark" className="mb-5" />
                 <Eyebrow className="mb-3">Ahmedabad Office</Eyebrow>
                 <h2 className="font-editorial text-3xl font-medium text-brand-black sm:text-4xl">
-                  Shreeji Realtors &mdash; South Bopal Desk
+                  SUNFLORA GROUP &mdash; Ahmedabad Project Office
                 </h2>
                 <p className="mt-3 text-sm leading-relaxed text-slate sm:text-base">
-                  Real estate brokerage and consultancy serving property
-                  sellers, buyers, and institutional occupiers across Ahmedabad
-                  and surrounding corridors.
+                  Residential and commercial builder and property developer
+                  delivering signature homes, villas, and corporate workspaces
+                  across Ahmedabad.
                 </p>
               </div>
 
@@ -56,8 +58,7 @@ export default function ContactPage() {
                       Office Address
                     </div>
                     <p className="mt-1.5 text-sm leading-relaxed text-slate">
-                      FF-123, Sun South Rays, Opp. Shell Petrol Pump, Behind
-                      Shaligram Prime, South Bopal, Ahmedabad, Gujarat, 380057,
+                      South Bopal Advisory Desk, Ahmedabad, Gujarat, 380057,
                       India.
                     </p>
                   </div>
@@ -73,10 +74,10 @@ export default function ContactPage() {
                       Telephone
                     </div>
                     <a
-                      href="tel:+918980800903"
+                      href="tel:+917940001000"
                       className="link-underline mt-1.5 inline-block tabular-nums text-sm font-medium text-brand-black hover:text-brand-orange-ink"
                     >
-                      +91 89808 00903
+                      +91 79 4000 1000
                     </a>
                   </div>
                 </div>
@@ -91,10 +92,10 @@ export default function ContactPage() {
                       Email
                     </div>
                     <a
-                      href="mailto:info@shreejirealtors.com"
+                      href="mailto:info@sunfloragroup.com"
                       className="link-underline mt-1.5 inline-block text-sm font-medium text-brand-black hover:text-brand-orange-ink"
                     >
-                      info@shreejirealtors.com
+                      info@sunfloragroup.com
                     </a>
                   </div>
                 </div>

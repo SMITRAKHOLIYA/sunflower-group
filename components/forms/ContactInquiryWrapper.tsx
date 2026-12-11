@@ -5,11 +5,12 @@ import { useSearchParams } from "next/navigation";
 import { InquiryForm } from "@/components/forms/InquiryForm";
 
 const ALLOWED_INTERESTS = new Set([
-  "Asset Disposition / Selling",
-  "Residential Acquisition",
-  "Executive Leasing",
-  "Commercial & Retail",
-  "Investment Consultation",
+  "Residential Project Inquiry",
+  "Commercial & Retail Space",
+  "Site Visit / Sample Flat Tour",
+  "Land / Joint Development",
+  "Corporate & Institutional Allocation",
+  "Corporate & Bulk Allocation",
 ]);
 
 export function ContactInquiryWrapper() {
@@ -20,16 +21,19 @@ export function ContactInquiryWrapper() {
 
   const defaultInterest = ALLOWED_INTERESTS.has(rawInterest)
     ? rawInterest
-    : "Asset Disposition / Selling";
+    : "Residential Project Inquiry";
 
-  const isSeller = defaultInterest === "Asset Disposition / Selling";
+  const isJointDev = defaultInterest === "Land / Joint Development";
+  const isSiteVisit = defaultInterest === "Site Visit / Sample Flat Tour";
 
   const messageParts: string[] = [];
-  if (propertyType) messageParts.push(`Asset Type: ${propertyType}`);
+  if (propertyType) messageParts.push(`Parcel / Project Type: ${propertyType}`);
   if (locality && locality !== "all") messageParts.push(`Locality: ${locality}`);
   const defaultMessage =
     messageParts.length > 0
-      ? `Requesting a confidential valuation & advisory consultation (${messageParts.join(", ")}).`
+      ? isJointDev
+        ? `Sharing a land or joint-development proposal with SUNFLORA GROUP (${messageParts.join(", ")}).`
+        : `Requesting SUNFLORA GROUP project details & floor plans (${messageParts.join(", ")}).`
       : "";
 
   return (
@@ -37,7 +41,13 @@ export function ContactInquiryWrapper() {
       showVisitDate
       defaultInterest={defaultInterest}
       defaultMessage={defaultMessage}
-      title={isSeller ? "Request a Private Property Valuation" : "Send an Advisory Inquiry"}
+      title={
+        isJointDev
+          ? "Propose Land or Joint Development"
+          : isSiteVisit
+          ? "Schedule a Project Site Visit"
+          : "Send a Project Inquiry"
+      }
     />
   );
 }

@@ -8,7 +8,7 @@ import type { Locality, Property } from "@/types/real-estate";
 import {
   AHMEDABAD_CBD_ANCHOR,
   AHMEDABAD_CORRIDOR_GEO,
-  SHREEJI_DESK_ANCHOR,
+  SUNFLORA_DESK_ANCHOR,
   haversineDistanceKm,
 } from "@/lib/ahmedabadGeo";
 import { AhmedabadGoogleMap } from "@/components/map/AhmedabadGoogleMap";
@@ -61,7 +61,7 @@ export function AhmedabadCorridorExplorer({
 
   const activeDistanceFromDeskKm = useMemo(() => {
     if (!activeSpec) return 0;
-    return haversineDistanceKm(SHREEJI_DESK_ANCHOR, {
+    return haversineDistanceKm(SUNFLORA_DESK_ANCHOR, {
       lat: activeSpec.lat,
       lon: activeSpec.lon,
     });
@@ -143,7 +143,7 @@ export function AhmedabadCorridorExplorer({
                   </div>
                   <div>
                     <span className="block text-[9px] font-semibold uppercase tracking-[0.16em] text-slate">
-                      From South Bopal Desk
+                      From Project Office
                     </span>
                     <span className="tabular-nums mt-0.5 block text-sm font-semibold text-brand-orange-ink">
                       {activeDistanceFromDeskKm.toFixed(1)} km aerial
@@ -160,12 +160,12 @@ export function AhmedabadCorridorExplorer({
               <div className="mt-5 border-t border-black/10 pt-4">
                 <div className="flex items-center justify-between">
                   <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-slate">
-                    Corridor Portfolio Matches
+                    Corridor Developments
                   </span>
                   <span className="tabular-nums text-[10px] font-semibold uppercase tracking-[0.18em] text-brand-orange-ink">
                     {featuredForCorridor.length > 0
                       ? `${featuredForCorridor.length} Curated`
-                      : "Advisory Desk"}
+                      : "Project Office"}
                   </span>
                 </div>
 
@@ -202,8 +202,8 @@ export function AhmedabadCorridorExplorer({
                   </ul>
                 ) : (
                   <p className="mt-3 rounded-[2px] border border-black/10 bg-canvas/50 px-3.5 py-3 text-xs leading-relaxed text-slate">
-                    Private mandates in {activeLocality.name} are coordinated directly by our
-                    South Bopal advisory desk.
+                    Active and upcoming SUNFLORA GROUP developments in {activeLocality.name} are
+                    coordinated directly by our project office.
                   </p>
                 )}
               </div>
@@ -219,10 +219,10 @@ export function AhmedabadCorridorExplorer({
                 <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
               </PremiumButton>
               <Link
-                href={`/contact?interest=${encodeURIComponent(`Acquisition — ${activeLocality.name}`)}`}
+                href={`/contact?interest=${encodeURIComponent("Residential Project Inquiry")}`}
                 className="text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-orange-ink hover:text-brand-black"
               >
-                Request Briefing
+                Project Briefing
               </Link>
             </div>
           </div>

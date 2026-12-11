@@ -144,10 +144,10 @@ export function FeaturedPropertiesSection({
     <>
       <PlaceholderNotice
         className="mt-8"
-        title={isLive ? "Live Inventory" : "Advisory Notice"}
+        title={isLive ? "Live Inventory" : "Showcase Notice"}
         message={
           isLive
-            ? "Showing live published Ahmedabad properties managed through the Shreeji Realtors Admin workflow."
+            ? "Showing live published Ahmedabad properties managed through the SUNFLORA GROUP Admin workflow."
             : "Listings below are showcase demonstrations. Verified Ahmedabad inventory syncs through the Admin approval workflow."
         }
       />

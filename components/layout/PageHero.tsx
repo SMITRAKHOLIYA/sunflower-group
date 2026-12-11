@@ -2,6 +2,7 @@ import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { ChevronRight } from "lucide-react";
+import { BrandLogo } from "@/components/branding/BrandLogo";
 import { Eyebrow, DisplayHeading } from "@/components/shared/Primitives";
 import { SplitTextReveal } from "@/components/shared/MotionPrimitives";
 import { cn } from "@/lib/utils";
@@ -76,63 +77,82 @@ export function PageHero({
       )}
 
       <div className="relative z-10 mx-auto max-w-[1360px] px-5 sm:px-8 lg:px-12">
-        {breadcrumbs && breadcrumbs.length > 0 && (
-          <nav aria-label="Breadcrumb" className="mb-8">
-            <ol
-              className={cn(
-                "flex flex-wrap items-center gap-2 text-[11px] font-medium uppercase tracking-[0.2em]",
-                isDark ? "text-slate-light" : "text-slate"
-              )}
-            >
-              <li>
-                <Link
-                  href="/"
-                  className={cn(
-                    "link-underline inline-block",
-                    isDark
-                      ? "hover:text-white focus-visible:text-white"
-                      : "hover:text-brand-black focus-visible:text-brand-black"
-                  )}
-                >
-                  Home
-                </Link>
-              </li>
-              {breadcrumbs.map((crumb, idx) => (
-                <li key={crumb.label} className="flex items-center gap-2">
-                  <ChevronRight
+        <div className="mb-8 flex flex-wrap items-center justify-between gap-4">
+          {breadcrumbs && breadcrumbs.length > 0 ? (
+            <nav aria-label="Breadcrumb">
+              <ol
+                className={cn(
+                  "flex flex-wrap items-center gap-2 text-[11px] font-medium uppercase tracking-[0.2em]",
+                  isDark ? "text-slate-light" : "text-slate"
+                )}
+              >
+                <li>
+                  <Link
+                    href="/"
                     className={cn(
-                      "h-3 w-3",
-                      isDark ? "text-brand-orange" : "text-brand-orange-ink"
+                      "link-underline inline-block",
+                      isDark
+                        ? "hover:text-white focus-visible:text-white"
+                        : "hover:text-brand-black focus-visible:text-brand-black"
                     )}
-                    aria-hidden="true"
-                  />
-                  {crumb.href && idx < breadcrumbs.length - 1 ? (
-                    <Link
-                      href={crumb.href}
-                      className={cn(
-                        "link-underline inline-block",
-                        isDark
-                          ? "hover:text-white focus-visible:text-white"
-                          : "hover:text-brand-black focus-visible:text-brand-black"
-                      )}
-                    >
-                      {crumb.label}
-                    </Link>
-                  ) : (
-                    <span
-                      className={cn(
-                        "font-semibold",
-                        isDark ? "text-white" : "text-brand-black"
-                      )}
-                    >
-                      {crumb.label}
-                    </span>
-                  )}
+                  >
+                    Home
+                  </Link>
                 </li>
-              ))}
-            </ol>
-          </nav>
-        )}
+                {breadcrumbs.map((crumb, idx) => (
+                  <li key={crumb.label} className="flex items-center gap-2">
+                    <ChevronRight
+                      className={cn(
+                        "h-3 w-3",
+                        isDark ? "text-brand-orange" : "text-brand-orange-ink"
+                      )}
+                      aria-hidden="true"
+                    />
+                    {crumb.href && idx < breadcrumbs.length - 1 ? (
+                      <Link
+                        href={crumb.href}
+                        className={cn(
+                          "link-underline inline-block",
+                          isDark
+                            ? "hover:text-white focus-visible:text-white"
+                            : "hover:text-brand-black focus-visible:text-brand-black"
+                        )}
+                      >
+                        {crumb.label}
+                      </Link>
+                    ) : (
+                      <span
+                        className={cn(
+                          "font-semibold",
+                          isDark ? "text-white" : "text-brand-black"
+                        )}
+                      >
+                        {crumb.label}
+                      </span>
+                    )}
+                  </li>
+                ))}
+              </ol>
+            </nav>
+          ) : (
+            <div />
+          )}
+
+          <div
+            className={cn(
+              "inline-flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.22em]",
+              isDark ? "text-white/80" : "text-brand-black/80"
+            )}
+          >
+            <BrandLogo
+              variant="icon"
+              size="xs"
+              tone={isDark ? "light" : "dark"}
+              decorative
+            />
+            <span>SUNFLORA GROUP</span>
+          </div>
+        </div>
 
         <div className="grid items-end gap-10 lg:grid-cols-12">
           <div className={aside ? "lg:col-span-8" : "lg:col-span-10"}>

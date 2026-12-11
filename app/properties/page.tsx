@@ -9,7 +9,7 @@ import { MOCK_PROPERTIES, AHMEDABAD_LOCALITIES } from "@/data/mockData";
 export const metadata: Metadata = {
   title: "Properties Portfolio",
   description:
-    "Explore curated residential and commercial properties across Ahmedabad with Shreeji Realtors.",
+    "Explore curated residential and commercial properties across Ahmedabad with SUNFLORA GROUP.",
 };
 
 export default function PropertiesPage() {

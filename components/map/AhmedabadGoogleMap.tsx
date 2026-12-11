@@ -14,7 +14,7 @@ import {
   AHMEDABAD_CBD_ANCHOR,
   AHMEDABAD_CORRIDOR_GEO,
   AHMEDABAD_OVERVIEW_CENTER,
-  SHREEJI_DESK_ANCHOR,
+  SUNFLORA_DESK_ANCHOR,
   haversineDistanceKm,
   type CorridorGeoSpec,
 } from "@/lib/ahmedabadGeo";
@@ -119,7 +119,7 @@ function loadGoogleMapsSdk(apiKey: string): Promise<void> {
 
   googleMapsScriptPromise = new Promise<void>((resolve, reject) => {
     const existing = document.querySelector<HTMLScriptElement>(
-      'script[data-shreeji-google-maps="true"]'
+      'script[data-sunflora-google-maps="true"]'
     );
     if (existing) {
       existing.addEventListener("load", () => resolve(), { once: true });
@@ -135,7 +135,7 @@ function loadGoogleMapsSdk(apiKey: string): Promise<void> {
     )}&v=weekly`;
     script.async = true;
     script.defer = true;
-    script.dataset.shreejiGoogleMaps = "true";
+    script.dataset.sunfloraGoogleMaps = "true";
     script.onload = () => resolve();
     script.onerror = () => reject(new Error("Google Maps script failed to load"));
     document.head.appendChild(script);
@@ -225,10 +225,10 @@ export function AhmedabadGoogleMap({
 
           const polygon = new gmaps.Polygon({
             paths: path,
-            strokeColor: "#F1592C",
+            strokeColor: "#18181B",
             strokeOpacity: 0.9,
             strokeWeight: 2,
-            fillColor: "#F1592C",
+            fillColor: "#18181B",
             fillOpacity: loc.id === activeLocalityId ? 0.28 : 0.12,
             zIndex: loc.id === activeLocalityId ? 10 : 4,
             map,
@@ -260,9 +260,9 @@ export function AhmedabadGoogleMap({
             onSelectRef.current(spec.id);
             infoWindow.setContent(
               `<div style="font-family:sans-serif;padding:4px 6px;color:#0A0A0A;">
-                <div style="font-size:10px;font-weight:700;letter-spacing:0.12em;color:#C93B12;text-transform:uppercase;">Corridor ${spec.code}</div>
+                <div style="font-size:10px;font-weight:700;letter-spacing:0.12em;color:#3F3F46;text-transform:uppercase;">Corridor ${spec.code}</div>
                 <div style="font-size:14px;font-weight:700;margin-top:2px;">${loc.name}</div>
-                <div style="font-size:11px;color:#5C5852;margin-top:3px;">${spec.coordLabel} &bull; ${cbdKm.toFixed(1)} km from Riverfront CBD</div>
+                <div style="font-size:11px;color:#52525B;margin-top:3px;">${spec.coordLabel} &bull; ${cbdKm.toFixed(1)} km from Riverfront CBD</div>
               </div>`
             );
             infoWindow.open({ anchor: marker, map });
@@ -271,11 +271,11 @@ export function AhmedabadGoogleMap({
           markersRef.current[spec.id] = marker;
         });
 
-        // Add Shreeji South Bopal Advisory Desk Marker
+        // Add SUNFLORA GROUP South Bopal Advisory Desk Marker
         new gmaps.Marker({
-          position: { lat: SHREEJI_DESK_ANCHOR.lat, lng: SHREEJI_DESK_ANCHOR.lon },
+          position: { lat: SUNFLORA_DESK_ANCHOR.lat, lng: SUNFLORA_DESK_ANCHOR.lon },
           map,
-          title: "Shreeji Realtors — South Bopal Desk",
+          title: "SUNFLORA GROUP — South Bopal Desk",
           label: {
             text: "HQ",
             color: "#FFFFFF",
@@ -317,13 +317,25 @@ export function AhmedabadGoogleMap({
     const gmaps = window.google?.maps;
     if (!map || !gmaps || sdkStatus !== "ready") return;
 
+    const isHybrid = mapStyle === "hybrid";
     Object.entries(polygonsRef.current).forEach(([id, poly]) => {
       const isSelected = id === activeLocalityId;
       const isHovered = id === hoveredLocalityId;
       poly.setOptions({
-        fillOpacity: isSelected ? 0.34 : isHovered ? 0.24 : 0.12,
+        fillColor: isHybrid ? "#FFFFFF" : "#18181B",
+        fillOpacity: isSelected ? 0.32 : isHovered ? 0.22 : 0.1,
         strokeWeight: isSelected ? 3 : isHovered ? 2.5 : 1.5,
-        strokeColor: isSelected ? "#F1592C" : isHovered ? "#D4A276" : "#C93B12",
+        strokeColor: isHybrid
+          ? isSelected
+            ? "#FFFFFF"
+            : isHovered
+            ? "#E4E4E7"
+            : "#A1A1AA"
+          : isSelected
+          ? "#050505"
+          : isHovered
+          ? "#27272A"
+          : "#52525B",
         zIndex: isSelected ? 20 : isHovered ? 15 : 5,
       });
     });
@@ -331,7 +343,7 @@ export function AhmedabadGoogleMap({
     Object.entries(markersRef.current).forEach(([id, marker]) => {
       marker.setZIndex(id === activeLocalityId ? 40 : id === hoveredLocalityId ? 30 : 10);
     });
-  }, [activeLocalityId, hoveredLocalityId, sdkStatus]);
+  }, [activeLocalityId, hoveredLocalityId, mapStyle, sdkStatus]);
 
   // Pan SDK camera when clicking Overview vs Specific Corridor
   const handleSelectWithCamera = (id: string) => {

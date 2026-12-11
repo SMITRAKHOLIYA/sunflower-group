@@ -19,7 +19,7 @@ use App\Http\Controllers\Api\V1\ThreeDExperienceController;
 use Illuminate\Support\Facades\Route;
 
 Route::prefix('v1')->middleware('throttle:api')->group(function () {
-    Route::get('/health', fn () => response()->json(['status' => 'ok', 'service' => 'Shreeji Realtors API v1']));
+    Route::get('/health', fn () => response()->json(['status' => 'ok', 'service' => 'SUNFLORA GROUP API v1']));
 
     // Authentication
     Route::prefix('auth')->middleware('throttle:auth')->group(function () {

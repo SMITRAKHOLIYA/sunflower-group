@@ -10,9 +10,9 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       { protocol: "http", hostname: "localhost", port: "8000", pathname: "/storage/**" },
       { protocol: "http", hostname: "127.0.0.1", port: "8000", pathname: "/storage/**" },
-      { protocol: "https", hostname: "api.shreejirealtors.com", pathname: "/storage/**" },
-      { protocol: "https", hostname: "www.shreejirealtors.com", pathname: "/**" },
-      { protocol: "https", hostname: "shreejirealtors.com", pathname: "/**" },
+      { protocol: "https", hostname: "api.sunfloragroup.com", pathname: "/storage/**" },
+      { protocol: "https", hostname: "www.sunfloragroup.com", pathname: "/**" },
+      { protocol: "https", hostname: "sunfloragroup.com", pathname: "/**" },
     ],
   },
   async headers() {

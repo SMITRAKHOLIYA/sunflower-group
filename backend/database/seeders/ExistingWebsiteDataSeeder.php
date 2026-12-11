@@ -12,7 +12,7 @@ use Illuminate\Support\Str;
 
 class ExistingWebsiteDataSeeder extends Seeder
 {
-    public const SOURCE_URL = 'https://shreejirealtors.com/';
+    public const SOURCE_URL = 'https://www.sunfloragroup.com/';
 
     public function run(): void
     {
@@ -25,12 +25,12 @@ class ExistingWebsiteDataSeeder extends Seeder
                 'group' => 'contact',
                 'verification_status' => 'verified',
                 'value' => [
-                    'company' => 'Shreeji Realtors',
-                    'business_type' => 'Real estate brokerage and consultancy',
+                    'company' => 'SUNFLORA GROUP',
+                    'business_type' => 'Residential & commercial builders and property developers',
                     'tagline' => 'Where Life Finds Its Address.',
-                    'phone' => '+91 89808 00903',
-                    'email' => 'info@shreejirealtors.com',
-                    'address' => 'FF-123, Sun South Rays, Opp. Shell Petrol Pump, Behind Shaligram Prime, South Bopal, Ahmedabad, Gujarat, 380057, India.',
+                    'phone' => '+91 79 4000 1000',
+                    'email' => 'info@sunfloragroup.com',
+                    'address' => 'South Bopal Advisory Desk, Ahmedabad, Gujarat, 380057, India.',
                     'office_hours' => 'Every day, 10:00 AM to 7:00 PM.',
                     'currency' => 'INR',
                 ],
@@ -40,8 +40,8 @@ class ExistingWebsiteDataSeeder extends Seeder
                 'group' => 'cms',
                 'verification_status' => 'verified',
                 'value' => [
-                    'name' => 'Shreeji Realtors',
-                    'business_type' => 'Real estate brokerage and consultancy',
+                    'name' => 'SUNFLORA GROUP',
+                    'business_type' => 'Residential & commercial builders and property developers',
                     'tagline' => 'Where Life Finds Its Address.',
                     'market' => 'Ahmedabad, Gujarat, India',
                 ],
@@ -60,7 +60,7 @@ class ExistingWebsiteDataSeeder extends Seeder
                 'verification_status' => 'pending_verification',
                 'value' => [
                     'headline' => 'Where Life Finds Its Address.',
-                    'summary' => 'Shreeji Realtors is a real estate brokerage and consultancy serving buyers, sellers, and tenants across Ahmedabad, Gujarat.',
+                    'summary' => 'SUNFLORA GROUP is a residential and commercial builder and property developer crafting signature homes and corporate landmarks across Ahmedabad, Gujarat.',
                     'note' => 'Editable via Admin CMS.',
                 ],
             ],
@@ -94,7 +94,7 @@ class ExistingWebsiteDataSeeder extends Seeder
                 'verification_status' => 'pending_verification',
                 'value' => [
                     'hero_headline' => 'Discover Spaces That Inspire Living.',
-                    'hero_subtext' => 'Explore exceptional residential and commercial properties with Shreeji Realtors.',
+                    'hero_subtext' => 'Explore exceptional residential and commercial properties with SUNFLORA GROUP.',
                 ],
             ],
             [
@@ -103,7 +103,7 @@ class ExistingWebsiteDataSeeder extends Seeder
                 'verification_status' => 'pending_verification',
                 'value' => [
                     'title' => 'Privacy Policy',
-                    'contact_email' => 'info@shreejirealtors.com',
+                    'contact_email' => 'info@sunfloragroup.com',
                 ],
             ],
             [
@@ -119,9 +119,9 @@ class ExistingWebsiteDataSeeder extends Seeder
                 'group' => 'cms',
                 'verification_status' => 'pending_verification',
                 'value' => [
-                    'phone' => '+91 89808 00903',
-                    'email' => 'info@shreejirealtors.com',
-                    'address' => 'FF-123, Sun South Rays, Opp. Shell Petrol Pump, Behind Shaligram Prime, South Bopal, Ahmedabad, Gujarat, 380057, India.',
+                    'phone' => '+91 79 4000 1000',
+                    'email' => 'info@sunfloragroup.com',
+                    'address' => 'South Bopal Advisory Desk, Ahmedabad, Gujarat, 380057, India.',
                     'social_links' => [],
                 ],
             ],

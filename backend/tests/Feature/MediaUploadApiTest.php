@@ -25,7 +25,7 @@ class MediaUploadApiTest extends TestCase
     {
         Storage::fake('public');
 
-        $admin = User::where('email', 'admin@shreejirealtors.com')->firstOrFail();
+        $admin = User::where('email', 'admin@sunfloragroup.com')->firstOrFail();
         $token = $admin->createToken('admin')->plainTextToken;
         $property = Property::firstOrFail();
 

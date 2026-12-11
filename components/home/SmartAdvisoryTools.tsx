@@ -109,7 +109,7 @@ export function SmartAdvisoryTools({ properties }: SmartAdvisoryToolsProps) {
               EMI &amp; Equity Planner
             </span>
             <h3 className="mt-1.5 font-editorial text-2xl font-medium text-white sm:text-3xl">
-              Acquisition Financing Estimator
+              Home Financing Estimator
             </h3>
           </div>
           <span className="rounded-full border border-white/15 bg-obsidian px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-ember">
@@ -221,7 +221,7 @@ export function SmartAdvisoryTools({ properties }: SmartAdvisoryToolsProps) {
                   className={cn(
                     "rounded-[2px] border px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.16em] transition-colors",
                     budgetLacs === chip.value
-                      ? "border-brand-orange bg-brand-orange-btn text-white"
+                      ? "border-white bg-white text-brand-black"
                       : "border-white/15 bg-obsidian text-slate-light hover:border-white/40 hover:text-white"
                   )}
                 >
@@ -302,7 +302,7 @@ export function SmartAdvisoryTools({ properties }: SmartAdvisoryToolsProps) {
                   className={cn(
                     "rounded-[2px] border py-2 text-xs font-semibold transition-colors",
                     tenureYears === yr
-                      ? "border-brand-orange bg-brand-orange-btn text-white"
+                      ? "border-white bg-white text-brand-black"
                       : "border-white/15 bg-obsidian text-slate-light hover:border-white/40 hover:text-white"
                   )}
                 >
@@ -326,10 +326,10 @@ export function SmartAdvisoryTools({ properties }: SmartAdvisoryToolsProps) {
             <div>
               <span className="inline-flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.22em] text-brand-orange">
                 <SlidersHorizontal className="h-3.5 w-3.5" aria-hidden="true" />
-                Portfolio Matcher
+                Development Matcher
               </span>
               <h3 className="mt-1.5 font-editorial text-2xl font-medium text-white sm:text-3xl">
-                Budget-Matched Listings
+                Budget-Matched Units
               </h3>
             </div>
             <div className="text-right">
@@ -358,7 +358,7 @@ export function SmartAdvisoryTools({ properties }: SmartAdvisoryToolsProps) {
                     className={cn(
                       "rounded-[2px] border px-3 py-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] transition-colors",
                       isSelected
-                        ? "border-brand-orange bg-brand-orange-btn text-white"
+                        ? "border-white bg-white text-brand-black"
                         : "border-white/15 bg-obsidian text-slate-light hover:border-white/40 hover:text-white"
                     )}
                   >
@@ -420,18 +420,16 @@ export function SmartAdvisoryTools({ properties }: SmartAdvisoryToolsProps) {
                   No Pre-Listed Showcase in {BUCKET_LABELS[activeBucket]}
                 </p>
                 <p className="mt-2 text-xs leading-relaxed text-slate-light">
-                  Live verified inventory within this budget band is sourced through direct
-                  South Bopal advisory mandates without placeholder price fabrication.
+                  Connect directly with the SUNFLORA GROUP project office for upcoming floor
+                  releases and verified unit availability within this budget tier.
                 </p>
                 <div className="mt-5">
                   <PremiumButton
-                    href={`/contact?interest=${encodeURIComponent(
-                      `Bespoke Acquisition (${BUCKET_LABELS[activeBucket]})`
-                    )}`}
+                    href={`/contact?interest=${encodeURIComponent("Residential Project Inquiry")}`}
                     variant="ghost-orange"
                     size="sm"
                   >
-                    <span>Request Off-Market Mandate</span>
+                    <span>Contact Project Office</span>
                     <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                   </PremiumButton>
                 </div>

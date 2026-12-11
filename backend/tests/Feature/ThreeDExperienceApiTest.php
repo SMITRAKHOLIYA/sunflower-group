@@ -48,7 +48,7 @@ class ThreeDExperienceApiTest extends TestCase
 
     public function test_admin_can_publish_unpublish_3d_asset_and_create_virtual_tour(): void
     {
-        $admin = User::where('email', 'admin@shreejirealtors.com')->firstOrFail();
+        $admin = User::where('email', 'admin@sunfloragroup.com')->firstOrFail();
         $token = $admin->createToken('admin')->plainTextToken;
 
         $asset = ThreeDAsset::firstOrFail();

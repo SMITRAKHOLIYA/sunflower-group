@@ -33,9 +33,9 @@ class RealEstateSeeder extends Seeder
         $customerRole = Role::where('slug', 'customer')->first();
 
         $admin = User::updateOrCreate(
-            ['email' => 'admin@shreejirealtors.com'],
+            ['email' => 'admin@sunfloragroup.com'],
             [
-                'name' => 'Shreeji Advisory Admin',
+                'name' => 'SUNFLORA GROUP Advisory Admin',
                 'phone' => '+91 79 4000 1001',
                 'password' => Hash::make(env('SEED_ADMIN_PASSWORD', Str::password(16))),
                 'email_verified_at' => now(),
@@ -47,7 +47,7 @@ class RealEstateSeeder extends Seeder
         }
 
         $executive = User::updateOrCreate(
-            ['email' => 'executive@shreejirealtors.com'],
+            ['email' => 'executive@sunfloragroup.com'],
             [
                 'name' => 'Aarav Mehta (Senior Advisor)',
                 'phone' => '+91 79 4000 1002',
@@ -61,7 +61,7 @@ class RealEstateSeeder extends Seeder
         }
 
         $demoCustomerUser = User::updateOrCreate(
-            ['email' => 'client@shreejirealtors.com'],
+            ['email' => 'client@sunfloragroup.com'],
             [
                 'name' => 'Rohan Patel',
                 'phone' => '+91 98250 11223',
@@ -175,12 +175,12 @@ class RealEstateSeeder extends Seeder
 
         // Builders
         $builder1 = Builder::updateOrCreate(
-            ['slug' => 'shreeji-architectural-partners'],
+            ['slug' => 'sunflora-architectural-partners'],
             [
                 'name' => 'Aurelia Urban Estates LLP',
                 'rera_registration_no' => 'PR/GJ/AHMEDABAD/AHMEDABAD CITY/AUDA/RAA00101',
-                'website' => 'https://shreejirealtors.com',
-                'email' => 'partners@shreejirealtors.com',
+                'website' => 'https://www.sunfloragroup.com',
+                'email' => 'partners@sunfloragroup.com',
                 'established_year' => 2012,
                 'description' => 'Boutique architectural developer focused on low-density West Ahmedabad sanctuaries.',
                 'is_verified' => true,
@@ -191,8 +191,8 @@ class RealEstateSeeder extends Seeder
             [
                 'name' => 'Meridian Commercial Infra Pvt. Ltd.',
                 'rera_registration_no' => 'PR/GJ/AHMEDABAD/AHMEDABAD CITY/AUDA/CAA00205',
-                'website' => 'https://shreejirealtors.com',
-                'email' => 'commercial@shreejirealtors.com',
+                'website' => 'https://www.sunfloragroup.com',
+                'email' => 'commercial@sunfloragroup.com',
                 'established_year' => 2015,
                 'description' => 'Grade-A corporate and retail developments across SG Highway & GIFT corridor.',
                 'is_verified' => true,
@@ -526,7 +526,7 @@ class RealEstateSeeder extends Seeder
         Testimonial::updateOrCreate(
             ['client_name' => 'Vikram & Nidhi Desai', 'context' => 'Residential Acquisition — Ambli–Bopal'],
             [
-                'quote' => 'Shreeji Realtors approached our home search with architectural rigor and complete RERA transparency.',
+                'quote' => 'SUNFLORA GROUP approached our home search with architectural rigor and complete RERA transparency.',
                 'rating' => 5,
                 'is_verified' => true,
                 'is_featured' => true,
@@ -539,11 +539,11 @@ class RealEstateSeeder extends Seeder
             [
                 'group' => 'contact',
                 'value' => [
-                    'company' => 'Shreeji Realtors',
+                    'company' => 'SUNFLORA GROUP',
                     'tagline' => 'Where Life Finds Its Address.',
                     'address' => 'Corporate Advisory Suite, Sindhu Bhavan Road, Bodakdev, Ahmedabad, Gujarat 380054',
                     'phone' => '+91 79 4000 1000',
-                    'email' => 'advisory@shreejirealtors.com',
+                    'email' => 'advisory@sunfloragroup.com',
                     'currency' => 'INR',
                 ],
             ]

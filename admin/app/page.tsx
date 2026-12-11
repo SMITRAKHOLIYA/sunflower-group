@@ -164,7 +164,7 @@ export default function AdminDashboardPage() {
           </Link>
           <Link
             href="/crm"
-            className="inline-flex h-10 items-center gap-2 rounded-full bg-gold px-5 text-xs font-semibold uppercase tracking-wider text-white shadow-[0_8px_20px_-6px_rgba(241,89,44,0.6)] transition-all hover:bg-gold-hover"
+            className="inline-flex h-10 items-center gap-2 rounded-full bg-gold px-5 text-xs font-semibold uppercase tracking-wider text-white shadow-[0_8px_20px_-6px_rgba(24,24,27,0.35)] transition-all hover:bg-gold-hover"
           >
             <span>Open Lead CRM</span>
             <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -245,7 +245,7 @@ export default function AdminDashboardPage() {
                   </div>
                   <div className="h-2 w-full overflow-hidden rounded-full bg-canvas">
                     <div
-                      className="h-full rounded-full bg-gradient-to-r from-gold to-amber-500 transition-all"
+                      className="h-full rounded-full bg-gradient-to-r from-ink to-muted transition-all"
                       style={{ width: `${(c.total / maxCat) * 100}%` }}
                     />
                   </div>
@@ -276,7 +276,7 @@ export default function AdminDashboardPage() {
                   </div>
                   <div className="h-2 w-full overflow-hidden rounded-full bg-canvas">
                     <div
-                      className="h-full rounded-full bg-gradient-to-r from-gold to-amber-500 transition-all"
+                      className="h-full rounded-full bg-gradient-to-r from-ink to-muted transition-all"
                       style={{ width: `${(s.total / maxSource) * 100}%` }}
                     />
                   </div>
@@ -307,7 +307,7 @@ export default function AdminDashboardPage() {
                   </div>
                   <div className="h-2 w-full overflow-hidden rounded-full bg-canvas">
                     <div
-                      className="h-full rounded-full bg-gradient-to-r from-gold to-amber-500 transition-all"
+                      className="h-full rounded-full bg-gradient-to-r from-ink to-muted transition-all"
                       style={{ width: `${(m.total / maxMonth) * 100}%` }}
                     />
                   </div>

@@ -3,35 +3,35 @@
 @theme inline {
   --color-obsidian: #050505;
   --color-brand-black: #0a0a0a;
-  --color-brand-black-soft: #111113;
-  --color-surface-charcoal: #111113;
-  --color-surface-elevated: #18181c;
-  --color-brand-orange: #f1592c;
-  --color-brand-orange-btn: #c93b12;
-  --color-brand-orange-hover: #a82e0a;
-  --color-brand-orange-ink: #b8330d;
-  --color-ember: #d4a276;
-  --color-ember-ink: #8c5530;
-  --color-canvas: #f5f2ed;
-  --color-canvas-alt: #ebe6de;
+  --color-brand-black-soft: #111114;
+  --color-surface-charcoal: #111114;
+  --color-surface-elevated: #1a1a1f;
+  --color-brand-orange: #d4d4d8;
+  --color-brand-orange-btn: #27272a;
+  --color-brand-orange-hover: #3f3f46;
+  --color-brand-orange-ink: #3f3f46;
+  --color-ember: #b8b8c2;
+  --color-ember-ink: #52525b;
+  --color-canvas: #f5f5f4;
+  --color-canvas-alt: #e7e7e5;
   --color-surface: #ffffff;
-  --color-slate: #5c5852;
-  --color-slate-light: #b4afa8;
-  --color-background: #f5f2ed;
+  --color-slate: #52525b;
+  --color-slate-light: #b4b4bc;
+  --color-background: #f5f5f4;
   --color-foreground: #0a0a0a;
   --color-hairline-light: rgba(10, 10, 10, 0.12);
   --color-hairline-dark: rgba(255, 255, 255, 0.12);
 
-  /* Semantic aliases aligned to Architectural Noir */
+  /* Semantic aliases aligned to Architectural Monochrome Noir */
   --color-charcoal: #0a0a0a;
-  --color-charcoal-soft: #111113;
-  --color-ivory: #f5f2ed;
-  --color-ivory-deep: #ebe6de;
-  --color-gold: #d4a276;
-  --color-gold-hover: #c88a5b;
-  --color-gold-ink: #8c5530;
-  --color-stone: #5c5852;
-  --color-stone-light: #b4afa8;
+  --color-charcoal-soft: #111114;
+  --color-ivory: #f5f5f4;
+  --color-ivory-deep: #e7e7e5;
+  --color-gold: #d4d4d8;
+  --color-gold-hover: #e4e4e7;
+  --color-gold-ink: #3f3f46;
+  --color-stone: #52525b;
+  --color-stone-light: #b4b4bc;
 
   --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
   --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
@@ -46,9 +46,9 @@
   --shadow-card-hover: 0 24px 52px -20px rgba(10, 10, 10, 0.24);
   --shadow-card-hover-dark:
     0 28px 60px -20px rgba(0, 0, 0, 0.85),
-    0 0 0 1px rgba(241, 89, 44, 0.35);
-  --shadow-orange-glow: 0 16px 38px -12px rgba(241, 89, 44, 0.45);
-  --shadow-focus-ring: 0 0 0 3px rgba(241, 89, 44, 0.2);
+    0 0 0 1px rgba(255, 255, 255, 0.24);
+  --shadow-orange-glow: 0 16px 38px -12px rgba(255, 255, 255, 0.18);
+  --shadow-focus-ring: 0 0 0 3px rgba(113, 113, 122, 0.28);
 }
 
 html:not(.lenis) {
@@ -95,7 +95,7 @@ body {
 }
 
 :focus-visible {
-  outline: 2px solid var(--color-brand-orange);
+  outline: 2px solid #767676;
   outline-offset: 3px;
 }
 
@@ -127,7 +127,7 @@ dialog::backdrop {
   z-index: 100;
   background: var(--color-obsidian);
   color: #ffffff;
-  border: 1px solid var(--color-brand-orange);
+  border: 1px solid #ffffff;
   padding: 0.75rem 1.25rem;
   font-size: 0.75rem;
   font-weight: 600;
@@ -242,7 +242,7 @@ dialog::backdrop {
 
   .glass-panel-gold {
     background: var(--color-surface);
-    border: 1px solid rgba(241, 89, 44, 0.35);
+    border: 1px solid rgba(10, 10, 10, 0.24);
     box-shadow: 0 16px 38px -18px rgba(0, 0, 0, 0.14);
   }
 
@@ -314,13 +314,13 @@ dialog::backdrop {
   .hover-lift:focus-visible,
   .hover-lift:has(:focus-visible) {
     translate: 0 -4px;
-    border-color: rgba(241, 89, 44, 0.72);
+    border-color: rgba(10, 10, 10, 0.48);
     box-shadow: var(--shadow-card-hover);
   }
 
   :is(.editorial-card-dark, .hover-lift-dark).hover-lift:focus-visible,
   :is(.editorial-card-dark, .hover-lift-dark).hover-lift:has(:focus-visible) {
-    border-color: rgba(241, 89, 44, 0.78);
+    border-color: rgba(255, 255, 255, 0.45);
     box-shadow: var(--shadow-card-hover-dark);
   }
 
@@ -334,13 +334,13 @@ dialog::backdrop {
 
   .hover-surface:focus-visible,
   .hover-surface:has(:focus-visible) {
-    border-color: rgba(241, 89, 44, 0.55);
+    border-color: rgba(10, 10, 10, 0.38);
     box-shadow: 0 12px 28px -18px rgba(0, 0, 0, 0.18);
   }
 
   .hover-surface-dark:focus-visible,
   .hover-surface-dark:has(:focus-visible) {
-    border-color: rgba(241, 89, 44, 0.65);
+    border-color: rgba(255, 255, 255, 0.42);
     box-shadow: var(--shadow-card-hover-dark);
   }
 
@@ -360,17 +360,17 @@ dialog::backdrop {
   }
 
   :is(.group, .hover-lift):is(:focus-visible, :has(:focus-visible)) .hover-title {
-    color: var(--color-brand-orange-ink);
+    color: var(--color-brand-black);
   }
 
   :is(.group, .hover-lift):is(:focus-visible, :has(:focus-visible)) .hover-title-dark {
-    color: var(--color-brand-orange);
+    color: #ffffff;
   }
 
   :is(.group, .hover-lift):is(:focus-visible, :has(:focus-visible)) .hover-icon-box {
     scale: 1.05;
-    border-color: rgba(241, 89, 44, 0.75);
-    background-color: rgba(241, 89, 44, 0.14);
+    border-color: rgba(255, 255, 255, 0.55);
+    background-color: rgba(255, 255, 255, 0.12);
   }
 
   /* 2. Image slow architectural zoom + overlay + badge reveal */
@@ -484,21 +484,21 @@ dialog::backdrop {
   }
 
   .btn-premium-primary {
-    background-color: var(--color-brand-orange-btn);
+    background-color: var(--color-brand-black);
     color: #ffffff;
-    border: 1px solid transparent;
-    --btn-sweep-bg: var(--color-brand-black);
+    border: 1px solid var(--color-brand-black);
+    --btn-sweep-bg: #27272a;
     --btn-hover-color: #ffffff;
-    --btn-hover-border: var(--color-brand-black);
-    --btn-hover-shadow: var(--shadow-orange-glow);
+    --btn-hover-border: #27272a;
+    --btn-hover-shadow: 0 14px 32px -14px rgba(10, 10, 10, 0.38);
   }
 
   .btn-premium-primary-dark {
-    background-color: var(--color-brand-orange-btn);
-    color: #ffffff;
-    border: 1px solid rgba(241, 89, 44, 0.4);
-    --btn-sweep-bg: #ffffff;
-    --btn-hover-color: var(--color-brand-black);
+    background-color: #ffffff;
+    color: var(--color-brand-black);
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    --btn-sweep-bg: var(--color-brand-black);
+    --btn-hover-color: #ffffff;
     --btn-hover-border: #ffffff;
     --btn-hover-shadow: var(--shadow-orange-glow);
   }
@@ -506,15 +506,15 @@ dialog::backdrop {
   .btn-premium-dark {
     background-color: var(--color-brand-black);
     color: #ffffff;
-    border: 1px solid rgba(255, 255, 255, 0.16);
-    --btn-sweep-bg: var(--color-brand-orange-btn);
-    --btn-hover-color: #ffffff;
-    --btn-hover-border: var(--color-brand-orange);
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    --btn-sweep-bg: #ffffff;
+    --btn-hover-color: var(--color-brand-black);
+    --btn-hover-border: #ffffff;
     --btn-hover-shadow: var(--shadow-orange-glow);
   }
 
   .btn-premium-outline {
-    border: 1px solid rgba(10, 10, 10, 0.24);
+    border: 1px solid rgba(10, 10, 10, 0.28);
     color: var(--color-brand-black);
     --btn-sweep-bg: var(--color-brand-black);
     --btn-hover-color: #ffffff;
@@ -523,29 +523,29 @@ dialog::backdrop {
   }
 
   .btn-premium-outline-orange {
-    border: 1px solid rgba(10, 10, 10, 0.24);
+    border: 1px solid rgba(10, 10, 10, 0.32);
     color: var(--color-brand-black);
-    --btn-sweep-bg: var(--color-brand-orange-btn);
+    --btn-sweep-bg: var(--color-brand-black);
     --btn-hover-color: #ffffff;
-    --btn-hover-border: var(--color-brand-orange-btn);
-    --btn-hover-shadow: var(--shadow-orange-glow);
+    --btn-hover-border: var(--color-brand-black);
+    --btn-hover-shadow: 0 14px 32px -14px rgba(10, 10, 10, 0.32);
   }
 
   .btn-premium-outline-dark {
-    border: 1px solid rgba(255, 255, 255, 0.32);
+    border: 1px solid rgba(255, 255, 255, 0.35);
     color: #ffffff;
-    --btn-sweep-bg: var(--color-brand-orange-btn);
-    --btn-hover-color: #ffffff;
-    --btn-hover-border: var(--color-brand-orange);
+    --btn-sweep-bg: #ffffff;
+    --btn-hover-color: var(--color-brand-black);
+    --btn-hover-border: #ffffff;
     --btn-hover-shadow: var(--shadow-orange-glow);
   }
 
   .btn-premium-ghost-orange {
-    border: 1px solid rgba(241, 89, 44, 0.65);
-    color: var(--color-brand-orange);
-    --btn-sweep-bg: var(--color-brand-orange-btn);
-    --btn-hover-color: #ffffff;
-    --btn-hover-border: var(--color-brand-orange);
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    color: #ffffff;
+    --btn-sweep-bg: #ffffff;
+    --btn-hover-color: var(--color-brand-black);
+    --btn-hover-border: #ffffff;
     --btn-hover-shadow: var(--shadow-orange-glow);
   }
 
@@ -636,21 +636,21 @@ dialog::backdrop {
 
   .icon-hover:not(:disabled):focus-visible {
     scale: 1.06;
-    border-color: var(--color-brand-orange);
-    box-shadow: 0 10px 24px -10px rgba(241, 89, 44, 0.45);
+    border-color: #767676;
+    box-shadow: 0 10px 24px -10px rgba(0, 0, 0, 0.35);
   }
 
   .icon-hover-fill:not(:disabled):focus-visible {
-    background-color: var(--color-brand-orange-btn);
+    background-color: var(--color-brand-black);
     color: #ffffff;
   }
 
   .icon-hover-tint:not(:disabled):focus-visible {
-    color: var(--color-brand-orange-ink);
+    color: var(--color-brand-black);
   }
 
   .icon-hover-tint-dark:not(:disabled):focus-visible {
-    color: var(--color-brand-orange);
+    color: #ffffff;
   }
 
   .icon-hover:not(:disabled):active {
@@ -681,8 +681,8 @@ dialog::backdrop {
 
   .chip-interactive:not(:disabled):focus-visible {
     translate: 0 -1px;
-    border-color: var(--color-brand-orange);
-    box-shadow: 0 8px 20px -12px rgba(241, 89, 44, 0.35);
+    border-color: #767676;
+    box-shadow: 0 8px 20px -12px rgba(0, 0, 0, 0.25);
   }
 
   .chip-interactive:not(:disabled):active {
@@ -714,7 +714,7 @@ dialog::backdrop {
 
   .input-premium:focus,
   .input-premium-dark:focus {
-    border-color: var(--color-brand-orange);
+    border-color: #767676;
     box-shadow: var(--shadow-focus-ring);
   }
 
@@ -780,12 +780,12 @@ dialog::backdrop {
   }
 
   .mobile-tap-item:focus-visible {
-    color: var(--color-brand-orange);
+    color: #ffffff;
   }
 
   .mobile-tap-item:active {
-    background-color: rgba(241, 89, 44, 0.12);
-    color: var(--color-brand-orange);
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
     scale: 0.99;
   }
 
@@ -793,37 +793,37 @@ dialog::backdrop {
   @media (hover: hover) and (pointer: fine) {
     .hover-lift:hover {
       translate: 0 -4px;
-      border-color: rgba(241, 89, 44, 0.65);
+      border-color: rgba(10, 10, 10, 0.42);
       box-shadow: var(--shadow-card-hover);
     }
 
     :is(.editorial-card-dark, .hover-lift-dark).hover-lift:hover {
-      border-color: rgba(241, 89, 44, 0.7);
+      border-color: rgba(255, 255, 255, 0.42);
       box-shadow: var(--shadow-card-hover-dark);
     }
 
     .hover-surface:hover {
-      border-color: rgba(241, 89, 44, 0.5);
+      border-color: rgba(10, 10, 10, 0.34);
       box-shadow: 0 12px 28px -18px rgba(0, 0, 0, 0.16);
     }
 
     .hover-surface-dark:hover {
-      border-color: rgba(241, 89, 44, 0.65);
+      border-color: rgba(255, 255, 255, 0.38);
       box-shadow: var(--shadow-card-hover-dark);
     }
 
     :is(.group, .hover-lift):hover .hover-title {
-      color: var(--color-brand-orange-ink);
+      color: var(--color-brand-black);
     }
 
     :is(.group, .hover-lift):hover .hover-title-dark {
-      color: var(--color-brand-orange);
+      color: #ffffff;
     }
 
     :is(.group, .hover-lift):hover .hover-icon-box {
       scale: 1.05;
-      border-color: rgba(241, 89, 44, 0.75);
-      background-color: rgba(241, 89, 44, 0.14);
+      border-color: rgba(255, 255, 255, 0.48);
+      background-color: rgba(255, 255, 255, 0.1);
     }
 
     .hover-zoom:hover > img,
@@ -889,21 +889,21 @@ dialog::backdrop {
 
     .icon-hover:not(:disabled):hover {
       scale: 1.06;
-      border-color: var(--color-brand-orange);
-      box-shadow: 0 10px 24px -10px rgba(241, 89, 44, 0.45);
+      border-color: #767676;
+      box-shadow: 0 10px 24px -10px rgba(0, 0, 0, 0.35);
     }
 
     .icon-hover-fill:not(:disabled):hover {
-      background-color: var(--color-brand-orange-btn);
+      background-color: var(--color-brand-black);
       color: #ffffff;
     }
 
     .icon-hover-tint:not(:disabled):hover {
-      color: var(--color-brand-orange-ink);
+      color: var(--color-brand-black);
     }
 
     .icon-hover-tint-dark:not(:disabled):hover {
-      color: var(--color-brand-orange);
+      color: #ffffff;
     }
 
     :is(button, a):hover .icon-spin-ccw {
@@ -912,20 +912,20 @@ dialog::backdrop {
 
     .chip-interactive:not(:disabled):hover {
       translate: 0 -1px;
-      border-color: var(--color-brand-orange);
-      box-shadow: 0 8px 20px -12px rgba(241, 89, 44, 0.35);
+      border-color: #767676;
+      box-shadow: 0 8px 20px -12px rgba(0, 0, 0, 0.25);
     }
 
     .field-group:hover label {
-      color: var(--color-brand-orange-ink);
+      color: var(--color-brand-black);
     }
 
     .field-group-dark:hover label {
-      color: var(--color-brand-orange);
+      color: #ffffff;
     }
 
     :is(.input-premium, .input-premium-dark):hover:not(:focus) {
-      border-color: rgba(241, 89, 44, 0.55);
+      border-color: rgba(113, 113, 122, 0.65);
     }
 
     .dropdown-item-hover:hover {
@@ -966,7 +966,7 @@ dialog::backdrop {
 /* ==========================================================================
    Preloader Curtain & React View Transitions
    ========================================================================== */
-.shreeji-preloader {
+.sunflora-preloader {
   clip-path: inset(0% 0% 0% 0%);
   opacity: 1;
   transition:
@@ -974,7 +974,7 @@ dialog::backdrop {
     opacity 320ms linear 360ms;
 }
 
-.shreeji-preloader--exiting {
+.sunflora-preloader--exiting {
   clip-path: inset(0% 0% 100% 0%);
   opacity: 0;
 }
@@ -1088,7 +1088,7 @@ dialog::backdrop {
 
 /* Reduced Motion & User "Reduce Effects": disable spatial transforms/sweeps, preserve opacity/color feedback */
 @media (prefers-reduced-motion: reduce) {
-  .shreeji-preloader {
+  .sunflora-preloader {
     display: none !important;
   }
 
@@ -1180,7 +1180,7 @@ html[data-reduce-effects="true"] {
   scroll-behavior: auto;
 }
 
-html[data-reduce-effects="true"] .shreeji-preloader {
+html[data-reduce-effects="true"] .sunflora-preloader {
   display: none !important;
 }
 
@@ -1222,7 +1222,7 @@ html[data-reduce-effects="true"] .hover-sheen::after {
 }
 
 ::selection {
-  background-color: rgba(241, 89, 44, 0.26);
+  background-color: #3f3f46;
   color: #ffffff;
 }
 

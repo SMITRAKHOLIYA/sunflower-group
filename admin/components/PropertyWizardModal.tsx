@@ -448,7 +448,7 @@ export function PropertyWizardModal({
                     <span
                       className={`flex h-6 w-6 shrink-0 items-center justify-center text-[11px] font-semibold ${
                         isCurrent
-                          ? "bg-gold text-[#17191B]"
+                          ? "bg-gold text-white"
                           : isCompleted
                           ? "bg-emerald-600 text-white"
                           : "border border-line bg-surface text-muted"
@@ -825,7 +825,7 @@ export function PropertyWizardModal({
                             type="checkbox"
                             checked={checked}
                             onChange={() => toggleAmenity(amenity.id)}
-                            className="h-4 w-4 accent-[#C6A46B]"
+                            className="h-4 w-4 accent-gold"
                           />
                           <span className="text-sm">{amenity.name}</span>
                         </label>
@@ -862,7 +862,7 @@ export function PropertyWizardModal({
                     type="button"
                     disabled={addingAmenity || !newAmenityName.trim()}
                     onClick={handleAddCustomAmenity}
-                    className="inline-flex h-10 items-center gap-1.5 bg-gold px-4 text-xs font-semibold uppercase tracking-wider text-[#17191B] hover:bg-gold-hover disabled:opacity-50"
+                    className="inline-flex h-10 items-center gap-1.5 bg-gold px-4 text-xs font-semibold uppercase tracking-wider text-white hover:bg-gold-hover disabled:opacity-50"
                   >
                     <Plus className="h-3.5 w-3.5" aria-hidden="true" />
                     <span>{addingAmenity ? "Adding..." : "Add Amenity"}</span>
@@ -894,7 +894,7 @@ export function PropertyWizardModal({
                 <p className="mt-1 text-xs text-muted">
                   Select multiple images at once. Click the star button on any queued photo to mark it as primary.
                 </p>
-                <label className="mt-4 inline-flex cursor-pointer items-center gap-2 bg-gold px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-[#17191B] hover:bg-gold-hover">
+                <label className="mt-4 inline-flex cursor-pointer items-center gap-2 bg-gold px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-white hover:bg-gold-hover">
                   <Upload className="h-3.5 w-3.5" aria-hidden="true" />
                   <span>Select Photos</span>
                   <input
@@ -926,7 +926,7 @@ export function PropertyWizardModal({
                       >
                         <img src={m.url} alt="Existing property" className="h-full w-full object-cover" />
                         {m.is_primary && (
-                          <span className="absolute left-1.5 top-1.5 bg-gold px-2 py-0.5 text-[10px] font-semibold uppercase text-[#17191B]">
+                          <span className="absolute left-1.5 top-1.5 bg-gold px-2 py-0.5 text-[10px] font-semibold uppercase text-white">
                             Primary
                           </span>
                         )}
@@ -956,7 +956,7 @@ export function PropertyWizardModal({
                             className="h-full w-full object-cover"
                           />
                           {isPrimary ? (
-                            <span className="absolute left-1.5 top-1.5 bg-gold px-2 py-0.5 text-[10px] font-semibold uppercase text-[#17191B]">
+                            <span className="absolute left-1.5 top-1.5 bg-gold px-2 py-0.5 text-[10px] font-semibold uppercase text-white">
                               Primary
                             </span>
                           ) : (
@@ -965,7 +965,7 @@ export function PropertyWizardModal({
                                 type="button"
                                 onClick={() => setPrimaryNewIndex(idx)}
                                 title="Set as primary cover photo"
-                                className="absolute left-1.5 top-1.5 inline-flex items-center gap-1 bg-black/70 px-2 py-0.5 text-[10px] uppercase text-white hover:bg-gold hover:text-[#17191B]"
+                                className="absolute left-1.5 top-1.5 inline-flex items-center gap-1 bg-black/70 px-2 py-0.5 text-[10px] uppercase text-white hover:bg-gold hover:text-white"
                               >
                                 <Star className="h-3 w-3" />
                                 <span>Primary</span>
@@ -1063,7 +1063,7 @@ export function PropertyWizardModal({
                     onClick={() =>
                       setSpecifications((prev) => [...prev, { label: "", value: "" }])
                     }
-                    className="inline-flex items-center gap-1 border border-gold/60 bg-surface px-3 py-1 text-xs font-semibold uppercase text-gold hover:bg-gold hover:text-[#17191B]"
+                    className="inline-flex items-center gap-1 border border-gold/60 bg-surface px-3 py-1 text-xs font-semibold uppercase text-gold hover:bg-gold hover:text-white"
                   >
                     <Plus className="h-3.5 w-3.5" />
                     <span>Add Row</span>
@@ -1123,7 +1123,7 @@ export function PropertyWizardModal({
                     type="checkbox"
                     checked={isPublished}
                     onChange={(e) => setIsPublished(e.target.checked)}
-                    className="h-4 w-4 accent-[#C6A46B]"
+                    className="h-4 w-4 accent-gold"
                   />
                   <span>Published (uncheck to save as Draft)</span>
                 </label>
@@ -1132,7 +1132,7 @@ export function PropertyWizardModal({
                     type="checkbox"
                     checked={isFeatured}
                     onChange={(e) => setIsFeatured(e.target.checked)}
-                    className="h-4 w-4 accent-[#C6A46B]"
+                    className="h-4 w-4 accent-gold"
                   />
                   <span>Featured Listing</span>
                 </label>
@@ -1196,7 +1196,7 @@ export function PropertyWizardModal({
                 <button
                   type="button"
                   onClick={handleNext}
-                  className="inline-flex h-10 items-center gap-1.5 bg-gold px-5 text-xs font-semibold uppercase tracking-wider text-[#17191B] hover:bg-gold-hover"
+                  className="inline-flex h-10 items-center gap-1.5 bg-gold px-5 text-xs font-semibold uppercase tracking-wider text-white hover:bg-gold-hover"
                 >
                   <span>Next: {STEPS.find((s) => s.id === step + 1)?.short ?? "Next"}</span>
                   <ChevronRight className="h-4 w-4" aria-hidden="true" />
@@ -1205,7 +1205,7 @@ export function PropertyWizardModal({
                 <button
                   type="submit"
                   disabled={saving}
-                  className="inline-flex h-10 items-center gap-2 bg-gold px-6 text-xs font-semibold uppercase tracking-wider text-[#17191B] hover:bg-gold-hover disabled:opacity-60"
+                  className="inline-flex h-10 items-center gap-2 bg-gold px-6 text-xs font-semibold uppercase tracking-wider text-white hover:bg-gold-hover disabled:opacity-60"
                 >
                   <Check className="h-4 w-4" aria-hidden="true" />
                   <span>

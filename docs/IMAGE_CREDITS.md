@@ -15,4 +15,4 @@ All corridor photographs below were sourced from Wikimedia Commons and Wikipedia
 | `loc-science-city` | Science City | `/images/corridors/science-city.jpg` | [File:Gujarat science city6.jpg](https://commons.wikimedia.org/wiki/File:Gujarat_science_city6.jpg) | Ameyawiki (Wikimedia Commons) | CC BY-SA 4.0 |
 | `loc-gift` | SG Highway & GIFT Corridor | `/images/corridors/sg-highway-gift.jpg` | [File:Drone view of GIFT City.svg](https://en.wikipedia.org/wiki/File:Drone_view_of_GIFT_City.svg) | DSP2092 (Wikipedia) | GFDL / CC BY-SA 3.0 |
 
-> **Share-Alike Note:** Derivative or adapted copies hosted locally retain their respective Creative Commons ShareAlike / GFDL obligations when redistributed externally. Replace any corridor image with proprietary Shreeji Realtors architectural photography once phase-2 client media uploads are finalized.
+> **Share-Alike Note:** Derivative or adapted copies hosted locally retain their respective Creative Commons ShareAlike / GFDL obligations when redistributed externally. Replace any corridor image with proprietary SUNFLORA GROUP architectural photography once phase-2 client media uploads are finalized.

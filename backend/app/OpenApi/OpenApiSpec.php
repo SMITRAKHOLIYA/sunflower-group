@@ -6,9 +6,9 @@ use OpenApi\Attributes as OA;
 
 #[OA\Info(
     version: '1.0.0',
-    title: 'Shreeji Realtors API v1',
-    description: 'Production REST API for Shreeji Realtors (Ahmedabad, Gujarat) — Properties, Projects, Customer Portal, Inquiries, Site Visits, and Media Storage.',
-    contact: new OA\Contact(email: 'advisory@shreejirealtors.com')
+    title: 'SUNFLORA GROUP API v1',
+    description: 'Production REST API for SUNFLORA GROUP (Ahmedabad, Gujarat) — Properties, Projects, Customer Portal, Inquiries, Site Visits, and Media Storage.',
+    contact: new OA\Contact(email: 'advisory@sunfloragroup.com')
 )]
 #[OA\Server(
     url: '/api/v1',

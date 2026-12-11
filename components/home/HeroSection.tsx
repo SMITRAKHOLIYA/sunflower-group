@@ -10,6 +10,7 @@ import {
   useMotionValueEvent,
 } from "framer-motion";
 import { ArrowRight, ArrowUpRight, ChevronDown } from "lucide-react";
+import { BrandLogo } from "@/components/branding/BrandLogo";
 import { useImmersive } from "@/components/shared/ImmersiveContext";
 import { useSceneActive } from "@/components/3d/useSceneActive";
 import { cn } from "@/lib/utils";
@@ -258,7 +259,7 @@ export function HeroSection() {
               ? "/frames/hero-hd/frame_200.webp"
               : "/frames/hero-hd/frame_001.webp"
           }
-          alt="Shreeji Realtors architectural progression from land to finished luxury residence"
+          alt="SUNFLORA GROUP architectural progression from land to finished luxury residence"
           fetchPriority="high"
           className="absolute inset-0 h-full w-full object-cover"
         />
@@ -296,40 +297,40 @@ export function HeroSection() {
                     style={{ opacity: beat1Opacity, y: beat1Y }}
                     className="absolute inset-x-0 bottom-0"
                   >
-                    <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-brand-orange/60 bg-black/70 px-3.5 py-1 backdrop-blur-md">
-                      <span className="h-2 w-2 rounded-full bg-brand-orange" aria-hidden="true" />
-                      <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-brand-orange">
-                        01 &bull; Land to Landmark
+                    <div className="mb-3 inline-flex items-center gap-2.5 rounded-full border border-brand-orange/60 bg-black/75 py-1 pl-1.5 pr-3.5 backdrop-blur-md">
+                      <BrandLogo variant="icon" size="xs" tone="light" decorative eager />
+                      <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-brand-orange">
+                        SUNFLORA GROUP &bull; Groundbreaking to Landmark
                       </span>
                     </div>
                     <h1 className="font-editorial text-4xl font-medium leading-[1.06] tracking-tight text-white drop-shadow-md sm:text-5xl lg:text-6xl">
-                      From Vision to{" "}
-                      <span className="italic text-brand-orange">Signature Address.</span>
+                      From Blueprint to{" "}
+                      <span className="italic text-brand-orange">Signature Living.</span>
                     </h1>
                     <p className="mt-3 max-w-md text-sm leading-relaxed text-white/90 drop-shadow-sm sm:text-base">
-                      Curating Ahmedabad&rsquo;s finest residential &amp; commercial
-                      developments—from ground-up potential to turnkey living.
+                      Designing and building Ahmedabad&rsquo;s landmark residential towers,
+                      courtyard villas, and commercial spaces from the ground up.
                     </p>
                   </motion.div>
 
-                  {/* Beat 2: Crafted Interiors */}
+                  {/* Beat 2: Engineering & Craft */}
                   <motion.div
                     style={{ opacity: beat2Opacity, y: beat2Y }}
                     className="pointer-events-none absolute inset-x-0 bottom-0"
                   >
-                    <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-brand-orange/60 bg-black/70 px-3.5 py-1 backdrop-blur-md">
-                      <span className="h-2 w-2 rounded-full bg-brand-orange" aria-hidden="true" />
-                      <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-brand-orange">
-                        02 &bull; Crafted Interiors
+                    <div className="mb-3 inline-flex items-center gap-2.5 rounded-full border border-brand-orange/60 bg-black/75 py-1 pl-1.5 pr-3.5 backdrop-blur-md">
+                      <BrandLogo variant="icon" size="xs" tone="light" decorative />
+                      <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-brand-orange">
+                        SUNFLORA GROUP &bull; Engineering &amp; Craft
                       </span>
                     </div>
                     <p className="font-editorial text-4xl font-medium leading-[1.06] tracking-tight text-white drop-shadow-md sm:text-5xl lg:text-6xl">
-                      Spaces That{" "}
-                      <span className="italic text-brand-orange">Command Value.</span>
+                      Structures Built{" "}
+                      <span className="italic text-brand-orange">To Endure.</span>
                     </p>
                     <p className="mt-3 max-w-md text-sm leading-relaxed text-white/90 drop-shadow-sm sm:text-base">
-                      Editorial photography, 360&deg; 3D digital twins, and discreet
-                      positioning for discerning property owners.
+                      Reinforced structural engineering, climate-responsive facades,
+                      and interactive 360&deg; 3D architectural walkthroughs.
                     </p>
                   </motion.div>
 
@@ -338,37 +339,37 @@ export function HeroSection() {
                     style={{ opacity: beat3Opacity, y: beat3Y }}
                     className="pointer-events-none absolute inset-x-0 bottom-0"
                   >
-                    <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-brand-orange/60 bg-black/70 px-3.5 py-1 backdrop-blur-md">
-                      <span className="h-2 w-2 rounded-full bg-brand-orange" aria-hidden="true" />
-                      <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-brand-orange">
-                        03 &bull; Where Life Finds Its Address
+                    <div className="mb-3 inline-flex items-center gap-2.5 rounded-full border border-brand-orange/60 bg-black/75 py-1 pl-1.5 pr-3.5 backdrop-blur-md">
+                      <BrandLogo variant="icon" size="xs" tone="light" decorative />
+                      <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-brand-orange">
+                        SUNFLORA GROUP &bull; Where Life Finds Its Address
                       </span>
                     </div>
                     <p className="font-editorial text-4xl font-medium leading-[1.06] tracking-tight text-white drop-shadow-md sm:text-5xl lg:text-6xl">
-                      Sell or Acquire{" "}
-                      <span className="italic text-brand-orange">With Confidence.</span>
+                      Own Your Space{" "}
+                      <span className="italic text-brand-orange">Direct From Builder.</span>
                     </p>
                     <p className="mt-3 max-w-md text-sm leading-relaxed text-white/90 drop-shadow-sm sm:text-base">
-                      Connecting Ahmedabad&rsquo;s premier residences and commercial
-                      spaces with vetted HNI &amp; institutional capital.
+                      Explore upcoming residential launches, ready-to-move homes, and
+                      Grade-A commercial buildings crafted by SUNFLORA GROUP.
                     </p>
                   </motion.div>
                 </>
               ) : (
                 <div>
-                  <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-brand-orange/60 bg-black/75 px-3.5 py-1">
-                    <span className="h-2 w-2 rounded-full bg-brand-orange" aria-hidden="true" />
-                    <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-brand-orange">
-                      Ahmedabad &bull; Private Property Advisory
+                  <div className="mb-3 inline-flex items-center gap-2.5 rounded-full border border-brand-orange/60 bg-black/75 py-1 pl-1.5 pr-3.5">
+                    <BrandLogo variant="icon" size="xs" tone="light" decorative eager />
+                    <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-brand-orange">
+                      SUNFLORA GROUP &bull; Builders &amp; Developers
                     </span>
                   </div>
                   <h1 className="font-editorial text-4xl font-medium leading-[1.06] tracking-tight text-white sm:text-5xl lg:text-6xl">
-                    Where Life Finds{" "}
-                    <span className="italic text-brand-orange">Its Address.</span>
+                    Building Landmarks That{" "}
+                    <span className="italic text-brand-orange">Endure Generations.</span>
                   </h1>
                   <p className="mt-3 max-w-md text-sm leading-relaxed text-white/90 sm:text-base">
-                    Curated representation for property sellers and discerning
-                    buyers across Ahmedabad.
+                    Designing and constructing signature residences and commercial
+                    developments across Ahmedabad.
                   </p>
                 </div>
               )}
@@ -377,19 +378,19 @@ export function HeroSection() {
             {/* Compact Classic Pill CTAs */}
             <div className="mt-6 flex flex-wrap items-center gap-3.5">
               <Link
-                href="/contact?interest=Asset+Disposition+%2F+Selling"
+                href="/contact?interest=Site+Visit+%2F+Project+Tour"
                 data-cursor="open"
-                className="inline-flex min-h-11 items-center gap-2 rounded-full bg-brand-orange-btn px-6 py-3 text-xs font-semibold uppercase tracking-[0.15em] text-white shadow-lg transition-colors hover:bg-white hover:text-brand-black focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
+                className="inline-flex min-h-11 items-center gap-2 rounded-full border border-white bg-white px-6 py-3 text-xs font-semibold uppercase tracking-[0.15em] text-brand-black shadow-lg transition-colors hover:bg-transparent hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
               >
-                <span>Request Seller Valuation</span>
+                <span>Book Site Visit</span>
                 <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
               </Link>
               <Link
-                href="/properties"
+                href="/projects"
                 data-cursor="explore"
                 className="inline-flex min-h-11 items-center gap-2 rounded-full border border-white/50 bg-black/55 px-6 py-3 text-xs font-semibold uppercase tracking-[0.15em] text-white backdrop-blur-md transition-colors hover:border-brand-orange hover:text-brand-orange focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-orange"
               >
-                <span>Explore Portfolio</span>
+                <span>Explore Projects</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
             </div>

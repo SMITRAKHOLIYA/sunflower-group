@@ -36,22 +36,29 @@ export default function AdminLoginPage() {
   };
 
   return (
-    <div className="flex min-h-screen items-center justify-center bg-[#17191B] px-5 text-[#F6F3ED]">
-      <div className="w-full max-w-md border border-[#C6A46B]/30 bg-[#1E2124] p-8 sm:p-10 shadow-2xl">
-        <div className="flex flex-col items-start gap-2">
-          <span className="inline-flex items-center rounded-xl bg-white px-3.5 py-2 shadow-sm">
-            <img
-              src="/branding/logos/shreeji-official-logo.png"
-              alt="Shreeji Realtors"
-              className="h-9 w-auto object-contain"
-            />
-          </span>
-          <p className="text-[10px] uppercase tracking-[0.24em] text-[#C6A46B]">
-            admin.shreejirealtors.com
-          </p>
+    <div className="flex min-h-screen items-center justify-center bg-[#050505] px-5 text-[#F5F5F4]">
+      <div className="w-full max-w-md border border-white/15 bg-[#111114] p-8 sm:p-10 shadow-2xl">
+        <div className="flex flex-col items-start gap-2.5">
+          <div className="flex items-center gap-3">
+            <span className="inline-flex h-11 w-11 items-center justify-center overflow-hidden rounded-full ring-1 ring-white/30">
+              <img
+                src="/branding/logos/sunflora-group-logo.png"
+                alt=""
+                className="h-full w-full object-contain"
+              />
+            </span>
+            <div>
+              <span className="block text-sm font-semibold uppercase tracking-[0.18em] text-white">
+                SUNFLORA GROUP
+              </span>
+              <span className="block text-[10px] uppercase tracking-[0.24em] text-[#D4D4D8]">
+                admin.sunfloragroup.com
+              </span>
+            </div>
+          </div>
         </div>
 
-        <p className="mt-6 text-sm text-[#F6F3ED]/70">
+        <p className="mt-6 text-sm text-[#D4D4D8]">
           Sign in with your authorized staff credentials to access the CRM,
           inventory, and CMS console.
         </p>
@@ -67,7 +74,7 @@ export default function AdminLoginPage() {
 
         <form onSubmit={handleSubmit(onSubmit)} className="mt-6 space-y-4">
           <div>
-            <label htmlFor="admin-email" className="block text-xs uppercase tracking-wider text-[#F6F3ED]/80">
+            <label htmlFor="admin-email" className="block text-xs uppercase tracking-wider text-white/85">
               Staff Email
             </label>
             <input
@@ -75,8 +82,8 @@ export default function AdminLoginPage() {
               type="email"
               autoComplete="email"
               {...register("email")}
-              placeholder="admin@shreejirealtors.com"
-              className="mt-1.5 h-11 w-full border border-white/15 bg-[#17191B] px-3.5 text-sm text-white focus:border-[#C6A46B] focus:outline-none"
+              placeholder="admin@sunfloragroup.com"
+              className="mt-1.5 h-11 w-full border border-white/18 bg-[#050505] px-3.5 text-sm text-white focus:border-white focus:outline-none"
             />
             {errors.email && (
               <span className="mt-1 block text-xs text-red-400">{errors.email.message}</span>
@@ -84,7 +91,7 @@ export default function AdminLoginPage() {
           </div>
 
           <div>
-            <label htmlFor="admin-password" className="block text-xs uppercase tracking-wider text-[#F6F3ED]/80">
+            <label htmlFor="admin-password" className="block text-xs uppercase tracking-wider text-white/85">
               Password
             </label>
             <input
@@ -92,7 +99,7 @@ export default function AdminLoginPage() {
               type="password"
               autoComplete="current-password"
               {...register("password")}
-              className="mt-1.5 h-11 w-full border border-white/15 bg-[#17191B] px-3.5 text-sm text-white focus:border-[#C6A46B] focus:outline-none"
+              className="mt-1.5 h-11 w-full border border-white/18 bg-[#050505] px-3.5 text-sm text-white focus:border-white focus:outline-none"
             />
             {errors.password && (
               <span className="mt-1 block text-xs text-red-400">{errors.password.message}</span>
@@ -102,7 +109,7 @@ export default function AdminLoginPage() {
           <button
             type="submit"
             disabled={isSubmitting}
-            className="mt-2 inline-flex h-11 w-full items-center justify-center gap-2 bg-[#C6A46B] text-xs font-semibold uppercase tracking-[0.18em] text-[#17191B] transition-colors hover:bg-[#F6F3ED]"
+            className="mt-2 inline-flex h-11 w-full items-center justify-center gap-2 bg-white text-xs font-semibold uppercase tracking-[0.18em] text-[#050505] transition-colors hover:bg-[#D4D4D8]"
           >
             <Lock className="h-3.5 w-3.5" />
             <span>{isSubmitting ? "Authenticating..." : "Enter Admin Console"}</span>

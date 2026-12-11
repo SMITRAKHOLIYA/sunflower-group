@@ -122,7 +122,7 @@ export default function AdminSeoPage() {
         <div>
           <button
             type="submit"
-            className="bg-gold px-5 py-2.5 text-xs font-semibold uppercase text-[#17191B]"
+            className="bg-gold px-5 py-2.5 text-xs font-semibold uppercase text-white hover:bg-gold-hover"
           >
             Save SEO Metadata
           </button>

@@ -27,58 +27,58 @@ import { cn } from "@/lib/utils";
 const SELLER_JOURNEY_STEPS = [
   {
     step: "01",
-    tag: "Valuation",
-    phase: "Benchmark & Audit",
-    title: "Micro-Market Valuation & Positioning",
+    tag: "Site & Planning",
+    phase: "Architecture & Soil",
+    title: "Master Planning & Climate Design",
     summary:
-      "Data-backed pricing benchmarks across Ambli–Bopal, SBR, Thaltej, and SG Highway—avoiding underpricing or stale portal exposure.",
+      "Low-density layouts, solar-angle shading, and geotechnical soil engineering before the first foundation is poured.",
     detail:
-      "We audit recent comparable closures, floor-plate efficiency, solar orientation, and micro-market demand velocity before setting a bespoke mandate price band.",
-    deliverable: "Confidential Pricing Benchmark Dossier",
+      "Every SUNFLORA GROUP development begins with wind-corridor orientation, open-courtyard ratios, and structural foundation planning tuned to West Ahmedabad.",
+    deliverable: "Architectural Master Plan & Structural Basis",
     image: "/images/ahmedabad-courtyard.jpg",
-    imageAlt: "Ahmedabad architectural courtyard villa evaluation",
+    imageAlt: "SUNFLORA GROUP courtyard architecture and master planning",
     icon: BarChart3,
   },
   {
     step: "02",
-    tag: "Positioning",
-    phase: "Editorial Curation",
-    title: "Editorial Staging & Floor-Plan Clarity",
+    tag: "Structural Craft",
+    phase: "RCC & Facade",
+    title: "Reinforced Engineering & Material Rigor",
     summary:
-      "Curated architectural photography, refined floor-plan presentation, and compelling asset storytelling that command attention from serious buyers.",
+      "Seismic-grade RCC framing, tested steel and concrete batches, acoustic glazing, and timeless travertine or jaali stone facades.",
     detail:
-      "High-value villas, penthouses, and corporate plates are presented as architectural case studies—never diluted on crowded classified portals.",
-    deliverable: "Architectural Asset Monograph & Floor-Plan Pack",
-    image: "/images/residential-sanctuary.jpg",
-    imageAlt: "Editorial architectural staging of a sky residence interior",
+      "Our in-house site engineering team enforces multi-stage cube testing, waterproofing audits, and precision facade assembly at every floor slab.",
+    deliverable: "Structural Quality & Facade Specification",
+    image: "/images/hero-architecture.jpg",
+    imageAlt: "Modern concrete and glass building structure by SUNFLORA GROUP",
     icon: Camera,
   },
   {
     step: "03",
-    tag: "Buyer Placement",
-    phase: "Discreet Circulation",
-    title: "Qualified HNI & Family-Office Outreach",
+    tag: "Spatial Craft",
+    phase: "Interiors & 3D Twins",
+    title: "Proportion, Daylighting & Floor-Plan Clarity",
     summary:
-      "Discreet circulation to pre-screened domestic, NRI, and institutional buyers—eliminating unvetted walk-ins.",
+      "Column-free living volumes, private lift lobbies, concealed MEP services, and interactive 360° digital walkthroughs.",
     detail:
-      "Every private viewing is escorted and preceded by financial and requirement qualification to protect owner privacy and transaction momentum.",
-    deliverable: "Curated Private Viewings & Buyer Screening",
-    image: "/images/hero-architecture.jpg",
-    imageAlt: "Modern luxury facade curated for qualified capital",
+      "Homeowners and corporate buyers inspect exact room dimensions, ceiling heights, and natural daylight behavior before interiors are finalized.",
+    deliverable: "Sample Residence & 3D Spatial Dossier",
+    image: "/images/residential-sanctuary.jpg",
+    imageAlt: "Refined residential interior crafted by SUNFLORA GROUP",
     icon: Users,
   },
   {
     step: "04",
-    tag: "Closing",
-    phase: "Mandate Execution",
-    title: "Title, RERA & Closing Stewardship",
+    tag: "Delivery & Care",
+    phase: "RERA & Handover",
+    title: "GUJRERA Transparency & On-Time Handover",
     summary:
-      "Structured negotiation, documentation diligence, and coordinated handover through closing.",
+      "Clear title documentation, milestone-tracked construction progress, thorough snagging checks, and post-possession stewardship.",
     detail:
-      "From term-sheet structuring and GUJRERA / title verification coordination with legal counsel to seamless final possession, every milestone stays tracked.",
-    deliverable: "End-to-End Documentation & Handover Oversight",
+      "From BU permission and GUJRERA filings to organized facility management onboarding, SUNFLORA GROUP stands behind every square foot built.",
+    deliverable: "Completion Certification & Handover Stewardship",
     image: "/images/commercial-tower.jpg",
-    imageAlt: "Structured commercial and residential closing stewardship",
+    imageAlt: "Completed commercial and residential building handover",
     icon: CheckCircle2,
   },
 ] as const;
@@ -170,8 +170,8 @@ export function SellerJourneySection() {
   return (
     <section
       ref={trackRef}
-      id="seller-advisory"
-      aria-label="Seller disposition journey"
+      id="building-craft"
+      aria-label="SUNFLORA GROUP construction and delivery process"
       className={cn(
         "relative border-b border-black/10 bg-surface text-brand-black",
         horizontalActive ? "h-[330dvh]" : "py-20 md:py-28"
@@ -189,13 +189,13 @@ export function SellerJourneySection() {
           <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
             <div className="max-w-2xl">
               <Eyebrow index="03" className="mb-3">
-                For Property Owners &amp; Sellers
+                How SUNFLORA GROUP Builds
               </Eyebrow>
               <h2 className="font-editorial text-3xl font-medium leading-[1.08] tracking-tight text-brand-black sm:text-4xl lg:text-[2.85rem]">
                 <SplitTextReveal>
-                  Position Your Asset Before{" "}
+                  Crafted From Foundation{" "}
                   <span className="italic text-brand-orange-ink">
-                    Qualified Capital.
+                    To Handover.
                   </span>
                 </SplitTextReveal>
               </h2>
@@ -203,20 +203,20 @@ export function SellerJourneySection() {
 
             <div className="flex flex-wrap items-center gap-3">
               <PremiumButton
-                href="/contact?interest=Asset+Disposition+%2F+Selling"
+                href="/contact?interest=Site+Visit+%2F+Project+Tour"
                 variant="primary"
                 size="md"
                 sheen
               >
-                <span>Request Private Valuation</span>
+                <span>Book Site Visit</span>
                 <ArrowUpRight className="arrow-tr h-4 w-4" aria-hidden="true" />
               </PremiumButton>
               <PremiumButton
-                href="/services#exclusive-mandates-selling"
+                href="/services"
                 variant="outline"
                 size="md"
               >
-                <span>Mandate Scope</span>
+                <span>Building Capabilities</span>
                 <ArrowRight className="arrow-r h-4 w-4" aria-hidden="true" />
               </PremiumButton>
             </div>

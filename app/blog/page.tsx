@@ -11,7 +11,7 @@ import { MOCK_BLOG_POSTS } from "@/data/mockData";
 export const metadata: Metadata = {
   title: "Journal & Insights",
   description:
-    "Architectural perspectives, Ahmedabad micro-market briefs, and real estate advisory guides from Shreeji Realtors.",
+    "Architectural perspectives, Ahmedabad corridor briefs, and building engineering guides from SUNFLORA GROUP.",
 };
 
 export default function BlogPage() {
@@ -21,7 +21,7 @@ export default function BlogPage() {
     <RouteTransitionSurface>
       <PageHero
         index="06"
-        eyebrow="Market Journal"
+        eyebrow="Construction & Architecture Journal"
         title={
           <>
             Insights &amp;{" "}
@@ -30,7 +30,7 @@ export default function BlogPage() {
             </span>
           </>
         }
-        description="Editorial commentary on Ahmedabad's residential corridors, commercial spaces, and real estate due diligence."
+        description="Editorial perspectives on building engineering, Ahmedabad's residential corridors, commercial towers, and GUJRERA transparency."
         breadcrumbs={[{ label: "Blog" }]}
         backgroundImage="/images/ahmedabad-courtyard.jpg"
       />

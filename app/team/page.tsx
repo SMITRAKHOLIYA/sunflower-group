@@ -11,7 +11,7 @@ import { TEAM_PLACEHOLDERS } from "@/data/mockData";
 export const metadata: Metadata = {
   title: "Our Team",
   description:
-    "Meet the leadership and real estate advisory specialists at Shreeji Realtors, Ahmedabad.",
+    "Meet the leadership, engineering, and development team at SUNFLORA GROUP, Ahmedabad.",
 };
 
 export default function TeamPage() {
@@ -19,13 +19,13 @@ export default function TeamPage() {
     <RouteTransitionSurface>
       <PageHero
         index="05"
-        eyebrow="Leadership & Advisors"
+        eyebrow="Leadership & Engineering"
         title={
           <>
-            Our Advisory <span className="italic text-brand-orange">Team</span>
+            Our Development <span className="italic text-brand-orange">Team</span>
           </>
         }
-        description="Dedicated residential, commercial, and seller disposition advisors serving clients across Ahmedabad."
+        description="Dedicated civil engineers, architects, project directors, and client relationship specialists building SUNFLORA GROUP landmarks across Ahmedabad."
         breadcrumbs={[{ label: "Our Team" }]}
         backgroundImage="/images/ahmedabad-courtyard.jpg"
       />
@@ -69,7 +69,7 @@ export default function TeamPage() {
                     href="/contact"
                     className="link-arrow mt-6 inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-brand-black transition-colors hover:text-brand-orange-ink focus-visible:text-brand-orange-ink"
                   >
-                    <span className="link-underline">Schedule Consultation</span>
+                    <span className="link-underline">Connect With Our Team</span>
                     <ArrowRight
                       className="arrow-r h-3.5 w-3.5 text-brand-orange-ink"
                       aria-hidden="true"

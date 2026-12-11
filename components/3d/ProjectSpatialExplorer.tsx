@@ -40,7 +40,7 @@ const CAMERA_PRESETS: Record<
 function statusHex(status: string): string {
   const s = status.toLowerCase();
   if (s.includes("sold")) return "#4b5563";
-  if (s.includes("reserved")) return "#d4a276";
+  if (s.includes("reserved")) return "#f59e0b";
   return "#22c55e";
 }
 
@@ -118,9 +118,9 @@ function BuildingMassing({
       <fogExp2 attach="fog" args={["#08080a", 0.022]} />
 
       <ambientLight intensity={0.65} />
-      <directionalLight position={[10, 14, 9]} intensity={1.9} color="#f5e9da" />
-      <directionalLight position={[-9, 6, -8]} intensity={0.85} color="#d4a276" />
-      <pointLight position={[0, 3, 6]} intensity={0.8} color="#f1592c" distance={18} />
+      <directionalLight position={[10, 14, 9]} intensity={1.9} color="#ffffff" />
+      <directionalLight position={[-9, 6, -8]} intensity={0.85} color="#d4d4d8" />
+      <pointLight position={[0, 3, 6]} intensity={0.8} color="#e4e4e7" distance={18} />
 
       <OrbitControls
         ref={controlsRef}
@@ -140,7 +140,7 @@ function BuildingMassing({
         <circleGeometry args={[16, 64]} />
         <meshStandardMaterial color="#0b0b0e" roughness={0.9} metalness={0.1} />
       </mesh>
-      <gridHelper args={[22, 22, "#46281c", "#1b1b20"]} position={[0, 0, 0]} />
+      <gridHelper args={[22, 22, "#2e2e36", "#18181d"]} position={[0, 0, 0]} />
 
       {/* Plinth Base */}
       <mesh position={[0, 0.16, 0]}>
@@ -174,7 +174,7 @@ function BuildingMassing({
               <mesh position={[0, 0, 0]}>
                 <boxGeometry args={[5.2, 0.1, 3.9]} />
                 <meshStandardMaterial
-                  color={isSliceTarget ? "#f5f2ed" : "#cbc2b4"}
+                  color={isSliceTarget ? "#ffffff" : "#c4c4cc"}
                   roughness={0.55}
                   metalness={0.12}
                   transparent={isAboveSlice}
@@ -227,7 +227,7 @@ function BuildingMassing({
                       <boxGeometry args={[1.95, 0.52, 1.38]} />
                       <meshStandardMaterial
                         color={unitColor}
-                        emissive={isSelected ? "#f1592c" : unitColor}
+                        emissive={isSelected ? "#ffffff" : unitColor}
                         emissiveIntensity={
                           isAboveSlice
                             ? 0.04
@@ -249,7 +249,7 @@ function BuildingMassing({
                       <mesh>
                         <boxGeometry args={[1.99, 0.55, 1.42]} />
                         <meshBasicMaterial
-                          color={isSelected ? "#f1592c" : "#ffffff"}
+                          color={isSelected ? "#ffffff" : "#a1a1aa"}
                           wireframe
                           transparent
                           opacity={isSelected ? 0.95 : 0.38}

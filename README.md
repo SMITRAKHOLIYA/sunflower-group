@@ -1,4 +1,6 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SUNFLORA GROUP
+
+This is the official [Next.js](https://nextjs.org) web platform for **SUNFLORA GROUP** — residential and commercial building developments.
 
 ## Getting Started
 

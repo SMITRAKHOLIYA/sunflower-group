@@ -18,10 +18,10 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    default: "Shreeji Realtors | Admin & CRM",
-    template: "%s | Shreeji Admin",
+    default: "SUNFLORA GROUP | Admin & CRM",
+    template: "%s | SUNFLORA GROUP Admin",
   },
-  description: "Enterprise Real Estate Management & CRM for Shreeji Realtors.",
+  description: "Enterprise Real Estate Management & CRM for SUNFLORA GROUP.",
   robots: {
     index: false,
     follow: false,

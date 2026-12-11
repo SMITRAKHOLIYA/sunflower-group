@@ -80,7 +80,7 @@ export const MOCK_PROPERTIES: Property[] = [
     summary:
       "Phase 1 architectural showcase listing illustrating a double-height sky residence layout in West Ahmedabad.",
     description:
-      "This demonstration listing illustrates the presentation of a flagship residential sanctuary in Phase 1. In Phase 2, verified inventory, live pricing, RERA registration numbers, and unit availability will sync directly from the Shreeji Realtors Laravel CRM.",
+      "This demonstration listing illustrates the presentation of a flagship residential building in Phase 1. In Phase 2, verified unit inventory, pricing, GUJRERA registration numbers, and possession status will sync directly from the SUNFLORA GROUP CMS.",
     specifications: [
       { label: "Configuration", value: "4 BHK + Private Terrace (Demo)" },
       { label: "Super Built-Up Area", value: "4,850 sq.ft. (Placeholder)" },
@@ -113,9 +113,9 @@ export const MOCK_PROPERTIES: Property[] = [
       },
     ],
     builderPlaceholder: {
-      name: "Developer Profile (Pending Phase 2 Verification)",
+      name: "SUNFLORA GROUP (Developer Record Pending Phase 2 Verification)",
       reraPlaceholder: "GUJRERA ID: Pending Live Inventory Sync",
-      note: "Partner developer credentials will populate from backend records.",
+      note: "Verified project and RERA details will populate from backend records.",
     },
     coordinatesPlaceholder: "Ambli–Bopal Corridor, Ahmedabad (Illustrative Map Zone)",
   },
@@ -177,9 +177,9 @@ export const MOCK_PROPERTIES: Property[] = [
       },
     ],
     builderPlaceholder: {
-      name: "Developer Profile (Pending Phase 2 Verification)",
+      name: "SUNFLORA GROUP (Developer Record Pending Phase 2 Verification)",
       reraPlaceholder: "GUJRERA ID: Pending Live Inventory Sync",
-      note: "Verified developer details will appear in Phase 2.",
+      note: "Verified project details will appear in Phase 2.",
     },
     coordinatesPlaceholder: "Sindhu Bhavan Road, Ahmedabad (Illustrative Map Zone)",
   },
@@ -207,7 +207,7 @@ export const MOCK_PROPERTIES: Property[] = [
     summary:
       "Phase 1 commercial showcase representing a full-floor Grade-A corporate suite on the SG Highway business belt.",
     description:
-      "An illustrative commercial listing demonstrating how corporate office floors, retail showrooms, and institutional assets are presented on the Shreeji Realtors platform.",
+      "An illustrative commercial listing demonstrating how corporate office floors, retail showrooms, and institutional assets are presented on the SUNFLORA GROUP platform.",
     specifications: [
       { label: "Asset Class", value: "Grade-A Corporate Office (Demo)" },
       { label: "Floor Area", value: "5,400 sq.ft. Contiguous (Placeholder)" },
@@ -233,9 +233,9 @@ export const MOCK_PROPERTIES: Property[] = [
       },
     ],
     builderPlaceholder: {
-      name: "Commercial Developer (Pending Phase 2 Verification)",
+      name: "SUNFLORA GROUP (Developer Record Pending Phase 2 Verification)",
       reraPlaceholder: "GUJRERA ID: Pending Live Inventory Sync",
-      note: "Commercial asset specs will sync from Laravel backend.",
+      note: "Commercial project specs will sync from Laravel backend.",
     },
     coordinatesPlaceholder: "Prahlad Nagar, SG Highway, Ahmedabad",
   },
@@ -286,9 +286,9 @@ export const MOCK_PROPERTIES: Property[] = [
       },
     ],
     builderPlaceholder: {
-      name: "Developer Profile (Pending Phase 2 Verification)",
+      name: "SUNFLORA GROUP (Developer Record Pending Phase 2 Verification)",
       reraPlaceholder: "GUJRERA ID: Pending Live Inventory Sync",
-      note: "Verified leasing details will populate in Phase 2.",
+      note: "Verified unit details will populate in Phase 2.",
     },
     coordinatesPlaceholder: "Thaltej–Shilaj Road, Ahmedabad",
   },
@@ -338,7 +338,7 @@ export const MOCK_PROPERTIES: Property[] = [
       },
     ],
     builderPlaceholder: {
-      name: "Developer Profile (Pending Phase 2 Verification)",
+      name: "SUNFLORA GROUP (Developer Record Pending Phase 2 Verification)",
       reraPlaceholder: "GUJRERA ID: Pending Live Inventory Sync",
       note: "Pending Phase 2 backend connection.",
     },
@@ -368,7 +368,7 @@ export const MOCK_PROPERTIES: Property[] = [
     summary:
       "Phase 1 commercial retail showcase with double-height highway frontage on SG Highway.",
     description:
-      "Demonstrates high-visibility retail and showroom advisory listings for flagship brands entering Ahmedabad.",
+      "Demonstrates high-visibility retail and showroom developments crafted for flagship brands in Ahmedabad.",
     specifications: [
       { label: "Asset Class", value: "High-Street Flagship Retail (Demo)" },
       { label: "Frontage", value: "65 ft Highway Facing (Placeholder)" },
@@ -390,7 +390,7 @@ export const MOCK_PROPERTIES: Property[] = [
       },
     ],
     builderPlaceholder: {
-      name: "Commercial Developer (Pending Phase 2 Verification)",
+      name: "SUNFLORA GROUP (Developer Record Pending Phase 2 Verification)",
       reraPlaceholder: "GUJRERA ID: Pending Live Inventory Sync",
       note: "Pending Phase 2 backend connection.",
     },
@@ -417,7 +417,7 @@ export const MOCK_PROJECTS: Project[] = [
     ],
     tagline: "Low-density architectural living framed by water courts and travertine.",
     description:
-      "An illustrative flagship residential development concept for Phase 1. Showcases how Shreeji Realtors presents landmark Ahmedabad projects with spatial storytelling and floor-plan previews.",
+      "An illustrative flagship residential development concept for Phase 1. Showcases how SUNFLORA GROUP presents landmark Ahmedabad projects with spatial storytelling and floor-plan previews.",
     amenities: [
       "Infinity Reflecting Pool",
       "Private Concierge & Valet",
@@ -442,7 +442,7 @@ export const MOCK_PROJECTS: Project[] = [
         notes: "Phase 1 illustrative floor plan.",
       },
     ],
-    builderName: "Partner Developer (Pending Phase 2 Verification)",
+    builderName: "SUNFLORA GROUP (Phase 1 Showcase Placeholder)",
     availabilityNote:
       "Availability matrix and live unit inventory will connect to the Laravel backend in Phase 2.",
   },
@@ -480,7 +480,7 @@ export const MOCK_PROJECTS: Project[] = [
         notes: "Phase 1 illustrative floor plan.",
       },
     ],
-    builderName: "Commercial Partner (Pending Phase 2 Verification)",
+    builderName: "SUNFLORA GROUP (Phase 1 Showcase Placeholder)",
     availabilityNote:
       "Lease and acquisition schedules will populate from Phase 2 CRM.",
   },
@@ -517,170 +517,170 @@ export const MOCK_PROJECTS: Project[] = [
         notes: "Phase 1 illustrative floor plan.",
       },
     ],
-    builderName: "Partner Developer (Pending Phase 2 Verification)",
+    builderName: "SUNFLORA GROUP (Phase 1 Showcase Placeholder)",
     availabilityNote: "Pending Phase 2 live inventory integration.",
   },
 ];
 
 export const ADVISORY_SERVICES: ServiceItem[] = [
   {
-    id: "srv-buying",
-    slug: "residential-buying",
-    title: "Residential Acquisition Advisory",
-    subtitle: "Private Home & Penthouse Curation",
+    id: "srv-residential",
+    slug: "residential-towers",
+    title: "Residential Towers & Sky Homes",
+    subtitle: "Architectural Apartments & Penthouses",
     description:
-      "Bespoke property discovery, architectural evaluation, RERA due diligence, and confidential negotiation for luxury residences across Ahmedabad.",
+      "Design, engineering, and construction of low-density 3, 4 & 5 BHK sky residences with generous cross-ventilation, double-height foyers, and curated lifestyle amenities across West Ahmedabad.",
     deliverables: [
-      "Curated shortlisting aligned to lifestyle & orientation",
-      "Title, RERA & developer track-record verification",
-      "Private site visits & comparative valuation briefs",
+      "Low-density floor plates & private elevator lobbies",
+      "Earthquake-resistant RCC & acoustic facade engineering",
+      "Transparent GUJRERA milestones & sample suite previews",
     ],
     iconName: "Home",
   },
   {
-    id: "srv-selling",
-    slug: "exclusive-mandates-selling",
-    title: "Asset Dispositions & Selling",
-    subtitle: "Discreet Representation for Owners",
+    id: "srv-villas",
+    slug: "courtyard-villas",
+    title: "Courtyard Villas & Plotted Enclaves",
+    subtitle: "Climate-Responsive Independent Homes",
     description:
-      "Strategic positioning, architectural photography direction, and qualified buyer outreach for high-value residential and land assets.",
+      "Bespoke courtyard bungalows and gated bungalow enclaves centered around shaded verandas, natural stone jaalis, landscaped courts, and private plunge decks.",
     deliverables: [
-      "Market benchmarking across West Ahmedabad micro-markets",
-      "Qualified HNI & family-office buyer screening",
-      "End-to-end documentation & closing coordination",
+      "Vastu-harmonized & daylight-optimized villa planning",
+      "Carved stone masonry & water-court landscaping",
+      "End-to-end infrastructure & gated security services",
     ],
-    iconName: "TrendingUp",
-  },
-  {
-    id: "srv-renting",
-    slug: "executive-leasing",
-    title: "Executive & Corporate Leasing",
-    subtitle: "Turnkey Residences for Leadership",
-    description:
-      "Tailored residential leasing for corporate executives, diplomatic missions, and relocating families seeking refined Ahmedabad addresses.",
-    deliverables: [
-      "Verified ready-to-move luxury inventory",
-      "Structured lease agreements & compliance",
-      "Ongoing tenancy coordination",
-    ],
-    iconName: "KeyRound",
+    iconName: "Landmark",
   },
   {
     id: "srv-commercial",
-    slug: "commercial-advisory",
-    title: "Commercial & Retail Spaces",
-    subtitle: "Grade-A Offices & Flagship Showrooms",
+    slug: "commercial-developments",
+    title: "Commercial Towers & Retail Plazas",
+    subtitle: "Grade-A Workspaces & Showrooms",
     description:
-      "Location intelligence, floor-plate planning, and lease or acquisition structuring for corporate offices and high-street retail brands.",
+      "Development of column-free corporate office buildings and high-visibility retail frontages engineered for institutional durability along SG Highway and GIFT corridors.",
     deliverables: [
-      "SG Highway, Prahlad Nagar & GIFT corridor mapping",
-      "Yield & fit-out feasibility analysis",
-      "Institutional lease negotiation",
+      "Efficient structural column grids & double-height lobbies",
+      "High-speed destination elevators & multi-tier parking",
+      "100% power redundancy & sustainable MEP systems",
     ],
     iconName: "Building2",
   },
   {
-    id: "srv-investment",
-    slug: "investment-consultation",
-    title: "Real Estate Investment Strategy",
-    subtitle: "Long-Term Capital Preservation",
+    id: "srv-jv",
+    slug: "land-joint-ventures",
+    title: "Land Acquisition & Joint Development",
+    subtitle: "Partnering With Ahmedabad Landowners",
     description:
-      "Data-informed portfolio advisory covering pre-launch opportunities, commercial yield assets, and land parcels across Gujarat's growth corridors.",
+      "Collaborative joint-venture and redevelopment partnerships that unlock architectural and long-term value for residential, commercial, and mixed-use land parcels across Gujarat.",
     deliverables: [
-      "Micro-market appreciation & infrastructure outlook",
-      "Risk-adjusted portfolio allocation",
-      "Exit & liquidity horizon planning",
+      "Feasibility, FSI & architectural massing studies",
+      "Transparent revenue-share or area-share JV structuring",
+      "Complete design, statutory approvals & project execution",
     ],
-    iconName: "Landmark",
+    iconName: "TrendingUp",
+  },
+  {
+    id: "srv-handover",
+    slug: "engineering-stewardship",
+    title: "Construction QA & Handover Care",
+    subtitle: "End-to-End Build Governance",
+    description:
+      "Strict in-house material testing, waterproofing checks, and post-possession society onboarding ensuring every SUNFLORA GROUP building ages with dignity.",
+    deliverables: [
+      "Multi-stage structural, concrete & MEP quality audits",
+      "BU certification & complete legal handover dossiers",
+      "Structured post-handover building maintenance support",
+    ],
+    iconName: "KeyRound",
   },
 ];
 
 export const PARTNER_PLACEHOLDERS: PartnerPlaceholder[] = [
   {
     id: "part-1",
-    name: "Developer Partner Slot 01",
-    category: "Luxury Residential — West Ahmedabad",
-    note: "Verified builder partnership badge & RERA portfolio will sync in Phase 2.",
+    name: "Architectural Partner Slot 01",
+    category: "Lead Master Planning & Facade Design",
+    note: "Verified architectural studio credits will sync in Phase 2.",
   },
   {
     id: "part-2",
-    name: "Developer Partner Slot 02",
-    category: "Grade-A Commercial — SG Highway",
-    note: "Verified commercial developer profile pending Phase 2 backend data.",
+    name: "Structural Engineering Slot 02",
+    category: "Seismic RCC & Foundation Consultants",
+    note: "Verified structural engineering alliance pending Phase 2 data.",
   },
   {
     id: "part-3",
-    name: "Developer Partner Slot 03",
-    category: "Bespoke Villas — Ambli & Shilaj",
-    note: "Verified developer partnership pending Phase 2 backend data.",
+    name: "Landscape Studio Slot 03",
+    category: "Courtyard & Water-Court Ecology",
+    note: "Verified landscape architecture alliance pending Phase 2 data.",
   },
   {
     id: "part-4",
-    name: "Developer Partner Slot 04",
-    category: "Mixed-Use Landmarks — GIFT Corridor",
-    note: "Verified developer partnership pending Phase 2 backend data.",
+    name: "MEP & Sustainability Slot 04",
+    category: "HVAC, Solar & Water Conservation",
+    note: "Verified MEP & green-building consultant pending Phase 2 data.",
   },
   {
     id: "part-5",
-    name: "Developer Partner Slot 05",
-    category: "High-Rise Residences — Science City",
-    note: "Verified developer partnership pending Phase 2 backend data.",
+    name: "Banking Finance Slot 05",
+    category: "APF & Home Loan Banking Alliances",
+    note: "Approved project finance bank panels pending Phase 2 data.",
   },
   {
     id: "part-6",
-    name: "Developer Partner Slot 06",
-    category: "Boutique Estates — Thaltej & SBR",
-    note: "Verified developer partnership pending Phase 2 backend data.",
+    name: "Material & Craft Slot 06",
+    category: "Elevators, Glazing & Stone Engineering",
+    note: "Verified OEM & facade engineering partners pending Phase 2 data.",
   },
 ];
 
 export const TEAM_PLACEHOLDERS: TeamMemberPlaceholder[] = [
   {
     id: "team-1",
-    name: "Managing Principal (Profile Placeholder)",
-    role: "Founder & Principal Advisor",
-    specialty: "Luxury Residential & Land Advisory",
-    bio: "Verified leadership biography and credentials will be populated from the Phase 2 CMS.",
+    name: "Managing Director (Profile Placeholder)",
+    role: "Founder & Principal Builder",
+    specialty: "Project Vision, Land & Development Strategy",
+    bio: "Verified leadership biography and completed project portfolio will be populated from the Phase 2 CMS.",
   },
   {
     id: "team-2",
-    name: "Head of Commercial Advisory (Placeholder)",
-    role: "Director — Commercial & Retail",
-    specialty: "SG Highway & Institutional Leasing",
-    bio: "Verified advisor profile pending Phase 2 CMS integration.",
+    name: "Head of Engineering (Placeholder)",
+    role: "Director — Structural & Site Execution",
+    specialty: "RCC Engineering, QA & Construction Delivery",
+    bio: "Verified engineering leadership profile pending Phase 2 CMS integration.",
   },
   {
     id: "team-3",
-    name: "Private Client Advisor (Placeholder)",
-    role: "Senior Residential Consultant",
-    specialty: "Ambli–Bopal, SBR & Thaltej",
-    bio: "Verified advisor profile pending Phase 2 CMS integration.",
+    name: "Head of Design & Planning (Placeholder)",
+    role: "Principal Architect — Projects",
+    specialty: "Master Planning, Daylighting & Spatial Craft",
+    bio: "Verified architectural leadership profile pending Phase 2 CMS integration.",
   },
 ];
 
 export const TESTIMONIAL_PLACEHOLDERS: TestimonialPlaceholder[] = [
   {
     id: "test-1",
-    clientLabel: "Client Testimonial Placeholder 01",
-    context: "Residential Acquisition — West Ahmedabad (Sample Format)",
+    clientLabel: "Homeowner Testimonial Placeholder 01",
+    context: "Sky Residence Owner — West Ahmedabad (Sample Format)",
     quote:
-      "\"[Phase 1 Placeholder] Verified client testimonials from completed Shreeji Realtors mandates will be published here once connected to the Phase 2 review repository.\"",
+      "\"[Phase 1 Placeholder] Verified homeowner reflections from delivered SUNFLORA GROUP residences will be published here once connected to the Phase 2 review repository.\"",
     isPlaceholder: true,
   },
   {
     id: "test-2",
-    clientLabel: "Client Testimonial Placeholder 02",
-    context: "Commercial Leasing — SG Highway (Sample Format)",
+    clientLabel: "Commercial Occupant Placeholder 02",
+    context: "Corporate Floor Occupant — SG Highway (Sample Format)",
     quote:
-      "\"[Phase 1 Placeholder] Authentic client feedback and verified case reflections will replace this placeholder block in Phase 2.\"",
+      "\"[Phase 1 Placeholder] Authentic client feedback from commercial tenants and buyers will replace this placeholder block in Phase 2.\"",
     isPlaceholder: true,
   },
   {
     id: "test-3",
-    clientLabel: "Client Testimonial Placeholder 03",
-    context: "Portfolio Advisory — Ahmedabad (Sample Format)",
+    clientLabel: "Land Partner Testimonial Placeholder 03",
+    context: "Joint Development Partner — Ahmedabad (Sample Format)",
     quote:
-      "\"[Phase 1 Placeholder] Reserved for verified homeowner and institutional investor endorsements.\"",
+      "\"[Phase 1 Placeholder] Reserved for verified homeowner, corporate buyer, and joint-development partner endorsements.\"",
     isPlaceholder: true,
   },
 ];
@@ -702,8 +702,8 @@ export const MOCK_BLOG_POSTS: BlogPost[] = [
         body: "Discerning homeowners in Ahmedabad increasingly prioritize natural cross-ventilation, shaded verandas, and quiet acoustic separation over sheer tower height. Contemporary developments along Ambli–Bopal and SBR are embracing travertine facades, deeper overhangs, and landscaped courtyards.",
       },
       {
-        heading: "What to Evaluate Before Acquiring",
-        body: "When reviewing any luxury residence, examine floor-plate efficiency, elevator-to-apartment ratios, solar orientation, and long-term maintenance governance alongside GUJRERA documentation.",
+        heading: "What a Builder Prioritizes",
+        body: "When evaluating a new residence, examine structural column layout, floor-plate efficiency, elevator-to-apartment ratios, solar orientation, waterproofing specs, and long-term maintenance alongside GUJRERA documentation.",
       },
     ],
   },
@@ -723,7 +723,7 @@ export const MOCK_BLOG_POSTS: BlogPost[] = [
         body: "Modern enterprises are consolidating into buildings that offer high-efficiency column grids, abundant natural daylight, destination-dispatch elevators, and seamless metro or highway access.",
       },
       {
-        heading: "Advisory Checklist",
+        heading: "Specification Checklist",
         body: "Before committing to a long-term corporate lease or floor acquisition, assess parking ratios, HVAC tonnage, DG backup capacity, and institutional building management.",
       },
     ],
@@ -732,7 +732,7 @@ export const MOCK_BLOG_POSTS: BlogPost[] = [
     id: "blog-3",
     slug: "due-diligence-luxury-real-estate-gujarat",
     title: "Essential Due Diligence for High-Value Real Estate in Gujarat",
-    category: "Advisory Guide",
+    category: "Buyer & Engineering Guide",
     publishedAt: "Phase 1 Editorial Sample",
     readTime: "6 min read",
     excerpt:
@@ -744,8 +744,8 @@ export const MOCK_BLOG_POSTS: BlogPost[] = [
         body: "Every significant real estate acquisition begins with transparent legal and technical verification—from title chain continuity and approved FSI to carpet-area definitions under RERA.",
       },
       {
-        heading: "The Role of an Independent Advisor",
-        body: "An experienced consultancy acts as a fiduciary filter, comparing multiple developments objectively so your capital and lifestyle objectives remain aligned.",
+        heading: "Choosing a Trusted Developer",
+        body: "A disciplined builder prioritizes transparent statutory compliance, clean engineering drawings, and milestone-driven delivery so homeowners and corporate buyers enjoy lasting asset confidence.",
       },
     ],
   },

@@ -9,6 +9,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/api/"],
       },
     ],
-    sitemap: "https://www.shreejirealtors.com/sitemap.xml",
+    sitemap: "https://www.sunfloragroup.com/sitemap.xml",
   };
 }

@@ -20,6 +20,7 @@ import {
   ArrowUpRight,
 } from "lucide-react";
 import type { Property } from "@/types/real-estate";
+import { BrandLogo } from "@/components/branding/BrandLogo";
 import { useFavorites } from "@/components/shared/FavoritesContext";
 import { InquiryForm } from "@/components/forms/InquiryForm";
 import { PropertyCard } from "@/components/property/PropertyCard";
@@ -46,10 +47,10 @@ export function PropertyDetailView({
 
   const purposeLabel =
     property.purpose === "commercial"
-      ? "Commercial Asset"
+      ? "Commercial Development"
       : property.purpose === "rent"
-      ? "Executive Lease"
-      : "Private Acquisition";
+      ? "Leasable Space"
+      : "Residential Development";
 
   const priceLabel =
     property.purpose === "rent" ? "Monthly Lease" : "Indicative Valuation";
@@ -71,7 +72,7 @@ export function PropertyDetailView({
     try {
       if (navigator.share) {
         await navigator.share({
-          title: `${property.title} | Shreeji Realtors`,
+          title: `${property.title} | SUNFLORA GROUP`,
           text: `${property.title} in ${property.locality}, ${property.city} — ${property.priceDisplay}`,
           url: shareUrl,
         });
@@ -301,7 +302,7 @@ export function PropertyDetailView({
               <Hairline className="my-5" />
               <p className="text-sm leading-7 text-slate sm:text-base">
                 {property.description ||
-                  `${property.title} is a curated ${property.category.toLowerCase()} offering situated in ${property.locality}, ${property.city}. Contact our advisory desk for complete floor plans, specification sheets, and private inspection availability.`}
+                  `${property.title} is a curated ${property.category.toLowerCase()} development situated in ${property.locality}, ${property.city}. Contact our project office for complete floor plans, engineering specifications, and sample residence tour availability.`}
               </p>
             </section>
 
@@ -471,9 +472,10 @@ export function PropertyDetailView({
                     {property.builderPlaceholder.reraPlaceholder}
                   </p>
                 </div>
-                <span className="inline-flex w-fit items-center gap-1.5 rounded-full border border-white/15 bg-white/8 px-3.5 py-1.5 text-xs font-medium text-white/90">
+                <span className="inline-flex w-fit items-center gap-2 rounded-full border border-white/15 bg-white/8 py-1 pl-1.5 pr-3.5 text-xs font-medium text-white/90">
+                  <BrandLogo variant="icon" size="xs" tone="light" decorative />
                   <BadgeCheck className="h-4 w-4 text-brand-orange" aria-hidden="true" />
-                  Shreeji Verified Listing
+                  SUNFLORA GROUP Verified Listing
                 </span>
               </div>
               <p className="mt-5 border-t border-white/12 pt-4 text-xs leading-relaxed text-slate-light">
@@ -490,28 +492,29 @@ export function PropertyDetailView({
                   aria-hidden="true"
                   className="absolute inset-x-0 top-0 h-[2px] bg-brand-orange"
                 />
-                <div className="flex items-center justify-between">
-                  <span className="text-[10px] font-semibold uppercase tracking-[0.22em] text-brand-orange">
-                    Private Advisory Desk
+                <div className="flex items-center justify-between gap-3">
+                  <span className="inline-flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.22em] text-brand-orange">
+                    <BrandLogo variant="icon" size="xs" tone="light" decorative />
+                    <span>SUNFLORA GROUP Project Office</span>
                   </span>
                   <span className="inline-block h-2 w-2 rounded-full bg-brand-orange" />
                 </div>
                 <p className="mt-3 font-editorial text-2xl font-medium">
-                  Arrange a Confidential Inspection
+                  Book a Sample Residence &amp; Site Visit
                 </p>
                 <p className="mt-2 text-xs leading-relaxed text-slate-light">
-                  Speak directly with our senior real estate advisor for pricing
-                  sheets, floor plans, and escorted site visits.
+                  Speak directly with our project sales and engineering team for
+                  floor plans, construction updates, and guided site tours.
                 </p>
                 <div className="mt-5 flex items-center gap-3 border-t border-white/12 pt-4">
                   <PremiumButton
-                    href="tel:+918980800903"
+                    href="tel:+917940001000"
                     variant="outline-dark"
                     size="sm"
                     className="flex-1"
                   >
                     <PhoneCall className="h-3.5 w-3.5" aria-hidden="true" />
-                    <span>Call +91 89808 00903</span>
+                    <span>Call +91 79 4000 1000</span>
                   </PremiumButton>
                 </div>
               </div>
@@ -520,13 +523,11 @@ export function PropertyDetailView({
                 propertyId={property.id}
                 defaultInterest={
                   property.purpose === "commercial"
-                    ? "Commercial & Retail"
-                    : property.purpose === "rent"
-                    ? "Executive Leasing"
-                    : "Residential Acquisition"
+                    ? "Commercial & Retail Space"
+                    : "Residential Project Inquiry"
                 }
                 showVisitDate
-                title="Schedule a Private Viewing"
+                title="Schedule a Project Viewing"
               />
             </div>
           </aside>
@@ -539,7 +540,7 @@ export function PropertyDetailView({
               <div>
                 <Eyebrow className="mb-3">Curated Portfolio</Eyebrow>
                 <h2 className="font-editorial text-3xl font-medium text-brand-black sm:text-4xl">
-                  Similar Showcase Listings
+                  More Developments by SUNFLORA GROUP
                 </h2>
               </div>
               <Link

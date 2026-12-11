@@ -66,7 +66,7 @@ class InquiryAndSiteVisitApiTest extends TestCase
             'duration_minutes' => 60,
         ])->assertStatus(422);
 
-        $admin = User::where('email', 'admin@shreejirealtors.com')->firstOrFail();
+        $admin = User::where('email', 'admin@sunfloragroup.com')->firstOrFail();
         $token = $admin->createToken('admin')->plainTextToken;
 
         $this->withToken($token)

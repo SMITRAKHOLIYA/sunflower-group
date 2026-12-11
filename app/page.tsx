@@ -40,6 +40,7 @@ import {
   StaggerContainer,
 } from "@/components/shared/MotionPrimitives";
 import { PremiumButton } from "@/components/shared/PremiumButton";
+import { BrandLogo } from "@/components/branding/BrandLogo";
 import {
   MOCK_PROPERTIES,
   MOCK_PROJECTS,
@@ -53,33 +54,33 @@ import { cn } from "@/lib/utils";
 const CATEGORIES = [
   {
     index: "01",
-    title: "Sell With Shreeji",
-    desc: "Exclusive seller mandates, architectural presentation, and qualified HNI buyer placement.",
-    href: "/contact?interest=Asset+Disposition+%2F+Selling",
-    icon: TrendingUp,
+    title: "Residential Towers & Sky Villas",
+    desc: "Low-density 3, 4 & 5 BHK sky residences, penthouses, and courtyard homes built by SUNFLORA GROUP across West Ahmedabad.",
+    href: "/properties/residential",
+    icon: Home,
     featured: true,
   },
   {
     index: "02",
-    title: "Residential Sanctuaries",
-    desc: "Sky residences, penthouses, and independent courtyard villas across West Ahmedabad.",
-    href: "/properties/residential",
-    icon: Home,
+    title: "Courtyard Bungalows",
+    desc: "Bespoke villas centered around shaded verandas, stone jaalis, and private water courts.",
+    href: "/projects",
+    icon: TrendingUp,
     featured: false,
   },
   {
     index: "03",
     title: "Grade-A Commercial",
-    desc: "Grade-A corporate offices and flagship retail along SG Highway & GIFT corridor.",
+    desc: "Column-free corporate towers and high-street retail plazas on SG Highway & GIFT corridor.",
     href: "/properties/commercial",
     icon: Building2,
     featured: false,
   },
   {
     index: "04",
-    title: "Executive Leasing",
-    desc: "Turnkey residences curated for corporate leadership, NRIs, and families.",
-    href: "/properties?purpose=rent",
+    title: "Land & Joint Ventures",
+    desc: "Partnering with Ahmedabad landowners to develop landmark residential and commercial parcels.",
+    href: "/contact?interest=Land+%2F+Joint+Development",
     icon: KeyRound,
     featured: false,
   },
@@ -88,26 +89,26 @@ const CATEGORIES = [
 const ADVANTAGES = [
   {
     index: "01",
-    title: "Architectural Curation",
-    desc: "Evaluated for natural light, spatial flow, acoustic privacy, and lasting build quality.",
+    title: "In-House Build Control",
+    desc: "Direct engineering supervision across steel reinforcement, concrete testing, waterproofing, and finishes.",
     icon: Compass,
   },
   {
     index: "02",
-    title: "RERA & Title Diligence",
-    desc: "Structured verification of GUJRERA records, approved plans, and developer track records.",
+    title: "GUJRERA & Clear Titles",
+    desc: "Transparent statutory approvals, verified land titles, and milestone-linked regulatory compliance.",
     icon: FileCheck2,
   },
   {
     index: "03",
-    title: "Micro-Market Depth",
-    desc: "Hyper-local intelligence across SBR, Ambli–Bopal, Prahlad Nagar, and GIFT corridors.",
+    title: "Climate-Responsive Design",
+    desc: "Architecture tuned for natural daylight, cross-ventilation, thermal comfort, and acoustic privacy.",
     icon: MapPin,
   },
   {
     index: "04",
-    title: "Discreet Private Desk",
-    desc: "Confidential representation for property owners, family offices, NRIs, and corporates.",
+    title: "Timely Delivery & Care",
+    desc: "Disciplined construction schedules and structured post-handover society and building maintenance.",
     icon: ShieldCheck,
   },
 ];
@@ -120,12 +121,12 @@ const MARQUEE_ITEMS = [
   })),
   {
     id: "practice-rera",
-    label: "GUJRERA Due Diligence",
-    meta: "Private Advisory",
+    label: "GUJRERA Compliant Construction",
+    meta: "SUNFLORA GROUP",
   },
   {
     id: "practice-south-bopal",
-    label: "South Bopal Advisory Desk",
+    label: "Residential & Commercial Builder",
     meta: "Ahmedabad, Gujarat",
   },
 ];
@@ -154,16 +155,16 @@ export default function HomePage() {
           <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
             <SectionHeader
               index="01"
-              eyebrow="Curated Showcase"
+              eyebrow="Built Portfolio"
               title={
                 <>
-                  Featured Residences &amp;{" "}
+                  Signature Residences &amp;{" "}
                   <span className="italic text-brand-orange-ink">
                     Commercial Spaces
                   </span>
                 </>
               }
-              description="Illustrative portfolio demonstrating how Shreeji Realtors positions residential and commercial mandates."
+              description="Illustrative portfolio showcasing residential sky villas, courtyard estates, and Grade-A commercial buildings crafted by SUNFLORA GROUP."
             />
             <PremiumButton
               href="/properties"
@@ -171,7 +172,7 @@ export default function HomePage() {
               size="md"
               className="self-start md:self-auto"
             >
-              <span>View All Properties</span>
+              <span>View All Developments</span>
               <ArrowUpRight className="arrow-tr h-4 w-4" aria-hidden="true" />
             </PremiumButton>
           </div>
@@ -207,7 +208,7 @@ export default function HomePage() {
                     Projects
                   </>
                 }
-                description="Explore flagship residential enclaves and commercial landmarks across Ahmedabad's premier corridors."
+                description="Explore flagship residential enclaves and commercial landmarks developed across Ahmedabad's premier corridors."
               />
 
               <Hairline tone="dark" className="my-8" />
@@ -261,7 +262,7 @@ export default function HomePage() {
                     </SharedElementTransition>
                     <div className="hover-zoom-overlay pointer-events-none absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/25 to-transparent opacity-90 group-hover:opacity-100" />
                     <div className="absolute left-5 top-5 z-10 flex items-center gap-3">
-                      <span className="rounded-full bg-brand-orange-btn px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-white">
+                      <span className="rounded-full border border-white/25 bg-brand-orange-btn px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.18em] text-white">
                         {project.type}
                       </span>
                       <span className="rounded-full border border-white/25 bg-obsidian/70 px-3 py-1 text-[10px] uppercase tracking-[0.16em] text-white/90 backdrop-blur-md">
@@ -330,12 +331,12 @@ export default function HomePage() {
       </Section>
       </ClipPathWipe>
 
-      {/* 05. Pinned 4-Step Seller Journey Storytelling (Warm White) */}
+      {/* 05. Pinned 4-Step Construction & Delivery Journey (Warm White) */}
       <div className="relative z-10">
         <SellerJourneySection />
       </div>
 
-      {/* 06. Asymmetric Practice Bento & The Advisory Standard (Layered Charcoal) */}
+      {/* 06. Asymmetric Development Verticals & Build Standards (Layered Charcoal) */}
       <ClipPathWipe className="relative z-10">
       <Section tone="charcoal" spacing="editorial" grid hairlineBottom className="bg-brand-black-soft/92">
         <Container>
@@ -343,16 +344,16 @@ export default function HomePage() {
             <SectionHeader
               index="04"
               tone="dark"
-              eyebrow="The Advisory Practice"
+              eyebrow="Development Verticals"
               title={
                 <>
-                  Why Discerning Owners &amp; Buyers{" "}
-                  <span className="italic text-brand-orange">Choose Shreeji</span>
+                  Why Homebuyers &amp; Partners{" "}
+                  <span className="italic text-brand-orange">Build With SUNFLORA GROUP</span>
                 </>
               }
             />
             <PremiumButton href="/services" variant="outline-dark" size="md">
-              <span>All {ADVISORY_SERVICES.length} Practices</span>
+              <span>All {ADVISORY_SERVICES.length} Capabilities</span>
               <ArrowUpRight className="arrow-tr h-4 w-4" aria-hidden="true" />
             </PremiumButton>
           </div>
@@ -439,9 +440,9 @@ export default function HomePage() {
           <div className="mb-10 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
             <SectionHeader
               index="05"
-              eyebrow="Ahmedabad Corridors"
+              eyebrow="Development Footprint"
               title="Interactive Corridor Explorer"
-              description="Explore Ahmedabad's premier residential and commercial corridors directly on Google Maps and inspect curated listings across every highlighted belt."
+              description="Explore SUNFLORA GROUP's residential and commercial growth corridors across Ahmedabad on Google Maps."
             />
             <span className="tabular-nums text-[11px] font-semibold uppercase tracking-[0.22em] text-slate">
               0{AHMEDABAD_LOCALITIES.length} Active Corridors
@@ -463,9 +464,9 @@ export default function HomePage() {
             <SectionHeader
               index="06"
               tone="dark"
-              eyebrow="Smart Acquisition Tools"
-              title="Financing & Portfolio Matcher"
-              description="Model monthly outlays and dynamically match curated Ahmedabad residences to your acquisition tier."
+              eyebrow="Homebuyer Planning Tools"
+              title="EMI &amp; Unit Matcher"
+              description="Estimate monthly home-loan installments and match SUNFLORA GROUP residences and commercial floors to your budget."
             />
             <PremiumButton href="/3d-experience" variant="ghost-orange" size="sm">
               <span>Launch 3D &amp; 360° Studio</span>
@@ -485,15 +486,15 @@ export default function HomePage() {
             <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
               <SectionHeader
                 index="07"
-                eyebrow="Developer Network"
-                title="Builder Partners"
-                description="Reserved for verified Ahmedabad developer alliances."
+                eyebrow="Engineering & Design Network"
+                title="Architectural &amp; Structural Alliances"
+                description="Reserved for verified architecture studios, structural engineers, and banking partners."
               />
               <Link
                 href="/partners"
                 className="link-arrow inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-brand-orange-ink"
               >
-                <span className="link-underline">View Partners</span>
+                <span className="link-underline">View Alliances</span>
                 <ArrowRight className="arrow-r h-3.5 w-3.5" aria-hidden="true" />
               </Link>
             </div>
@@ -507,9 +508,9 @@ export default function HomePage() {
           <div>
             <SectionHeader
               index="08"
-              eyebrow="Client Reflections"
+              eyebrow="Homeowner Reflections"
               title="Verified Testimonials"
-              description="Client endorsements are published after backend verification."
+              description="Homeowner and commercial occupant reviews are published after verification."
             />
             <div className="mt-10 grid gap-6 md:grid-cols-3">
               {TESTIMONIAL_PLACEHOLDERS.map((item, idx) => (
@@ -547,7 +548,7 @@ export default function HomePage() {
       </Section>
       </ClipPathWipe>
 
-      {/* 09. Closing Cinematic Private Advisory & Seller CTA (Obsidian) */}
+      {/* 09. Closing Cinematic Experience Center & Project Inquiry CTA (Obsidian) */}
       <section className="noir-grain relative z-10 overflow-hidden bg-obsidian/92 py-24 text-white md:py-32">
         <Image
           src="/images/hero-architecture.jpg"
@@ -568,36 +569,37 @@ export default function HomePage() {
         <Container className="relative z-10">
           <div className="flex flex-col items-start justify-between gap-10 lg:flex-row lg:items-end">
             <div className="max-w-2xl">
+              <BrandLogo variant="horizontal" tone="light" className="mb-6" />
               <Eyebrow tone="dark" className="mb-5">
-                Private Advisory &amp; Seller Desk
+                Experience Center &amp; Project Office
               </Eyebrow>
               <h2 className="text-display-section text-white">
-                Planning to Sell, Lease, or Acquire{" "}
-                <span className="italic text-brand-orange">in Ahmedabad?</span>
+                Looking to Own a Residence, Commercial Space, or{" "}
+                <span className="italic text-brand-orange">Develop Land in Ahmedabad?</span>
               </h2>
               <p className="mt-5 max-w-xl text-sm leading-relaxed text-slate-light sm:text-base">
-                Connect with our South Bopal advisory desk for confidential
-                property valuations, exclusive disposition mandates, or curated
-                private viewings.
+                Connect with the SUNFLORA GROUP project office for sample
+                residence visits, floor-plan walkthroughs, construction updates,
+                or land joint-development proposals.
               </p>
             </div>
 
             <div className="flex flex-wrap gap-4">
               <PremiumButton
-                href="/contact?interest=Asset+Disposition+%2F+Selling"
+                href="/contact?interest=Site+Visit+%2F+Project+Tour"
                 variant="primary-dark"
                 size="lg"
                 sheen
               >
-                <span>Request Seller Valuation</span>
+                <span>Schedule Site Visit</span>
                 <ArrowUpRight className="arrow-tr h-4 w-4" aria-hidden="true" />
               </PremiumButton>
               <PremiumButton
-                href="/contact"
+                href="/projects"
                 variant="outline-dark"
                 size="lg"
               >
-                <span>Book Consultation</span>
+                <span>Explore Projects</span>
               </PremiumButton>
             </div>
           </div>
