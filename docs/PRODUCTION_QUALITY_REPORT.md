@@ -1,17 +1,17 @@
-# Shreeji Realtors — Final Production Quality Report
+# SUNFLORA GROUP — Final Production Quality Report
 
 ## 1. Completed Platform Scope
 - **Phase 1 — Brand Identity & Public Frontend**: Original architectural monogram & wordmark (`public/branding/`), design tokens (`#C6A46B`, `#17191B`, `#F6F3ED`, `#FFFFFF`, `#85827C`), `Cormorant Garamond` + `Inter` typography, and all public pages (`36/36` Next.js build routes including `/sitemap.xml` and `/robots.txt`).
-- **Phase 2 — Laravel 13 Backend & API v1 (`backend/`)**: 28 normalized MySQL tables (`shreeji_realtors_v2`), Sanctum Bearer authentication, policies/gates, Redis caching/queues, S3-compatible media storage, and Swagger/OpenAPI documentation (`backend/storage/api-docs/api-docs.json`).
+- **Phase 2 — Laravel 13 Backend & API v1 (`backend/`)**: 28 normalized MySQL tables (`sunflora_group_v2`), Sanctum Bearer authentication, policies/gates, Redis caching/queues, S3-compatible media storage, and Swagger/OpenAPI documentation (`backend/storage/api-docs/api-docs.json`).
 - **Phase 3 — Standalone Admin & Enterprise CRM (`admin/`)**: `19/19` Next.js routes featuring live MySQL dashboard analytics, Property/Project/Builder/Bulk-Unit management, 7-stage Lead CRM Kanban + CSV export, Customer 360°, Site Visits, CMS, Media Library, SEO Manager, 5-role RBAC matrix, and System Settings.
 - **Phase 4 — Immersive 3D Experience (`components/3d/`)**: Lazy-loaded Three.js / React Three Fiber / Drei Building Explorer, Floor & Unit Explorer, Apartment Interior Viewer, 360° Panorama Viewer, WebGL error boundary fallback, and Admin 3D Studio.
-- **Phase 5 — SEO, Security Hardening & VPS Deployment (`deploy/`)**: XML Sitemap, `robots.txt` (blocking `/account` and `admin.shreejirealtors.com`), `RealEstateAgent` JSON-LD, AVIF/WebP image optimization, security headers, Nginx configs, systemd units, MySQL backup script, and safe deployment scripts.
+- **Phase 5 — SEO, Security Hardening & VPS Deployment (`deploy/`)**: XML Sitemap, `robots.txt` (blocking `/account` and `admin.sunfloragroup.com`), `RealEstateAgent` JSON-LD, AVIF/WebP image optimization, security headers, Nginx configs, systemd units, MySQL backup script, and safe deployment scripts.
 
 ## 2. Automated Test & Build Results
 - **Public Next.js**: `npx tsc --noEmit`, `npm run lint`, and `npm run build` passed (`36/36` routes).
 - **Admin Next.js**: `npx tsc --noEmit`, `npm run lint`, and `npm run build` passed (`19/19` routes).
-- **Laravel PHPUnit**: `php artisan test` passed (`17` tests, `110` assertions) against MySQL `shreeji_realtors_v2_test`.
-- **Lighthouse**: Not executed in this environment (`lighthouse` CLI is not installed on the local host). Recommend running `lighthouse https://www.shreejirealtors.com` after live VPS deployment.
+- **Laravel PHPUnit**: `php artisan test` passed (`17` tests, `110` assertions) against MySQL `sunflora_group_v2_test`.
+- **Lighthouse**: Not executed in this environment (`lighthouse` CLI is not installed on the local host). Recommend running `lighthouse https://www.sunfloragroup.com` after live VPS deployment.
 
 ## 3. Security Audit Summary
 - Laravel Sanctum Bearer tokens + RBAC middleware (`role` & `permission`) enforced server-side on all `/api/v1/admin/*` routes.

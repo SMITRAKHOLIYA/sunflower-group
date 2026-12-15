@@ -17,6 +17,7 @@ import { cn } from "@/lib/utils";
 
 const HD_FRAME_COUNT = 200;
 const MOBILE_FRAME_COUNT = 120;
+const FRAME_ASSET_VERSION = "20261215";
 
 function padFrame(n: number): string {
   return String(n).padStart(3, "0");
@@ -185,7 +186,7 @@ export function HeroSection() {
       const frameIdx = order[queueIdx++];
       const img = new Image();
       img.decoding = "async";
-      img.src = `${folder}/frame_${padFrame(frameIdx + 1)}.webp`;
+      img.src = `${folder}/frame_${padFrame(frameIdx + 1)}.webp?v=${FRAME_ASSET_VERSION}`;
       img.onload = () => {
         if (cancelled) return;
         const markReady = () => {
@@ -256,8 +257,8 @@ export function HeroSection() {
         <img
           src={
             shouldReduceMotion
-              ? "/frames/hero-hd/frame_200.webp"
-              : "/frames/hero-hd/frame_001.webp"
+              ? `/frames/hero-hd/frame_200.webp?v=${FRAME_ASSET_VERSION}`
+              : `/frames/hero-hd/frame_001.webp?v=${FRAME_ASSET_VERSION}`
           }
           alt="SUNFLORA GROUP architectural progression from land to finished luxury residence"
           fetchPriority="high"

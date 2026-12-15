@@ -1,4 +1,4 @@
-# Shreeji Realtors — Environment & Full-Stack Setup
+# SUNFLORA GROUP — Environment & Full-Stack Setup
 
 ## 1. Backend (`backend/.env`)
 - `APP_URL=http://localhost:8000`
@@ -6,8 +6,8 @@
 - `DB_CONNECTION=mysql`
 - `DB_HOST=127.0.0.1`
 - `DB_PORT=3306`
-- `DB_DATABASE=shreeji_realtors_v2`
-- `DB_USERNAME=shreeji_app`
+- `DB_DATABASE=sunflora_group_v2`
+- `DB_USERNAME=sunflora_app`
 - `DB_PASSWORD=<configured in backend/.env>`
 - `CACHE_STORE=redis`
 - `QUEUE_CONNECTION=redis`

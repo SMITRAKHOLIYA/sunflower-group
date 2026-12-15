@@ -1,6 +1,6 @@
-# Shreeji Realtors — Existing Website Data Import Summary
+# SUNFLORA GROUP — Existing Website Data Import Summary
 
-**Source:** `https://shreejirealtors.com/`  
+**Source:** `https://sunfloragroup.com/`  
 **Importer:** `Database\Seeders\ExistingWebsiteDataSeeder`  
 **Default Publication Policy:** All extracted properties and builder partners are imported as **unpublished drafts** (`is_published = false`, `verification_status = 'pending_verification'`) and require explicit administrator approval in the Admin Panel before appearing on the public website.
 

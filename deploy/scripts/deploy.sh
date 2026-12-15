@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-APP_DIR="/var/www/shreeji-realtors"
-BACKUP_DIR="/var/backups/shreeji-realtors"
+APP_DIR="/var/www/sunflora-group"
+BACKUP_DIR="/var/backups/sunflora-group"
 TIMESTAMP="$(date +%Y%m%d_%H%M%S)"
 
 echo "[1/7] Backing up MySQL before deployment..."
@@ -34,7 +34,7 @@ npm ci
 npm run build
 
 echo "[6/7] Restarting systemd services & reloading Nginx..."
-sudo systemctl restart shreeji-web shreeji-admin shreeji-queue
+sudo systemctl restart sunflora-web sunflora-admin sunflora-queue
 sudo nginx -t && sudo systemctl reload nginx
 
 echo "[7/7] Running health check..."

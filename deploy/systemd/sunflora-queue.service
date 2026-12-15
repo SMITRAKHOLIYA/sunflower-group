@@ -1,11 +1,11 @@
 [Unit]
-Description=Shreeji Realtors Laravel Queue Worker
+Description=SUNFLORA GROUP Laravel Queue Worker
 After=network.target redis-server.service mysql.service
 
 [Service]
 Type=simple
 User=www-data
-WorkingDirectory=/var/www/shreeji-realtors/backend
+WorkingDirectory=/var/www/sunflora-group/backend
 ExecStart=/usr/bin/php artisan queue:work redis --sleep=3 --tries=3 --max-time=3600
 Restart=always
 RestartSec=5

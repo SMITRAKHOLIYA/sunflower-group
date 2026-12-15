@@ -1,11 +1,11 @@
 [Unit]
-Description=Shreeji Realtors Admin Next.js Portal
+Description=SUNFLORA GROUP Admin Next.js Portal
 After=network.target
 
 [Service]
 Type=simple
 User=www-data
-WorkingDirectory=/var/www/shreeji-realtors/admin
+WorkingDirectory=/var/www/sunflora-group/admin
 Environment=NODE_ENV=production
 Environment=PORT=3001
 ExecStart=/usr/bin/npm run start -- -p 3001

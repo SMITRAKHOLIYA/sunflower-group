@@ -1,11 +1,11 @@
 [Unit]
-Description=Shreeji Realtors Public Next.js Frontend
+Description=SUNFLORA GROUP Public Next.js Frontend
 After=network.target
 
 [Service]
 Type=simple
 User=www-data
-WorkingDirectory=/var/www/shreeji-realtors
+WorkingDirectory=/var/www/sunflora-group
 Environment=NODE_ENV=production
 Environment=PORT=3000
 ExecStart=/usr/bin/npm run start -- -p 3000

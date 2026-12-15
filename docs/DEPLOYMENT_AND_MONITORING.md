@@ -1,9 +1,9 @@
-# Shreeji Realtors — Ubuntu VPS Production Deployment & Monitoring Guide
+# SUNFLORA GROUP — Ubuntu VPS Production Deployment & Monitoring Guide
 
 ## 1. Domains & Architecture
-- `www.shreejirealtors.com` → Next.js Public Website (`127.0.0.1:3000`)
-- `admin.shreejirealtors.com` → Next.js Admin & CRM (`127.0.0.1:3001`, `noindex, nofollow`)
-- `api.shreejirealtors.com` → Laravel 13 API (`backend/public` via `php8.3-fpm`)
+- `www.sunfloragroup.com` → Next.js Public Website (`127.0.0.1:3000`)
+- `admin.sunfloragroup.com` → Next.js Admin & CRM (`127.0.0.1:3001`, `noindex, nofollow`)
+- `api.sunfloragroup.com` → Laravel 13 API (`backend/public` via `php8.3-fpm`)
 
 ## 2. Ubuntu Server Provisioning
 ```bash
@@ -17,21 +17,21 @@ sudo ufw enable
 ```
 - **Nginx**: Copy `deploy/nginx/*.conf` to `/etc/nginx/sites-available/`, symlink to `/etc/nginx/sites-enabled/`, and issue SSL certificates:
 ```bash
-sudo certbot --nginx -d www.shreejirealtors.com -d shreejirealtors.com -d admin.shreejirealtors.com -d api.shreejirealtors.com
+sudo certbot --nginx -d www.sunfloragroup.com -d sunfloragroup.com -d admin.sunfloragroup.com -d api.sunfloragroup.com
 ```
 - **Systemd & Scheduler**:
-  - Copy `deploy/systemd/*.service` to `/etc/systemd/system/`, then `sudo systemctl enable --now shreeji-web shreeji-admin shreeji-queue`.
+  - Copy `deploy/systemd/*.service` to `/etc/systemd/system/`, then `sudo systemctl enable --now sunflora-web sunflora-admin sunflora-queue`.
   - Add Laravel Scheduler to `www-data` crontab:
-    `* * * * * cd /var/www/shreeji-realtors/backend && php artisan schedule:run >> /dev/null 2>&1`
+    `* * * * * cd /var/www/sunflora-group/backend && php artisan schedule:run >> /dev/null 2>&1`
   - Add daily MySQL backup cron:
-    `0 2 * * * /var/www/shreeji-realtors/deploy/scripts/backup-mysql.sh >> /var/log/shreeji-backup.log 2>&1`
+    `0 2 * * * /var/www/sunflora-group/deploy/scripts/backup-mysql.sh >> /var/log/sunflora-backup.log 2>&1`
 
 ## 3. Monitoring & Logging
-- **Laravel Logs**: `/var/www/shreeji-realtors/backend/storage/logs/laravel.log` (rotate via `/etc/logrotate.d/laravel`).
+- **Laravel Logs**: `/var/www/sunflora-group/backend/storage/logs/laravel.log` (rotate via `/etc/logrotate.d/laravel`).
 - **Nginx Logs**: `/var/log/nginx/access.log` and `/var/log/nginx/error.log`.
-- **Queue & Uptime**: `systemctl status shreeji-queue` and `deploy/scripts/healthcheck.sh` (can be polled every 5 minutes by UptimeRobot/Pingdom).
+- **Queue & Uptime**: `systemctl status sunflora-queue` and `deploy/scripts/healthcheck.sh` (can be polled every 5 minutes by UptimeRobot/Pingdom).
 
 ## 4. Safe Rollback Procedure
-1. `cd /var/www/shreeji-realtors && git checkout <previous_tag_or_commit>`
-2. If a migration must be reverted: restore the pre-deploy MySQL dump from `/var/backups/shreeji-realtors/pre_deploy_*.sql.gz`.
-3. Rebuild frontends (`npm run build`), clear Laravel caches (`php artisan optimize:clear && php artisan config:cache`), and restart `shreeji-web shreeji-admin shreeji-queue`.
+1. `cd /var/www/sunflora-group && git checkout <previous_tag_or_commit>`
+2. If a migration must be reverted: restore the pre-deploy MySQL dump from `/var/backups/sunflora-group/pre_deploy_*.sql.gz`.
+3. Rebuild frontends (`npm run build`), clear Laravel caches (`php artisan optimize:clear && php artisan config:cache`), and restart `sunflora-web sunflora-admin sunflora-queue`.
